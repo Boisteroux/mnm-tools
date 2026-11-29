@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T20:00:16.392Z",
+  "generatedAt": "2026-11-29T02:00:05.368Z",
   "source": "mnm-tools",
-  "ledgerFiles": 62,
-  "events": 13584,
+  "ledgerFiles": 61,
+  "events": 13780,
   "era": "early-access",
   "servers": [
     "estaire"
@@ -10,95 +10,35 @@
   "contributors": [
     {
       "character": "Boisterous",
-      "events": 13584
+      "events": 13780
     }
   ],
   "contributorCount": 1,
   "mobs": {
-    "a hill giant": {
-      "kills": 0,
-      "drops": {
-        "Tattered Leather Bracer": 1,
-        "Steel Scraps": 2,
-        "Raw Giant Meat": 7
-      },
-      "zones": {
-        "Scarwood": 10
-      },
-      "coin": 0,
-      "corpses": 10
-    },
-    "a forest drakeling": {
-      "kills": 5,
-      "drops": {
-        "Drake Claw": 1,
-        "Drake Scale": 1,
-        "Pristine Drake Fang": 1,
-        "Flawed Diamond": 1
-      },
-      "zones": {
-        "Keeper's Bight": 9
-      },
-      "coin": 336,
-      "corpses": 4
-    },
-    "a cave bear": {
-      "kills": 0,
-      "drops": {
-        "Medium-Quality Bear Pelt": 2,
-        "Scuffed Bear Paw": 6,
-        "Cooked Bear Meat": 1,
-        "Torn Leather Bracer": 3,
-        "Raw Bear Meat": 3,
-        "Ragged Bear Paw": 1
-      },
-      "zones": {
-        "Keeper's Bight": 17
-      },
-      "coin": 0,
-      "corpses": 8
-    },
     "a forest stalker": {
       "kills": 0,
       "drops": {
-        "Scuffed Canine Ear": 10,
-        "Raw Wolf Meat": 8,
-        "Savage Wolf Claw": 5,
-        "Medium-Quality Wolf Pelt": 7
+        "Raw Wolf Meat": 5,
+        "Medium-Quality Wolf Pelt": 5,
+        "Savage Wolf Claw": 4,
+        "Scuffed Canine Ear": 6
       },
       "zones": {
-        "Keeper's Bight": 42
+        "Keeper's Bight": 29
       },
       "coin": 0,
-      "corpses": 16
-    },
-    "a grizzly bear": {
-      "kills": 0,
-      "drops": {
-        "Raw Bear Meat": 4,
-        "Medium-Quality Bear Pelt": 5,
-        "Scuffed Bear Paw": 10,
-        "Intact Bear Claw": 1
-      },
-      "zones": {
-        "Keeper's Bight": 13,
-        "Scarwood": 10
-      },
-      "coin": 0,
-      "corpses": 13
+      "corpses": 11
     },
     "a forest drake": {
-      "kills": 7,
+      "kills": 3,
       "drops": {
-        "Drake Claw": 1,
-        "Drake Scale": 1,
         "Drake Fang": 1
       },
       "zones": {
-        "Keeper's Bight": 10
+        "Keeper's Bight": 4
       },
-      "coin": 1162,
-      "corpses": 3
+      "coin": 497,
+      "corpses": 1
     },
     "a shadow wolf": {
       "kills": 0,
@@ -111,6 +51,21 @@
       },
       "coin": 0,
       "corpses": 2
+    },
+    "a cave bear": {
+      "kills": 0,
+      "drops": {
+        "Torn Leather Bracer": 3,
+        "Scuffed Bear Paw": 5,
+        "Raw Bear Meat": 3,
+        "Medium-Quality Bear Pelt": 1,
+        "Ragged Bear Paw": 1
+      },
+      "zones": {
+        "Keeper's Bight": 14
+      },
+      "coin": 0,
+      "corpses": 7
     },
     "a bear cub": {
       "kills": 0,
@@ -148,6 +103,21 @@
       },
       "coin": 0,
       "corpses": 3
+    },
+    "a grizzly bear": {
+      "kills": 0,
+      "drops": {
+        "Raw Bear Meat": 2,
+        "Medium-Quality Bear Pelt": 4,
+        "Scuffed Bear Paw": 10,
+        "Intact Bear Claw": 1
+      },
+      "zones": {
+        "Keeper's Bight": 10,
+        "Scarwood": 10
+      },
+      "coin": 0,
+      "corpses": 11
     },
     "a Bloodchain guard": {
       "kills": 73,
@@ -338,6 +308,30 @@
       },
       "coin": 0,
       "corpses": 2
+    },
+    "a forest drakeling": {
+      "kills": 2,
+      "drops": {
+        "Pristine Drake Fang": 1,
+        "Flawed Diamond": 1
+      },
+      "zones": {
+        "Keeper's Bight": 4
+      },
+      "coin": 115,
+      "corpses": 2
+    },
+    "a hill giant": {
+      "kills": 0,
+      "drops": {
+        "Steel Scraps": 2,
+        "Raw Giant Meat": 7
+      },
+      "zones": {
+        "Scarwood": 9
+      },
+      "coin": 0,
+      "corpses": 9
     },
     "a dismal cur": {
       "kills": 0,
@@ -1730,17 +1724,21 @@
       "corpses": 1
     },
     "Felix Rathmere": {
-      "kills": 1,
+      "kills": 4,
       "drops": {
-        "Overseer's Spyglass": 1,
+        "Overseer's Spyglass": 3,
         "Tattered Linen Gloves": 1,
-        "Raw Human Meat": 1
+        "Raw Human Meat": 2,
+        "Linen Scraps": 1,
+        "Ornate Medallion": 2,
+        "Greaves of the Entrusted": 1,
+        "Mushroom": 1
       },
       "zones": {
-        "Fallen Pass": 6
+        "Fallen Pass": 18
       },
-      "coin": 641,
-      "corpses": 2
+      "coin": 2382,
+      "corpses": 7
     },
     "a dust drake": {
       "kills": 2,
@@ -3947,7 +3945,7 @@
           "count": 2
         }
       ],
-      "harvested": 1044,
+      "harvested": 1021,
       "zones": [
         "Sungreet Strand",
         "Scarwood",
@@ -3973,24 +3971,6 @@
       "harvested": 0,
       "zones": [
         "Shallow Shoals"
-      ]
-    },
-    {
-      "id": "cooked_bear_meat",
-      "gameId": "e26ce48e41f9dcf2f15de877",
-      "name": "Cooked Bear Meat",
-      "droppedBy": [
-        {
-          "mob": "a cave bear",
-          "drops": 1,
-          "corpses": 8,
-          "rate": 0.125
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Keeper's Bight"
       ]
     },
     {
@@ -5749,18 +5729,6 @@
           "drops": 7,
           "corpses": 18,
           "rate": 0.3888888888888889
-        },
-        {
-          "mob": "a forest drake",
-          "drops": 1,
-          "corpses": 3,
-          "rate": 0.3333333333333333
-        },
-        {
-          "mob": "a forest drakeling",
-          "drops": 1,
-          "corpses": 4,
-          "rate": 0.25
         }
       ],
       "prices": [
@@ -5775,8 +5743,7 @@
       ],
       "harvested": 0,
       "zones": [
-        "Scarwood",
-        "Keeper's Bight"
+        "Scarwood"
       ]
     },
     {
@@ -5784,6 +5751,12 @@
       "gameId": "f1c1e8658f4ce7c19559079c",
       "name": "Drake Fang",
       "droppedBy": [
+        {
+          "mob": "a forest drake",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
         {
           "mob": "a chasm drake",
           "drops": 2,
@@ -5795,12 +5768,6 @@
           "drops": 9,
           "corpses": 18,
           "rate": 0.5
-        },
-        {
-          "mob": "a forest drake",
-          "drops": 1,
-          "corpses": 3,
-          "rate": 0.3333333333333333
         },
         {
           "mob": "a black drake",
@@ -5831,18 +5798,6 @@
       "name": "Drake Scale",
       "droppedBy": [
         {
-          "mob": "a forest drake",
-          "drops": 1,
-          "corpses": 3,
-          "rate": 0.3333333333333333
-        },
-        {
-          "mob": "a forest drakeling",
-          "drops": 1,
-          "corpses": 4,
-          "rate": 0.25
-        },
-        {
           "mob": "a green drake",
           "drops": 3,
           "corpses": 18,
@@ -5861,8 +5816,7 @@
       ],
       "harvested": 0,
       "zones": [
-        "Scarwood",
-        "Keeper's Bight"
+        "Scarwood"
       ]
     },
     {
@@ -5992,7 +5946,7 @@
       "name": "Enchanted Frond",
       "droppedBy": [],
       "prices": [],
-      "harvested": 4,
+      "harvested": 5,
       "zones": [
         "Fallen Pass",
         "Sungreet Strand",
@@ -6177,8 +6131,8 @@
         {
           "mob": "a forest drakeling",
           "drops": 1,
-          "corpses": 4,
-          "rate": 0.25
+          "corpses": 2,
+          "rate": 0.5
         },
         {
           "mob": "a green drake",
@@ -6951,6 +6905,24 @@
       ]
     },
     {
+      "id": "greaves_of_the_entrusted",
+      "gameId": "e4cb6e388863029a53aa4869",
+      "name": "Greaves of the Entrusted",
+      "droppedBy": [
+        {
+          "mob": "Felix Rathmere",
+          "drops": 1,
+          "corpses": 7,
+          "rate": 0.14285714285714285
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Fallen Pass"
+      ]
+    },
+    {
       "id": "grizzled_beetle_antenna",
       "gameId": "dd0b5010a384407a664a52e1",
       "name": "Grizzled Beetle Antenna",
@@ -7564,8 +7536,8 @@
         {
           "mob": "a grizzly bear",
           "drops": 1,
-          "corpses": 13,
-          "rate": 0.07692307692307693
+          "corpses": 11,
+          "rate": 0.09090909090909091
         }
       ],
       "prices": [],
@@ -7818,7 +7790,7 @@
       "name": "Ironroot",
       "droppedBy": [],
       "prices": [],
-      "harvested": 66,
+      "harvested": 67,
       "zones": [
         "Fallen Pass",
         "Sungreet Strand",
@@ -8373,6 +8345,12 @@
           "rate": 0.5
         },
         {
+          "mob": "Felix Rathmere",
+          "drops": 1,
+          "corpses": 7,
+          "rate": 0.14285714285714285
+        },
+        {
           "mob": "a road deacon",
           "drops": 1,
           "corpses": 11,
@@ -8382,8 +8360,8 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Shallow Shoals",
         "Fallen Pass",
+        "Shallow Shoals",
         "Glass Flats"
       ]
     },
@@ -8530,15 +8508,15 @@
         },
         {
           "mob": "a grizzly bear",
-          "drops": 5,
-          "corpses": 13,
-          "rate": 0.38461538461538464
+          "drops": 4,
+          "corpses": 11,
+          "rate": 0.36363636363636365
         },
         {
           "mob": "a cave bear",
-          "drops": 2,
-          "corpses": 8,
-          "rate": 0.25
+          "drops": 1,
+          "corpses": 7,
+          "rate": 0.14285714285714285
         }
       ],
       "prices": [],
@@ -8567,9 +8545,9 @@
         },
         {
           "mob": "a forest stalker",
-          "drops": 7,
-          "corpses": 16,
-          "rate": 0.4375
+          "drops": 5,
+          "corpses": 11,
+          "rate": 0.45454545454545453
         },
         {
           "mob": "a dismal cur",
@@ -8623,7 +8601,7 @@
       "name": "Moonveil",
       "droppedBy": [],
       "prices": [],
-      "harvested": 34,
+      "harvested": 29,
       "zones": [
         "Keeper's Bight",
         "Scarwood",
@@ -8649,6 +8627,12 @@
       "gameId": "a72960443f1011e142fc792c",
       "name": "Mushroom",
       "droppedBy": [
+        {
+          "mob": "Felix Rathmere",
+          "drops": 1,
+          "corpses": 7,
+          "rate": 0.14285714285714285
+        },
         {
           "mob": "a captured dockhand",
           "drops": 1,
@@ -8711,7 +8695,8 @@
         "Sungreet Strand",
         "Blacktide Bay",
         "Grain Cellar",
-        "Glass Flats"
+        "Glass Flats",
+        "Fallen Pass"
       ]
     },
     {
@@ -8964,6 +8949,12 @@
           "rate": 0.2916666666666667
         },
         {
+          "mob": "Felix Rathmere",
+          "drops": 2,
+          "corpses": 7,
+          "rate": 0.2857142857142857
+        },
+        {
           "mob": "a road deacon",
           "drops": 3,
           "corpses": 11,
@@ -8978,8 +8969,8 @@
       ],
       "harvested": 0,
       "zones": [
-        "Glass Flats",
         "Fallen Pass",
+        "Glass Flats",
         "Shallow Shoals"
       ]
     },
@@ -8990,9 +8981,9 @@
       "droppedBy": [
         {
           "mob": "Felix Rathmere",
-          "drops": 1,
-          "corpses": 2,
-          "rate": 0.5
+          "drops": 3,
+          "corpses": 7,
+          "rate": 0.42857142857142855
         }
       ],
       "prices": [],
@@ -9331,8 +9322,8 @@
         {
           "mob": "a forest drakeling",
           "drops": 1,
-          "corpses": 4,
-          "rate": 0.25
+          "corpses": 2,
+          "rate": 0.5
         },
         {
           "mob": "a green drake",
@@ -9383,8 +9374,8 @@
         {
           "mob": "a cave bear",
           "drops": 1,
-          "corpses": 8,
-          "rate": 0.125
+          "corpses": 7,
+          "rate": 0.14285714285714285
         }
       ],
       "prices": [
@@ -9489,8 +9480,8 @@
         {
           "mob": "a cave bear",
           "drops": 3,
-          "corpses": 8,
-          "rate": 0.375
+          "corpses": 7,
+          "rate": 0.42857142857142855
         },
         {
           "mob": "a fat cave bear",
@@ -9500,9 +9491,9 @@
         },
         {
           "mob": "a grizzly bear",
-          "drops": 4,
-          "corpses": 13,
-          "rate": 0.3076923076923077
+          "drops": 2,
+          "corpses": 11,
+          "rate": 0.18181818181818182
         }
       ],
       "prices": [
@@ -9564,8 +9555,8 @@
         {
           "mob": "a hill giant",
           "drops": 7,
-          "corpses": 10,
-          "rate": 0.7
+          "corpses": 9,
+          "rate": 0.7777777777777778
         }
       ],
       "prices": [],
@@ -9590,12 +9581,6 @@
           "drops": 4,
           "corpses": 7,
           "rate": 0.5714285714285714
-        },
-        {
-          "mob": "Felix Rathmere",
-          "drops": 1,
-          "corpses": 2,
-          "rate": 0.5
         },
         {
           "mob": "a Benu Dhai priest",
@@ -9625,6 +9610,12 @@
           "mob": "a Plagueborn scholar",
           "drops": 4,
           "corpses": 14,
+          "rate": 0.2857142857142857
+        },
+        {
+          "mob": "Felix Rathmere",
+          "drops": 2,
+          "corpses": 7,
           "rate": 0.2857142857142857
         },
         {
@@ -9942,16 +9933,16 @@
       "name": "Raw Wolf Meat",
       "droppedBy": [
         {
-          "mob": "a forest stalker",
-          "drops": 8,
-          "corpses": 16,
-          "rate": 0.5
-        },
-        {
           "mob": "a dire wolf patroller",
           "drops": 1,
           "corpses": 2,
           "rate": 0.5
+        },
+        {
+          "mob": "a forest stalker",
+          "drops": 5,
+          "corpses": 11,
+          "rate": 0.45454545454545453
         },
         {
           "mob": "a timber wolf",
@@ -10043,7 +10034,7 @@
       "name": "Resin",
       "droppedBy": [],
       "prices": [],
-      "harvested": 366,
+      "harvested": 347,
       "zones": [
         "Sungreet Strand",
         "Keeper's Bight"
@@ -10060,7 +10051,7 @@
           "count": 7
         }
       ],
-      "harvested": 229,
+      "harvested": 224,
       "zones": [
         "Sungreet Strand",
         "Scarwood",
@@ -11688,9 +11679,9 @@
         },
         {
           "mob": "a forest stalker",
-          "drops": 5,
-          "corpses": 16,
-          "rate": 0.3125
+          "drops": 4,
+          "corpses": 11,
+          "rate": 0.36363636363636365
         },
         {
           "mob": "a dismal cur",
@@ -11724,14 +11715,14 @@
         {
           "mob": "a grizzly bear",
           "drops": 10,
-          "corpses": 13,
-          "rate": 0.7692307692307693
+          "corpses": 11,
+          "rate": 0.9090909090909091
         },
         {
           "mob": "a cave bear",
-          "drops": 6,
-          "corpses": 8,
-          "rate": 0.75
+          "drops": 5,
+          "corpses": 7,
+          "rate": 0.7142857142857143
         },
         {
           "mob": "a fat cave bear",
@@ -11792,9 +11783,9 @@
         },
         {
           "mob": "a forest stalker",
-          "drops": 10,
-          "corpses": 16,
-          "rate": 0.625
+          "drops": 6,
+          "corpses": 11,
+          "rate": 0.5454545454545454
         },
         {
           "mob": "a dismal cur",
@@ -11819,8 +11810,8 @@
       ],
       "harvested": 0,
       "zones": [
-        "Keeper's Bight",
         "Sungreet Strand",
+        "Keeper's Bight",
         "Scarwood"
       ]
     },
@@ -12216,8 +12207,8 @@
         {
           "mob": "a hill giant",
           "drops": 2,
-          "corpses": 10,
-          "rate": 0.2
+          "corpses": 9,
+          "rate": 0.2222222222222222
         }
       ],
       "prices": [],
@@ -12232,7 +12223,7 @@
       "name": "Stranglevine",
       "droppedBy": [],
       "prices": [],
-      "harvested": 62,
+      "harvested": 64,
       "zones": [
         "Fallen Pass"
       ]
@@ -13095,12 +13086,6 @@
       "name": "Tattered Leather Bracer",
       "droppedBy": [
         {
-          "mob": "a hill giant",
-          "drops": 1,
-          "corpses": 10,
-          "rate": 0.1
-        },
-        {
           "mob": "a poacher pathfinder",
           "drops": 1,
           "corpses": 128,
@@ -13116,8 +13101,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Keeper's Bight",
-        "Scarwood"
+        "Keeper's Bight"
       ]
     },
     {
@@ -13353,8 +13337,8 @@
         {
           "mob": "Felix Rathmere",
           "drops": 1,
-          "corpses": 2,
-          "rate": 0.5
+          "corpses": 7,
+          "rate": 0.14285714285714285
         }
       ],
       "prices": [],
@@ -13856,8 +13840,8 @@
         {
           "mob": "a cave bear",
           "drops": 3,
-          "corpses": 8,
-          "rate": 0.375
+          "corpses": 7,
+          "rate": 0.42857142857142855
         }
       ],
       "prices": [],
@@ -14056,7 +14040,7 @@
       "name": "Whispering Sage",
       "droppedBy": [],
       "prices": [],
-      "harvested": 67,
+      "harvested": 61,
       "zones": [
         "Sungreet Strand",
         "Keeper's Bight",
@@ -14112,7 +14096,7 @@
       "name": "Wood",
       "droppedBy": [],
       "prices": [],
-      "harvested": 199,
+      "harvested": 183,
       "zones": [
         "Keeper's Bight",
         "Sungreet Strand"
@@ -14595,14 +14579,14 @@
     }
   ],
   "harvest": {
-    "Coal": 1044,
-    "Rigid Stone": 229,
-    "Moonveil": 34,
-    "Whispering Sage": 67,
-    "Wood": 199,
-    "Resin": 366,
+    "Wood": 183,
+    "Resin": 347,
+    "Whispering Sage": 61,
+    "Moonveil": 29,
     "Tin Ore": 107,
+    "Coal": 1021,
     "Platinum Ore": 147,
+    "Rigid Stone": 224,
     "Ruby": 6,
     "Copper Ore": 130,
     "Clouded Crystallized Magic": 7,
@@ -14616,7 +14600,7 @@
     "Emerald": 10,
     "Cat's Eye Agate": 8,
     "Limestone": 479,
-    "Ironroot": 66,
+    "Ironroot": 67,
     "Nomad's Grace": 31,
     "Iron Ore": 391,
     "Weighty Stone": 118,
@@ -14627,7 +14611,7 @@
     "Imperfect Jade": 6,
     "Shining Crystallized Magic": 5,
     "Lionleaf": 12,
-    "Enchanted Frond": 4,
+    "Enchanted Frond": 5,
     "Imperfect Sapphire": 2,
     "Silver Ore": 21,
     "Jagged Stone": 26,
@@ -14645,7 +14629,7 @@
     "Flawed Cat's Eye Agate": 1,
     "Sylvine": 3,
     "Ghost Poppy": 39,
-    "Stranglevine": 62,
+    "Stranglevine": 64,
     "Imperfect Peridot": 4,
     "Duneleaf": 106,
     "Magic Frond": 2,
@@ -14659,62 +14643,62 @@
   "harvestNodes": [
     {
       "name": "Coal",
-      "pulls": 1191,
+      "pulls": 1168,
       "yields": [
         {
           "res": "Coal",
-          "count": 1044,
-          "rate": 0.8765743073047859
+          "count": 1021,
+          "rate": 0.8741438356164384
         },
         {
           "res": "Rigid Stone",
-          "count": 229,
-          "rate": 0.19227539882451722
+          "count": 224,
+          "rate": 0.1917808219178082
         },
         {
           "res": "Platinum Ore",
           "count": 147,
-          "rate": 0.12342569269521411
+          "rate": 0.12585616438356165
         },
         {
           "res": "Brilliant Crystallized Magic",
           "count": 15,
-          "rate": 0.012594458438287154
+          "rate": 0.012842465753424657
         },
         {
           "res": "Emerald",
           "count": 10,
-          "rate": 0.008396305625524769
+          "rate": 0.008561643835616438
         },
         {
           "res": "Peridot",
           "count": 9,
-          "rate": 0.007556675062972292
+          "rate": 0.007705479452054794
         },
         {
           "res": "Cat's Eye Agate",
           "count": 8,
-          "rate": 0.006717044500419815
+          "rate": 0.00684931506849315
         },
         {
           "res": "Jade",
           "count": 7,
-          "rate": 0.005877413937867338
+          "rate": 0.0059931506849315065
         },
         {
           "res": "Ruby",
           "count": 6,
-          "rate": 0.005037783375314861
+          "rate": 0.005136986301369863
         },
         {
           "res": "Diamond",
           "count": 6,
-          "rate": 0.005037783375314861
+          "rate": 0.005136986301369863
         },
         {
           "res": "Sapphire",
           "count": 4,
-          "rate": 0.0033585222502099076
+          "rate": 0.003424657534246575
         }
       ],
       "zones": [
@@ -14789,32 +14773,32 @@
     },
     {
       "name": "Resin & Wood",
-      "pulls": 301,
+      "pulls": 285,
       "yields": [
         {
           "res": "Resin",
-          "count": 265,
-          "rate": 0.8803986710963455
+          "count": 252,
+          "rate": 0.8842105263157894
         },
         {
           "res": "Wood",
-          "count": 199,
-          "rate": 0.6611295681063123
+          "count": 183,
+          "rate": 0.6421052631578947
         },
         {
           "res": "Fine Wood",
           "count": 86,
-          "rate": 0.2857142857142857
+          "rate": 0.3017543859649123
         },
         {
           "res": "Ironbark Wood",
           "count": 13,
-          "rate": 0.04318936877076412
+          "rate": 0.0456140350877193
         },
         {
           "res": "Whisperpine Wood",
           "count": 3,
-          "rate": 0.009966777408637873
+          "rate": 0.010526315789473684
         }
       ],
       "zones": [
@@ -15051,17 +15035,17 @@
     },
     {
       "name": "Ironroot",
-      "pulls": 47,
+      "pulls": 48,
       "yields": [
         {
           "res": "Ironroot",
-          "count": 47,
+          "count": 48,
           "rate": 1
         },
         {
           "res": "Enchanted Frond",
           "count": 2,
-          "rate": 0.0425531914893617
+          "rate": 0.041666666666666664
         }
       ],
       "zones": [
@@ -15072,17 +15056,17 @@
     },
     {
       "name": "Whispering Sage",
-      "pulls": 46,
+      "pulls": 41,
       "yields": [
         {
           "res": "Whispering Sage",
-          "count": 46,
+          "count": 41,
           "rate": 1
         },
         {
           "res": "Magic Frond",
           "count": 2,
-          "rate": 0.043478260869565216
+          "rate": 0.04878048780487805
         }
       ],
       "zones": [
@@ -15093,17 +15077,17 @@
     },
     {
       "name": "Stranglevine",
-      "pulls": 37,
+      "pulls": 38,
       "yields": [
         {
           "res": "Stranglevine",
-          "count": 37,
+          "count": 38,
           "rate": 1
         },
         {
           "res": "Enchanted Frond",
-          "count": 1,
-          "rate": 0.02702702702702703
+          "count": 2,
+          "rate": 0.05263157894736842
         }
       ],
       "zones": [
@@ -15183,20 +15167,6 @@
       ]
     },
     {
-      "name": "Herbs - Keeper's Bight",
-      "pulls": 14,
-      "yields": [
-        {
-          "res": "Moonveil",
-          "count": 14,
-          "rate": 1
-        }
-      ],
-      "zones": [
-        "Keeper's Bight"
-      ]
-    },
-    {
       "name": "Silver Ore",
       "pulls": 13,
       "yields": [
@@ -15214,6 +15184,20 @@
       "zones": [
         "Scarwood",
         "Sungreet Strand"
+      ]
+    },
+    {
+      "name": "Herbs - Keeper's Bight",
+      "pulls": 11,
+      "yields": [
+        {
+          "res": "Moonveil",
+          "count": 11,
+          "rate": 1
+        }
+      ],
+      "zones": [
+        "Keeper's Bight"
       ]
     },
     {
