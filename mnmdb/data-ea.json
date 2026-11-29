@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T08:00:16.080Z",
+  "generatedAt": "2026-11-29T20:00:09.256Z",
   "source": "mnm-tools",
-  "ledgerFiles": 61,
-  "events": 13989,
+  "ledgerFiles": 63,
+  "events": 14425,
   "era": "early-access",
   "servers": [
     "estaire"
@@ -10,7 +10,7 @@
   "contributors": [
     {
       "character": "Boisterous",
-      "events": 13989
+      "events": 14425
     }
   ],
   "contributorCount": 1,
@@ -1439,15 +1439,16 @@
       "corpses": 1
     },
     "a rotting skeleton": {
-      "kills": 1,
+      "kills": 3,
       "drops": {
-        "Bone Chips": 1
+        "Bone Chips": 1,
+        "Cloth Scraps": 1
       },
       "zones": {
-        "Night Harbor": 3
+        "Night Harbor": 7
       },
-      "coin": 2,
-      "corpses": 1
+      "coin": 4,
+      "corpses": 2
     },
     "a great bight shark": {
       "kills": 0,
@@ -2180,6 +2181,100 @@
       "coin": 1148,
       "corpses": 2
     },
+    "a cultist lookout": {
+      "kills": 46,
+      "drops": {
+        "Leather Scraps": 5,
+        "Raw Human Meat": 10,
+        "Rusty Iron Chain Boots": 1,
+        "Imperfect Peridot": 1,
+        "Tattered Leather Leggings": 1,
+        "Ornate Medallion": 14,
+        "Cotton Scraps": 10,
+        "Bell Pepper": 2,
+        "Dark Focusing Crystal": 4,
+        "Onion": 1,
+        "Rusty Iron Plate Girdle": 1,
+        "Rusty Iron Plate Cloak": 1,
+        "Rusty Iron Scythe": 1,
+        "Rusty Iron War Lance": 1,
+        "Potato": 1,
+        "Iron Scraps": 3,
+        "Rusty Iron Tower Shield": 1,
+        "Cabbage": 2,
+        "Tomato": 2,
+        "Tattered Leather Gorget": 1,
+        "Tattered Leather Gloves": 1,
+        "Carrot": 1,
+        "Rusty Iron Dagger": 1
+      },
+      "zones": {
+        "Glass Flats": 119
+      },
+      "coin": 8774,
+      "corpses": 38
+    },
+    "a cultist guard": {
+      "kills": 33,
+      "drops": {
+        "Leather Scraps": 7,
+        "Ornate Medallion": 11,
+        "Tomato": 2,
+        "Rusty Iron Chain Wristguard": 1,
+        "Raw Human Meat": 4,
+        "Mushroom": 1,
+        "Tattered Leather Leggings": 1,
+        "Imperfect Cat's Eye Agate": 1,
+        "Rusty Iron Plate Cloak": 2,
+        "Dark Focusing Crystal": 2,
+        "Iron Scraps": 2,
+        "Rusty Iron Plate Pauldrons": 1,
+        "Celery": 2,
+        "Rusty Iron Plate Boots": 1,
+        "Rusty Iron Plate Breastplate": 1,
+        "Rusty Iron Chain Cloak": 1,
+        "Lemon": 1
+      },
+      "zones": {
+        "Glass Flats": 84
+      },
+      "coin": 7362,
+      "corpses": 24
+    },
+    "a cult initiate": {
+      "kills": 44,
+      "drops": {
+        "Linen Scraps": 10,
+        "Ornate Medallion": 11,
+        "Onion": 1,
+        "Rusty Steel Chain Coif": 1,
+        "Ruby": 1,
+        "Raw Human Meat": 3,
+        "Padded Leather Scraps": 5,
+        "Carrot": 2,
+        "Peridot": 1,
+        "Rusty Steel Plate Girdle": 1,
+        "Lemon": 1,
+        "Cat's Eye Agate": 1,
+        "Rusty Steel Kite Shield": 1,
+        "Rusty Steel Scythe": 1,
+        "Steel Scraps": 1,
+        "Cabbage": 2,
+        "Rusty Steel Battle Axe": 1,
+        "Rusty Steel Plate Boots": 1,
+        "Emerald": 1,
+        "Tattered Padded Leather Gorget": 1,
+        "Rusty Steel Shortsword": 1,
+        "Rusty Steel Chain Gloves": 1,
+        "Cheese": 1,
+        "Potato": 1
+      },
+      "zones": {
+        "Glass Flats": 101
+      },
+      "coin": 9918,
+      "corpses": 37
+    },
     "an old elven skeleton": {
       "kills": 0,
       "drops": {
@@ -2627,6 +2722,49 @@
       },
       "coin": 534,
       "corpses": 3
+    },
+    "a hierophant": {
+      "kills": 0,
+      "drops": {
+        "Wool Scraps": 1,
+        "Simple Medallion": 1
+      },
+      "zones": {
+        "Night Harbor": 2
+      },
+      "coin": 0,
+      "corpses": 1
+    },
+    "a visiting cultist": {
+      "kills": 8,
+      "drops": {
+        "Tattered Padded Leather Cap": 1,
+        "Filigreed Medallion": 5,
+        "Raw Human Meat": 2,
+        "Linen Scraps": 2,
+        "Padded Leather Scraps": 2,
+        "Emerald": 1,
+        "Tattered Linen Belt": 1
+      },
+      "zones": {
+        "Glass Flats": 22
+      },
+      "coin": 2327,
+      "corpses": 8
+    },
+    "a heretical zealot": {
+      "kills": 2,
+      "drops": {
+        "Padded Leather Scraps": 1,
+        "Filigreed Medallion": 2,
+        "Raw Human Meat": 2,
+        "Celery": 1
+      },
+      "zones": {
+        "Glass Flats": 8
+      },
+      "coin": 497,
+      "corpses": 2
     }
   },
   "items": [
@@ -2790,6 +2928,12 @@
           "drops": 1,
           "corpses": 11,
           "rate": 0.09090909090909091
+        },
+        {
+          "mob": "a cultist lookout",
+          "drops": 2,
+          "corpses": 38,
+          "rate": 0.05263157894736842
         },
         {
           "mob": "a grizzled smuggler",
@@ -2988,12 +3132,6 @@
           "rate": 1
         },
         {
-          "mob": "a rotting skeleton",
-          "drops": 1,
-          "corpses": 1,
-          "rate": 1
-        },
-        {
           "mob": "an old elven skeleton",
           "drops": 1,
           "corpses": 1,
@@ -3016,6 +3154,12 @@
           "drops": 9,
           "corpses": 16,
           "rate": 0.5625
+        },
+        {
+          "mob": "a rotting skeleton",
+          "drops": 1,
+          "corpses": 2,
+          "rate": 0.5
         },
         {
           "mob": "a Plagueborn citizen",
@@ -3087,6 +3231,34 @@
       "zones": [
         "Fallen Pass"
       ]
+    },
+    {
+      "id": "bronze_dagger",
+      "gameId": null,
+      "name": "Bronze Dagger",
+      "droppedBy": [],
+      "prices": [
+        {
+          "copper": 205,
+          "count": 9
+        }
+      ],
+      "harvested": 0,
+      "zones": []
+    },
+    {
+      "id": "bronze_longsword",
+      "gameId": null,
+      "name": "Bronze Longsword",
+      "droppedBy": [],
+      "prices": [
+        {
+          "copper": 241,
+          "count": 3
+        }
+      ],
+      "harvested": 0,
+      "zones": []
     },
     {
       "id": "bronze_scraps",
@@ -3277,6 +3449,18 @@
           "rate": 0.06097560975609756
         },
         {
+          "mob": "a cult initiate",
+          "drops": 2,
+          "corpses": 37,
+          "rate": 0.05405405405405406
+        },
+        {
+          "mob": "a cultist lookout",
+          "drops": 2,
+          "corpses": 38,
+          "rate": 0.05263157894736842
+        },
+        {
           "mob": "a grizzled raider",
           "drops": 1,
           "corpses": 21,
@@ -3400,6 +3584,12 @@
           "rate": 0.06666666666666667
         },
         {
+          "mob": "a cult initiate",
+          "drops": 2,
+          "corpses": 37,
+          "rate": 0.05405405405405406
+        },
+        {
           "mob": "a grizzled smuggler",
           "drops": 1,
           "corpses": 21,
@@ -3436,6 +3626,12 @@
           "rate": 0.027777777777777776
         },
         {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
+        },
+        {
           "mob": "a gruff farmhand",
           "drops": 2,
           "corpses": 87,
@@ -3468,15 +3664,23 @@
     },
     {
       "id": "cat_s_eye_agate",
-      "gameId": null,
+      "gameId": "395941e341213a975843e598",
       "name": "Cat's Eye Agate",
-      "droppedBy": [],
+      "droppedBy": [
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        }
+      ],
       "prices": [],
       "harvested": 8,
       "zones": [
         "Scarwood",
         "Sungreet Strand",
         "Shallow Shoals",
+        "Glass Flats",
         "Vale of Zintar"
       ]
     },
@@ -3486,10 +3690,22 @@
       "name": "Celery",
       "droppedBy": [
         {
+          "mob": "a heretical zealot",
+          "drops": 1,
+          "corpses": 2,
+          "rate": 0.5
+        },
+        {
           "mob": "a road captain",
           "drops": 1,
           "corpses": 9,
           "rate": 0.1111111111111111
+        },
+        {
+          "mob": "a cultist guard",
+          "drops": 2,
+          "corpses": 24,
+          "rate": 0.08333333333333333
         },
         {
           "mob": "a grizzled raider",
@@ -3582,6 +3798,12 @@
           "drops": 3,
           "corpses": 106,
           "rate": 0.02830188679245283
+        },
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
         },
         {
           "mob": "a gruff farmhand",
@@ -3907,6 +4129,12 @@
           "rate": 0.6666666666666666
         },
         {
+          "mob": "a rotting skeleton",
+          "drops": 1,
+          "corpses": 2,
+          "rate": 0.5
+        },
+        {
           "mob": "a filthy henchman",
           "drops": 1,
           "corpses": 3,
@@ -3919,6 +4147,7 @@
         "Sungreet Strand",
         "Blacktide Bay",
         "Tomb of the Last Wyrmsbane",
+        "Night Harbor",
         "Keeper's Bight",
         "Evershade Weald"
       ]
@@ -5315,6 +5544,12 @@
           "rate": 0.2717391304347826
         },
         {
+          "mob": "a cultist lookout",
+          "drops": 10,
+          "corpses": 38,
+          "rate": 0.2631578947368421
+        },
+        {
           "mob": "a Plagueborn watchman",
           "drops": 12,
           "corpses": 48,
@@ -5392,8 +5627,8 @@
       "zones": [
         "Keeper's Bight",
         "Fallen Pass",
-        "Grain Cellar",
         "Glass Flats",
+        "Grain Cellar",
         "Shallow Shoals",
         "Caves of Irem",
         "Vale of Zintar"
@@ -5646,6 +5881,30 @@
       "harvested": 0,
       "zones": [
         "Night Harbor"
+      ]
+    },
+    {
+      "id": "dark_focusing_crystal",
+      "gameId": "b159133e7d6a12240259c276",
+      "name": "Dark Focusing Crystal",
+      "droppedBy": [
+        {
+          "mob": "a cultist lookout",
+          "drops": 4,
+          "corpses": 38,
+          "rate": 0.10526315789473684
+        },
+        {
+          "mob": "a cultist guard",
+          "drops": 2,
+          "corpses": 24,
+          "rate": 0.08333333333333333
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
       ]
     },
     {
@@ -5931,14 +6190,28 @@
     },
     {
       "id": "emerald",
-      "gameId": null,
+      "gameId": "428a378f5f8e109bfada98ef",
       "name": "Emerald",
-      "droppedBy": [],
+      "droppedBy": [
+        {
+          "mob": "a visiting cultist",
+          "drops": 1,
+          "corpses": 8,
+          "rate": 0.125
+        },
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        }
+      ],
       "prices": [],
       "harvested": 10,
       "zones": [
         "Sungreet Strand",
         "Shallow Shoals",
+        "Glass Flats",
         "Scarwood"
       ]
     },
@@ -5989,6 +6262,30 @@
       "harvested": 0,
       "zones": [
         "Fallen Pass"
+      ]
+    },
+    {
+      "id": "filigreed_medallion",
+      "gameId": "ca00985eef202eb19ac404fb",
+      "name": "Filigreed Medallion",
+      "droppedBy": [
+        {
+          "mob": "a heretical zealot",
+          "drops": 2,
+          "corpses": 2,
+          "rate": 1
+        },
+        {
+          "mob": "a visiting cultist",
+          "drops": 5,
+          "corpses": 8,
+          "rate": 0.625
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
       ]
     },
     {
@@ -7212,6 +7509,12 @@
           "rate": 0.1
         },
         {
+          "mob": "a cultist guard",
+          "drops": 1,
+          "corpses": 24,
+          "rate": 0.041666666666666664
+        },
+        {
           "mob": "a poacher bruiser",
           "drops": 4,
           "corpses": 280,
@@ -7236,7 +7539,8 @@
       "zones": [
         "Keeper's Bight",
         "Shallow Shoals",
-        "Fallen Pass"
+        "Fallen Pass",
+        "Glass Flats"
       ]
     },
     {
@@ -7406,6 +7710,12 @@
           "rate": 0.08333333333333333
         },
         {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
+        },
+        {
           "mob": "a poacher bruiser",
           "drops": 1,
           "corpses": 280,
@@ -7427,6 +7737,7 @@
         "Fallen Pass",
         "Keeper's Bight",
         "Grain Cellar",
+        "Glass Flats",
         "Shallow Shoals"
       ]
     },
@@ -7604,7 +7915,7 @@
       "name": "Iron Ore",
       "droppedBy": [],
       "prices": [],
-      "harvested": 391,
+      "harvested": 395,
       "zones": [
         "Fallen Pass",
         "Shallow Shoals",
@@ -7735,6 +8046,18 @@
           "drops": 1,
           "corpses": 10,
           "rate": 0.1
+        },
+        {
+          "mob": "a cultist guard",
+          "drops": 2,
+          "corpses": 24,
+          "rate": 0.08333333333333333
+        },
+        {
+          "mob": "a cultist lookout",
+          "drops": 3,
+          "corpses": 38,
+          "rate": 0.07894736842105263
         },
         {
           "mob": "a Plagueborn citizen",
@@ -8041,6 +8364,12 @@
           "rate": 0.3333333333333333
         },
         {
+          "mob": "a cultist guard",
+          "drops": 7,
+          "corpses": 24,
+          "rate": 0.2916666666666667
+        },
+        {
           "mob": "a grizzled smuggler",
           "drops": 6,
           "corpses": 21,
@@ -8155,6 +8484,12 @@
           "rate": 0.14285714285714285
         },
         {
+          "mob": "a cultist lookout",
+          "drops": 5,
+          "corpses": 38,
+          "rate": 0.13157894736842105
+        },
+        {
           "mob": "a ghostly fighter",
           "drops": 1,
           "corpses": 8,
@@ -8202,9 +8537,9 @@
       "zones": [
         "Keeper's Bight",
         "Fallen Pass",
+        "Glass Flats",
         "Shallow Shoals",
         "Grain Cellar",
-        "Glass Flats",
         "Caves of Irem",
         "Vale of Zintar"
       ]
@@ -8263,6 +8598,12 @@
           "rate": 0.041666666666666664
         },
         {
+          "mob": "a cultist guard",
+          "drops": 1,
+          "corpses": 24,
+          "rate": 0.041666666666666664
+        },
+        {
           "mob": "a corrupt clergyman",
           "drops": 2,
           "corpses": 57,
@@ -8273,6 +8614,12 @@
           "drops": 3,
           "corpses": 106,
           "rate": 0.02830188679245283
+        },
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
         },
         {
           "mob": "a hired tracker",
@@ -8312,6 +8659,7 @@
         "Keeper's Bight",
         "Fallen Pass",
         "Blacktide Bay",
+        "Glass Flats",
         "Grain Cellar",
         "Shallow Shoals"
       ]
@@ -8347,6 +8695,18 @@
           "rate": 0.5
         },
         {
+          "mob": "a cult initiate",
+          "drops": 10,
+          "corpses": 37,
+          "rate": 0.2702702702702703
+        },
+        {
+          "mob": "a visiting cultist",
+          "drops": 2,
+          "corpses": 8,
+          "rate": 0.25
+        },
+        {
           "mob": "Felix Rathmere",
           "drops": 1,
           "corpses": 9,
@@ -8362,9 +8722,9 @@
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Glass Flats",
         "Fallen Pass",
-        "Shallow Shoals",
-        "Glass Flats"
+        "Shallow Shoals"
       ]
     },
     {
@@ -8648,6 +9008,12 @@
           "rate": 0.08333333333333333
         },
         {
+          "mob": "a cultist guard",
+          "drops": 1,
+          "corpses": 24,
+          "rate": 0.041666666666666664
+        },
+        {
           "mob": "a seasoned marauder",
           "drops": 1,
           "corpses": 28,
@@ -8696,8 +9062,8 @@
         "Keeper's Bight",
         "Sungreet Strand",
         "Blacktide Bay",
-        "Grain Cellar",
         "Glass Flats",
+        "Grain Cellar",
         "Fallen Pass"
       ]
     },
@@ -8793,6 +9159,18 @@
           "rate": 0.03125
         },
         {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        },
+        {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
+        },
+        {
           "mob": "a poacher bruiser",
           "drops": 7,
           "corpses": 280,
@@ -8834,7 +9212,8 @@
         "Keeper's Bight",
         "Sungreet Strand",
         "Fallen Pass",
-        "Shallow Shoals"
+        "Shallow Shoals",
+        "Glass Flats"
       ]
     },
     {
@@ -8909,6 +9288,12 @@
           "rate": 0.5
         },
         {
+          "mob": "a cultist guard",
+          "drops": 11,
+          "corpses": 24,
+          "rate": 0.4583333333333333
+        },
+        {
           "mob": "a grizzled raider",
           "drops": 9,
           "corpses": 21,
@@ -8925,6 +9310,12 @@
           "drops": 9,
           "corpses": 24,
           "rate": 0.375
+        },
+        {
+          "mob": "a cultist lookout",
+          "drops": 14,
+          "corpses": 38,
+          "rate": 0.3684210526315789
         },
         {
           "mob": "Captain Haring",
@@ -8951,6 +9342,12 @@
           "rate": 0.3333333333333333
         },
         {
+          "mob": "a cult initiate",
+          "drops": 11,
+          "corpses": 37,
+          "rate": 0.2972972972972973
+        },
+        {
           "mob": "a Plagueborn watchman",
           "drops": 14,
           "corpses": 48,
@@ -8971,8 +9368,8 @@
       ],
       "harvested": 0,
       "zones": [
-        "Fallen Pass",
         "Glass Flats",
+        "Fallen Pass",
         "Shallow Shoals"
       ]
     },
@@ -9004,11 +9401,30 @@
           "drops": 1,
           "corpses": 2,
           "rate": 0.5
+        },
+        {
+          "mob": "a heretical zealot",
+          "drops": 1,
+          "corpses": 2,
+          "rate": 0.5
+        },
+        {
+          "mob": "a visiting cultist",
+          "drops": 2,
+          "corpses": 8,
+          "rate": 0.25
+        },
+        {
+          "mob": "a cult initiate",
+          "drops": 5,
+          "corpses": 37,
+          "rate": 0.13513513513513514
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Glass Flats",
         "Shallow Shoals"
       ]
     },
@@ -9032,15 +9448,23 @@
     },
     {
       "id": "peridot",
-      "gameId": null,
+      "gameId": "5c62ca458638181c5fb1b2ae",
       "name": "Peridot",
-      "droppedBy": [],
+      "droppedBy": [
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        }
+      ],
       "prices": [],
       "harvested": 9,
       "zones": [
         "Shallow Shoals",
         "Sungreet Strand",
-        "Scarwood"
+        "Scarwood",
+        "Glass Flats"
       ]
     },
     {
@@ -9277,6 +9701,18 @@
           "rate": 0.027777777777777776
         },
         {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        },
+        {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
+        },
+        {
           "mob": "a gruff farmhand",
           "drops": 2,
           "corpses": 87,
@@ -9312,6 +9748,7 @@
         "Keeper's Bight",
         "Sungreet Strand",
         "Fallen Pass",
+        "Glass Flats",
         "Shallow Shoals",
         "Grain Cellar"
       ]
@@ -9591,6 +10028,12 @@
       "name": "Raw Human Meat",
       "droppedBy": [
         {
+          "mob": "a heretical zealot",
+          "drops": 2,
+          "corpses": 2,
+          "rate": 1
+        },
+        {
           "mob": "a Plagueborn chaplain",
           "drops": 3,
           "corpses": 5,
@@ -9651,6 +10094,12 @@
           "rate": 0.275
         },
         {
+          "mob": "a cultist lookout",
+          "drops": 10,
+          "corpses": 38,
+          "rate": 0.2631578947368421
+        },
+        {
           "mob": "a hired tracker",
           "drops": 21,
           "corpses": 82,
@@ -9672,6 +10121,12 @@
           "mob": "a grim farmhand",
           "drops": 1,
           "corpses": 4,
+          "rate": 0.25
+        },
+        {
+          "mob": "a visiting cultist",
+          "drops": 2,
+          "corpses": 8,
           "rate": 0.25
         },
         {
@@ -9703,6 +10158,12 @@
           "drops": 18,
           "corpses": 96,
           "rate": 0.1875
+        },
+        {
+          "mob": "a cultist guard",
+          "drops": 4,
+          "corpses": 24,
+          "rate": 0.16666666666666666
         },
         {
           "mob": "a nefarious cultist",
@@ -9775,6 +10236,12 @@
           "drops": 1,
           "corpses": 12,
           "rate": 0.08333333333333333
+        },
+        {
+          "mob": "a cult initiate",
+          "drops": 3,
+          "corpses": 37,
+          "rate": 0.08108108108108109
         },
         {
           "mob": "a grizzled smuggler",
@@ -10054,10 +10521,11 @@
       "name": "Resin",
       "droppedBy": [],
       "prices": [],
-      "harvested": 347,
+      "harvested": 363,
       "zones": [
         "Sungreet Strand",
-        "Keeper's Bight"
+        "Keeper's Bight",
+        "Night Harbor"
       ]
     },
     {
@@ -10124,13 +10592,21 @@
     },
     {
       "id": "ruby",
-      "gameId": null,
+      "gameId": "32850b8e7b2c230f3d604ea9",
       "name": "Ruby",
-      "droppedBy": [],
+      "droppedBy": [
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        }
+      ],
       "prices": [],
       "harvested": 6,
       "zones": [
         "Scarwood",
+        "Glass Flats",
         "Sungreet Strand",
         "Shallow Shoals"
       ]
@@ -10246,6 +10722,12 @@
           "rate": 1
         },
         {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
+        },
+        {
           "mob": "a poacher pathfinder",
           "drops": 2,
           "corpses": 128,
@@ -10261,7 +10743,26 @@
       "harvested": 0,
       "zones": [
         "Grain Cellar",
-        "Keeper's Bight"
+        "Keeper's Bight",
+        "Glass Flats"
+      ]
+    },
+    {
+      "id": "rusty_iron_chain_cloak",
+      "gameId": "c304ec8bdde582fbfd3228ad",
+      "name": "Rusty Iron Chain Cloak",
+      "droppedBy": [
+        {
+          "mob": "a cultist guard",
+          "drops": 1,
+          "corpses": 24,
+          "rate": 0.041666666666666664
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
       ]
     },
     {
@@ -10535,6 +11036,12 @@
       "name": "Rusty Iron Chain Wristguard",
       "droppedBy": [
         {
+          "mob": "a cultist guard",
+          "drops": 1,
+          "corpses": 24,
+          "rate": 0.041666666666666664
+        },
+        {
           "mob": "a seasoned marauder",
           "drops": 1,
           "corpses": 28,
@@ -10550,8 +11057,8 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Keeper's Bight",
-        "Glass Flats"
+        "Glass Flats",
+        "Keeper's Bight"
       ]
     },
     {
@@ -10576,6 +11083,12 @@
           "drops": 1,
           "corpses": 24,
           "rate": 0.041666666666666664
+        },
+        {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
         },
         {
           "mob": "a poacher bruiser",
@@ -10930,6 +11443,12 @@
       "name": "Rusty Iron Plate Boots",
       "droppedBy": [
         {
+          "mob": "a cultist guard",
+          "drops": 1,
+          "corpses": 24,
+          "rate": 0.041666666666666664
+        },
+        {
           "mob": "a Plagueborn knight",
           "drops": 1,
           "corpses": 24,
@@ -10945,6 +11464,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Glass Flats",
         "Keeper's Bight",
         "Fallen Pass"
       ]
@@ -10990,6 +11510,12 @@
           "rate": 0.05555555555555555
         },
         {
+          "mob": "a cultist guard",
+          "drops": 1,
+          "corpses": 24,
+          "rate": 0.041666666666666664
+        },
+        {
           "mob": "a Plagueborn citizen",
           "drops": 1,
           "corpses": 92,
@@ -11005,6 +11531,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Glass Flats",
         "Fallen Pass",
         "Keeper's Bight",
         "Grain Cellar"
@@ -11046,6 +11573,12 @@
           "rate": 0.1
         },
         {
+          "mob": "a cultist guard",
+          "drops": 2,
+          "corpses": 24,
+          "rate": 0.08333333333333333
+        },
+        {
           "mob": "a skeletal farmer",
           "drops": 1,
           "corpses": 15,
@@ -11068,6 +11601,12 @@
           "drops": 3,
           "corpses": 92,
           "rate": 0.03260869565217391
+        },
+        {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
         },
         {
           "mob": "a poacher bruiser",
@@ -11096,8 +11635,8 @@
       ],
       "harvested": 0,
       "zones": [
-        "Keeper's Bight",
         "Glass Flats",
+        "Keeper's Bight",
         "Fallen Pass",
         "Grain Cellar",
         "Caves of Irem",
@@ -11168,6 +11707,12 @@
       "name": "Rusty Iron Plate Girdle",
       "droppedBy": [
         {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
+        },
+        {
           "mob": "a Plagueborn citizen",
           "drops": 1,
           "corpses": 92,
@@ -11177,7 +11722,8 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Fallen Pass"
+        "Fallen Pass",
+        "Glass Flats"
       ]
     },
     {
@@ -11234,6 +11780,12 @@
           "drops": 1,
           "corpses": 21,
           "rate": 0.047619047619047616
+        },
+        {
+          "mob": "a cultist guard",
+          "drops": 1,
+          "corpses": 24,
+          "rate": 0.041666666666666664
         },
         {
           "mob": "a seasoned marauder",
@@ -11343,6 +11895,12 @@
           "drops": 1,
           "corpses": 24,
           "rate": 0.041666666666666664
+        },
+        {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
         },
         {
           "mob": "a Plagueborn citizen",
@@ -11481,6 +12039,12 @@
           "rate": 0.034482758620689655
         },
         {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
+        },
+        {
           "mob": "a Plagueborn watchman",
           "drops": 1,
           "corpses": 48,
@@ -11503,7 +12067,8 @@
       "harvested": 0,
       "zones": [
         "Keeper's Bight",
-        "Fallen Pass"
+        "Fallen Pass",
+        "Glass Flats"
       ]
     },
     {
@@ -11566,6 +12131,12 @@
           "drops": 1,
           "corpses": 12,
           "rate": 0.08333333333333333
+        },
+        {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
         },
         {
           "mob": "a Plagueborn citizen",
@@ -11633,6 +12204,60 @@
       ]
     },
     {
+      "id": "rusty_steel_battle_axe",
+      "gameId": "1a25fb31dde01a9656eb303c",
+      "name": "Rusty Steel Battle Axe",
+      "droppedBy": [
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
+      ]
+    },
+    {
+      "id": "rusty_steel_chain_coif",
+      "gameId": "e1468c1bc4da9bc5a92406b5",
+      "name": "Rusty Steel Chain Coif",
+      "droppedBy": [
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
+      ]
+    },
+    {
+      "id": "rusty_steel_chain_gloves",
+      "gameId": "43106170b7248ae9ba26858f",
+      "name": "Rusty Steel Chain Gloves",
+      "droppedBy": [
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
+      ]
+    },
+    {
       "id": "rusty_steel_greatsword",
       "gameId": "f4ae7baf0a0997457359eb34",
       "name": "Rusty Steel Greatsword",
@@ -11648,6 +12273,42 @@
       "harvested": 0,
       "zones": [
         "Fallen Pass"
+      ]
+    },
+    {
+      "id": "rusty_steel_kite_shield",
+      "gameId": "f90a8af3d186d6941e996db2",
+      "name": "Rusty Steel Kite Shield",
+      "droppedBy": [
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
+      ]
+    },
+    {
+      "id": "rusty_steel_plate_boots",
+      "gameId": "5030f0576801d2c41382ef8c",
+      "name": "Rusty Steel Plate Boots",
+      "droppedBy": [
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
       ]
     },
     {
@@ -11671,6 +12332,60 @@
       "harvested": 0,
       "zones": [
         "Fallen Pass"
+      ]
+    },
+    {
+      "id": "rusty_steel_plate_girdle",
+      "gameId": "6ba78075cfc764d9fb587b8e",
+      "name": "Rusty Steel Plate Girdle",
+      "droppedBy": [
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
+      ]
+    },
+    {
+      "id": "rusty_steel_scythe",
+      "gameId": "2d24877dc7ab9670c101eb10",
+      "name": "Rusty Steel Scythe",
+      "droppedBy": [
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
+      ]
+    },
+    {
+      "id": "rusty_steel_shortsword",
+      "gameId": "791d736cb8e710efaba2f921",
+      "name": "Rusty Steel Shortsword",
+      "droppedBy": [
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
       ]
     },
     {
@@ -11914,6 +12629,12 @@
           "rate": 1
         },
         {
+          "mob": "a hierophant",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
+        {
           "mob": "a Bloodchain champion",
           "drops": 2,
           "corpses": 3,
@@ -11987,7 +12708,8 @@
       "harvested": 0,
       "zones": [
         "Sungreet Strand",
-        "Blacktide Bay"
+        "Blacktide Bay",
+        "Night Harbor"
       ]
     },
     {
@@ -12229,12 +12951,19 @@
           "drops": 2,
           "corpses": 9,
           "rate": 0.2222222222222222
+        },
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Scarwood"
+        "Scarwood",
+        "Glass Flats"
       ]
     },
     {
@@ -13198,6 +13927,12 @@
           "rate": 0.047619047619047616
         },
         {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
+        },
+        {
           "mob": "a Plagueborn citizen",
           "drops": 1,
           "corpses": 92,
@@ -13230,6 +13965,12 @@
           "rate": 0.041666666666666664
         },
         {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
+        },
+        {
           "mob": "a poacher bruiser",
           "drops": 2,
           "corpses": 280,
@@ -13254,11 +13995,24 @@
           "drops": 1,
           "corpses": 7,
           "rate": 0.14285714285714285
+        },
+        {
+          "mob": "a cultist guard",
+          "drops": 1,
+          "corpses": 24,
+          "rate": 0.041666666666666664
+        },
+        {
+          "mob": "a cultist lookout",
+          "drops": 1,
+          "corpses": 38,
+          "rate": 0.02631578947368421
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Glass Flats",
         "Fallen Pass"
       ]
     },
@@ -13350,6 +14104,24 @@
       ]
     },
     {
+      "id": "tattered_linen_belt",
+      "gameId": "24c6296db305e6b2561b60ee",
+      "name": "Tattered Linen Belt",
+      "droppedBy": [
+        {
+          "mob": "a visiting cultist",
+          "drops": 1,
+          "corpses": 8,
+          "rate": 0.125
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
+      ]
+    },
+    {
       "id": "tattered_linen_gloves",
       "gameId": "011fa06268fefa531a3057b0",
       "name": "Tattered Linen Gloves",
@@ -13365,6 +14137,42 @@
       "harvested": 0,
       "zones": [
         "Fallen Pass"
+      ]
+    },
+    {
+      "id": "tattered_padded_leather_cap",
+      "gameId": "d77f5df3271e1066009cbb24",
+      "name": "Tattered Padded Leather Cap",
+      "droppedBy": [
+        {
+          "mob": "a visiting cultist",
+          "drops": 1,
+          "corpses": 8,
+          "rate": 0.125
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
+      ]
+    },
+    {
+      "id": "tattered_padded_leather_gorget",
+      "gameId": "5dea5dd0730d25b8815c4437",
+      "name": "Tattered Padded Leather Gorget",
+      "droppedBy": [
+        {
+          "mob": "a cult initiate",
+          "drops": 1,
+          "corpses": 37,
+          "rate": 0.02702702702702703
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Glass Flats"
       ]
     },
     {
@@ -13722,6 +14530,18 @@
           "rate": 0.08333333333333333
         },
         {
+          "mob": "a cultist guard",
+          "drops": 2,
+          "corpses": 24,
+          "rate": 0.08333333333333333
+        },
+        {
+          "mob": "a cultist lookout",
+          "drops": 2,
+          "corpses": 38,
+          "rate": 0.05263157894736842
+        },
+        {
           "mob": "a bodyguard",
           "drops": 5,
           "corpses": 106,
@@ -14061,7 +14881,7 @@
           "count": 6
         }
       ],
-      "harvested": 118,
+      "harvested": 119,
       "zones": [
         "Fallen Pass",
         "Shallow Shoals",
@@ -14130,10 +14950,11 @@
       "name": "Wood",
       "droppedBy": [],
       "prices": [],
-      "harvested": 183,
+      "harvested": 199,
       "zones": [
         "Keeper's Bight",
-        "Sungreet Strand"
+        "Sungreet Strand",
+        "Night Harbor"
       ]
     },
     {
@@ -14141,6 +14962,12 @@
       "gameId": "09a5d2baf931db48aee9cf9a",
       "name": "Wool Scraps",
       "droppedBy": [
+        {
+          "mob": "a hierophant",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
         {
           "mob": "a Bloodchain mindbreaker",
           "drops": 4,
@@ -14269,7 +15096,8 @@
         "Blacktide Bay",
         "Vale of Zintar",
         "Fallen Pass",
-        "Keeper's Bight"
+        "Keeper's Bight",
+        "Night Harbor"
       ]
     },
     {
@@ -14631,8 +15459,8 @@
     }
   ],
   "harvest": {
-    "Wood": 183,
-    "Resin": 347,
+    "Wood": 199,
+    "Resin": 363,
     "Whispering Sage": 61,
     "Moonveil": 29,
     "Tin Ore": 107,
@@ -14654,8 +15482,8 @@
     "Limestone": 479,
     "Ironroot": 67,
     "Nomad's Grace": 31,
-    "Iron Ore": 391,
-    "Weighty Stone": 118,
+    "Iron Ore": 395,
+    "Weighty Stone": 119,
     "Imperfect Ruby": 4,
     "Gold Ore": 87,
     "Imperfect Diamond": 3,
@@ -14764,57 +15592,57 @@
     },
     {
       "name": "Iron Ore",
-      "pulls": 391,
+      "pulls": 395,
       "yields": [
         {
           "res": "Iron Ore",
-          "count": 391,
+          "count": 395,
           "rate": 1
         },
         {
           "res": "Weighty Stone",
-          "count": 102,
-          "rate": 0.2608695652173913
+          "count": 103,
+          "rate": 0.2607594936708861
         },
         {
           "res": "Imperfect Jade",
           "count": 4,
-          "rate": 0.010230179028132993
+          "rate": 0.010126582278481013
         },
         {
           "res": "Imperfect Ruby",
           "count": 3,
-          "rate": 0.0076726342710997444
+          "rate": 0.007594936708860759
         },
         {
           "res": "Imperfect Diamond",
           "count": 3,
-          "rate": 0.0076726342710997444
+          "rate": 0.007594936708860759
         },
         {
           "res": "Shining Crystallized Magic",
           "count": 3,
-          "rate": 0.0076726342710997444
+          "rate": 0.007594936708860759
         },
         {
           "res": "Imperfect Cat's Eye Agate",
           "count": 2,
-          "rate": 0.005115089514066497
+          "rate": 0.005063291139240506
         },
         {
           "res": "Imperfect Sapphire",
           "count": 2,
-          "rate": 0.005115089514066497
+          "rate": 0.005063291139240506
         },
         {
           "res": "Imperfect Peridot",
           "count": 2,
-          "rate": 0.005115089514066497
+          "rate": 0.005063291139240506
         },
         {
           "res": "Imperfect Emerald",
           "count": 1,
-          "rate": 0.0025575447570332483
+          "rate": 0.002531645569620253
         }
       ],
       "zones": [
@@ -14825,37 +15653,38 @@
     },
     {
       "name": "Resin & Wood",
-      "pulls": 285,
+      "pulls": 301,
       "yields": [
         {
           "res": "Resin",
-          "count": 252,
-          "rate": 0.8842105263157894
+          "count": 263,
+          "rate": 0.8737541528239202
         },
         {
           "res": "Wood",
-          "count": 183,
-          "rate": 0.6421052631578947
+          "count": 199,
+          "rate": 0.6611295681063123
         },
         {
           "res": "Fine Wood",
           "count": 86,
-          "rate": 0.3017543859649123
+          "rate": 0.2857142857142857
         },
         {
           "res": "Ironbark Wood",
           "count": 13,
-          "rate": 0.0456140350877193
+          "rate": 0.04318936877076412
         },
         {
           "res": "Whisperpine Wood",
           "count": 3,
-          "rate": 0.010526315789473684
+          "rate": 0.009966777408637873
         }
       ],
       "zones": [
         "Sungreet Strand",
-        "Keeper's Bight"
+        "Keeper's Bight",
+        "Night Harbor"
       ]
     },
     {
