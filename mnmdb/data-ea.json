@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T08:00:17.036Z",
+  "generatedAt": "2026-12-01T20:00:08.947Z",
   "source": "mnm-tools",
-  "ledgerFiles": 64,
-  "events": 15130,
+  "ledgerFiles": 66,
+  "events": 15364,
   "era": "early-access",
   "servers": [
     "estaire"
@@ -10,7 +10,7 @@
   "contributors": [
     {
       "character": "Boisterous",
-      "events": 15130
+      "events": 15364
     }
   ],
   "contributorCount": 1,
@@ -1416,18 +1416,18 @@
     "a roaming shark": {
       "kills": 0,
       "drops": {
-        "Sleek Shark Skin": 24,
-        "Shark Fin": 17,
-        "Intact Shark Vertebra": 15,
-        "Smooth Shark Vertebra": 21,
-        "Raw Shark Meat": 13,
+        "Sleek Shark Skin": 29,
+        "Shark Fin": 22,
+        "Intact Shark Vertebra": 21,
+        "Smooth Shark Vertebra": 24,
+        "Raw Shark Meat": 17,
         "Spirit World Ch. 11": 1
       },
       "zones": {
-        "Shallow Shoals": 112
+        "Shallow Shoals": 138
       },
       "coin": 0,
-      "corpses": 48
+      "corpses": 58
     },
     "Sharkie": {
       "kills": 0,
@@ -3436,10 +3436,11 @@
       "name": "Brilliant Crystallized Magic",
       "droppedBy": [],
       "prices": [],
-      "harvested": 15,
+      "harvested": 17,
       "zones": [
         "Sungreet Strand",
-        "Scarwood"
+        "Scarwood",
+        "Shallow Shoals"
       ]
     },
     {
@@ -3957,12 +3958,12 @@
           "count": 1
         }
       ],
-      "harvested": 8,
+      "harvested": 9,
       "zones": [
         "Glass Flats",
         "Scarwood",
-        "Sungreet Strand",
         "Shallow Shoals",
+        "Sungreet Strand",
         "Vale of Zintar"
       ]
     },
@@ -4489,11 +4490,11 @@
           "count": 2
         }
       ],
-      "harvested": 1024,
+      "harvested": 1121,
       "zones": [
         "Sungreet Strand",
-        "Scarwood",
         "Shallow Shoals",
+        "Scarwood",
         "Fallen Pass",
         "Vale of Zintar",
         "Keeper's Bight"
@@ -6264,7 +6265,7 @@
       "name": "Diamond",
       "droppedBy": [],
       "prices": [],
-      "harvested": 6,
+      "harvested": 9,
       "zones": [
         "Shallow Shoals",
         "Sungreet Strand",
@@ -6578,11 +6579,11 @@
         }
       ],
       "prices": [],
-      "harvested": 10,
+      "harvested": 12,
       "zones": [
         "Sungreet Strand",
-        "Glass Flats",
         "Shallow Shoals",
+        "Glass Flats",
         "Scarwood"
       ]
     },
@@ -8448,9 +8449,9 @@
       "droppedBy": [
         {
           "mob": "a roaming shark",
-          "drops": 15,
-          "corpses": 48,
-          "rate": 0.3125
+          "drops": 21,
+          "corpses": 58,
+          "rate": 0.3620689655172414
         }
       ],
       "prices": [
@@ -8460,7 +8461,7 @@
         },
         {
           "copper": 364,
-          "count": 3
+          "count": 4
         }
       ],
       "harvested": 0,
@@ -10137,11 +10138,11 @@
       "name": "Platinum Ore",
       "droppedBy": [],
       "prices": [],
-      "harvested": 147,
+      "harvested": 175,
       "zones": [
+        "Shallow Shoals",
         "Sungreet Strand",
         "Scarwood",
-        "Shallow Shoals",
         "Fallen Pass"
       ]
     },
@@ -10464,7 +10465,12 @@
           "rate": 0.18181818181818182
         }
       ],
-      "prices": [],
+      "prices": [
+        {
+          "copper": 264,
+          "count": 1
+        }
+      ],
       "harvested": 0,
       "zones": [
         "Glinting Hollow"
@@ -10482,7 +10488,12 @@
           "rate": 0.2727272727272727
         }
       ],
-      "prices": [],
+      "prices": [
+        {
+          "copper": 490,
+          "count": 1
+        }
+      ],
       "harvested": 0,
       "zones": [
         "Glinting Hollow"
@@ -11045,9 +11056,9 @@
         },
         {
           "mob": "a roaming shark",
-          "drops": 13,
-          "corpses": 48,
-          "rate": 0.2708333333333333
+          "drops": 17,
+          "corpses": 58,
+          "rate": 0.29310344827586204
         }
       ],
       "prices": [],
@@ -11226,14 +11237,14 @@
       "prices": [
         {
           "copper": 17,
-          "count": 7
+          "count": 9
         }
       ],
-      "harvested": 224,
+      "harvested": 248,
       "zones": [
         "Sungreet Strand",
-        "Scarwood",
         "Shallow Shoals",
+        "Scarwood",
         "Fallen Pass",
         "Vale of Zintar",
         "Keeper's Bight"
@@ -11293,12 +11304,12 @@
         }
       ],
       "prices": [],
-      "harvested": 6,
+      "harvested": 7,
       "zones": [
         "Scarwood",
+        "Shallow Shoals",
         "Glass Flats",
-        "Sungreet Strand",
-        "Shallow Shoals"
+        "Sungreet Strand"
       ]
     },
     {
@@ -13327,11 +13338,11 @@
       "name": "Sapphire",
       "droppedBy": [],
       "prices": [],
-      "harvested": 4,
+      "harvested": 6,
       "zones": [
+        "Shallow Shoals",
         "Scarwood",
-        "Vale of Zintar",
-        "Shallow Shoals"
+        "Vale of Zintar"
       ]
     },
     {
@@ -13500,16 +13511,16 @@
       "name": "Shark Fin",
       "droppedBy": [
         {
+          "mob": "a roaming shark",
+          "drops": 22,
+          "corpses": 58,
+          "rate": 0.3793103448275862
+        },
+        {
           "mob": "a great bight shark",
           "drops": 5,
           "corpses": 14,
           "rate": 0.35714285714285715
-        },
-        {
-          "mob": "a roaming shark",
-          "drops": 17,
-          "corpses": 48,
-          "rate": 0.3541666666666667
         }
       ],
       "prices": [],
@@ -13664,8 +13675,8 @@
       "droppedBy": [
         {
           "mob": "a roaming shark",
-          "drops": 24,
-          "corpses": 48,
+          "drops": 29,
+          "corpses": 58,
           "rate": 0.5
         },
         {
@@ -13693,7 +13704,12 @@
           "rate": 0.4444444444444444
         }
       ],
-      "prices": [],
+      "prices": [
+        {
+          "copper": 251,
+          "count": 1
+        }
+      ],
       "harvested": 0,
       "zones": [
         "Glinting Hollow"
@@ -13771,9 +13787,9 @@
         },
         {
           "mob": "a roaming shark",
-          "drops": 21,
-          "corpses": 48,
-          "rate": 0.4375
+          "drops": 24,
+          "corpses": 58,
+          "rate": 0.41379310344827586
         }
       ],
       "prices": [
@@ -13783,7 +13799,7 @@
         },
         {
           "copper": 374,
-          "count": 3
+          "count": 4
         }
       ],
       "harvested": 0,
@@ -13911,8 +13927,8 @@
         {
           "mob": "a roaming shark",
           "drops": 1,
-          "corpses": 48,
-          "rate": 0.020833333333333332
+          "corpses": 58,
+          "rate": 0.017241379310344827
         }
       ],
       "prices": [],
@@ -16667,21 +16683,21 @@
     "Moonveil": 30,
     "Tin Ore": 107,
     "Whispering Sage": 60,
-    "Coal": 1024,
-    "Platinum Ore": 147,
-    "Rigid Stone": 224,
-    "Ruby": 6,
+    "Coal": 1121,
+    "Platinum Ore": 175,
+    "Rigid Stone": 248,
+    "Ruby": 7,
     "Copper Ore": 130,
     "Clouded Crystallized Magic": 7,
     "Brittle Stone": 35,
     "Chipped Emerald": 4,
-    "Brilliant Crystallized Magic": 15,
-    "Diamond": 6,
+    "Brilliant Crystallized Magic": 17,
+    "Diamond": 9,
     "Peridot": 9,
-    "Sapphire": 4,
+    "Sapphire": 6,
     "Jade": 7,
-    "Emerald": 10,
-    "Cat's Eye Agate": 8,
+    "Emerald": 12,
+    "Cat's Eye Agate": 9,
     "Wood": 172,
     "Resin": 335,
     "Limestone": 479,
@@ -16729,68 +16745,68 @@
   "harvestNodes": [
     {
       "name": "Coal",
-      "pulls": 1171,
+      "pulls": 1296,
       "yields": [
         {
           "res": "Coal",
-          "count": 1024,
-          "rate": 0.874466268146883
+          "count": 1121,
+          "rate": 0.8649691358024691
         },
         {
           "res": "Rigid Stone",
-          "count": 224,
-          "rate": 0.19128949615713065
+          "count": 248,
+          "rate": 0.19135802469135801
         },
         {
           "res": "Platinum Ore",
-          "count": 147,
-          "rate": 0.125533731853117
+          "count": 175,
+          "rate": 0.13503086419753085
         },
         {
           "res": "Brilliant Crystallized Magic",
-          "count": 15,
-          "rate": 0.012809564474807857
+          "count": 17,
+          "rate": 0.013117283950617283
         },
         {
           "res": "Emerald",
-          "count": 10,
-          "rate": 0.008539709649871904
+          "count": 12,
+          "rate": 0.009259259259259259
+        },
+        {
+          "res": "Diamond",
+          "count": 9,
+          "rate": 0.006944444444444444
         },
         {
           "res": "Peridot",
           "count": 9,
-          "rate": 0.007685738684884714
+          "rate": 0.006944444444444444
         },
         {
           "res": "Cat's Eye Agate",
-          "count": 8,
-          "rate": 0.006831767719897523
+          "count": 9,
+          "rate": 0.006944444444444444
+        },
+        {
+          "res": "Ruby",
+          "count": 7,
+          "rate": 0.005401234567901234
         },
         {
           "res": "Jade",
           "count": 7,
-          "rate": 0.005977796754910333
-        },
-        {
-          "res": "Ruby",
-          "count": 6,
-          "rate": 0.005123825789923143
-        },
-        {
-          "res": "Diamond",
-          "count": 6,
-          "rate": 0.005123825789923143
+          "rate": 0.005401234567901234
         },
         {
           "res": "Sapphire",
-          "count": 4,
-          "rate": 0.0034158838599487617
+          "count": 6,
+          "rate": 0.004629629629629629
         }
       ],
       "zones": [
         "Sungreet Strand",
-        "Scarwood",
         "Shallow Shoals",
+        "Scarwood",
         "Fallen Pass",
         "Vale of Zintar",
         "Keeper's Bight"
