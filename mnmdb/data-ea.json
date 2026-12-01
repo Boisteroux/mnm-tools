@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T02:00:16.569Z",
+  "generatedAt": "2026-12-01T08:00:17.036Z",
   "source": "mnm-tools",
-  "ledgerFiles": 63,
-  "events": 14756,
+  "ledgerFiles": 64,
+  "events": 15130,
   "era": "early-access",
   "servers": [
     "estaire"
@@ -10,7 +10,7 @@
   "contributors": [
     {
       "character": "Boisterous",
-      "events": 14756
+      "events": 15130
     }
   ],
   "contributorCount": 1,
@@ -1303,7 +1303,7 @@
       "corpses": 7
     },
     "a glutted ghoul": {
-      "kills": 11,
+      "kills": 12,
       "drops": {
         "Leather Scraps": 3,
         "Lacquered Medallion": 5,
@@ -1313,46 +1313,46 @@
         "Rusty Iron Mace": 1
       },
       "zones": {
-        "Caves of Irem": 26
+        "Caves of Irem": 27
       },
-      "coin": 1528,
+      "coin": 1682,
       "corpses": 9
     },
     "a starved ghoul": {
-      "kills": 22,
+      "kills": 24,
       "drops": {
         "Cotton Scraps": 8,
         "Lacquered Medallion": 5,
         "Rusty Iron Plate Collar": 1,
         "Iron Scraps": 2,
-        "Leather Scraps": 1,
+        "Leather Scraps": 2,
         "Rusty Iron Long Spear": 1,
         "Rusty Iron Plate Arming Doublet": 1,
         "Rusty Iron Plate Cloak": 1
       },
       "zones": {
-        "Caves of Irem": 45
+        "Caves of Irem": 48
       },
-      "coin": 3096,
-      "corpses": 10
+      "coin": 3321,
+      "corpses": 11
     },
     "a famished ghoul": {
-      "kills": 11,
+      "kills": 12,
       "drops": {
         "Leather Scraps": 1,
         "Rusty Iron Mace": 1,
         "Rusty Iron Plate Helm": 1,
-        "Lacquered Medallion": 3,
+        "Lacquered Medallion": 4,
         "Worn Ironbark Great Staff": 1,
         "Cotton Scraps": 2,
         "Rusty Iron Chain Gloves": 1,
         "Rusty Iron Chain Shoulderguards": 1
       },
       "zones": {
-        "Caves of Irem": 22
+        "Caves of Irem": 24
       },
-      "coin": 1396,
-      "corpses": 6
+      "coin": 1549,
+      "corpses": 7
     },
     "a bound breath": {
       "kills": 0,
@@ -1417,17 +1417,17 @@
       "kills": 0,
       "drops": {
         "Sleek Shark Skin": 24,
-        "Shark Fin": 16,
+        "Shark Fin": 17,
         "Intact Shark Vertebra": 15,
-        "Smooth Shark Vertebra": 20,
+        "Smooth Shark Vertebra": 21,
         "Raw Shark Meat": 13,
         "Spirit World Ch. 11": 1
       },
       "zones": {
-        "Shallow Shoals": 109
+        "Shallow Shoals": 112
       },
       "coin": 0,
-      "corpses": 47
+      "corpses": 48
     },
     "Sharkie": {
       "kills": 0,
@@ -2333,6 +2333,152 @@
       "coin": 0,
       "corpses": 30
     },
+    "a sworn spellblade": {
+      "kills": 13,
+      "drops": {
+        "Bone Chips": 5,
+        "Cotton Scraps": 7,
+        "Tattered Cotton Cap": 1
+      },
+      "zones": {
+        "Caves of Irem": 29
+      },
+      "coin": 2149,
+      "corpses": 9
+    },
+    "a hollow guardian": {
+      "kills": 7,
+      "drops": {
+        "Rusty Iron Plate Girdle": 1,
+        "Bone Chips": 3,
+        "Leather Scraps": 1,
+        "Rusty Iron Plate Cloak": 1
+      },
+      "zones": {
+        "Caves of Irem": 18
+      },
+      "coin": 1542,
+      "corpses": 5
+    },
+    "a pale guard": {
+      "kills": 47,
+      "drops": {
+        "Cotton Scraps": 9,
+        "Embossed Medallion": 13,
+        "Rusty Iron Warhammer": 1,
+        "Leather Scraps": 6,
+        "Tattered Leather Gorget": 1,
+        "Raw Human Meat": 10,
+        "Tattered Leather Boots": 1,
+        "Cabbage": 1,
+        "Rusty Iron Greatsword": 1,
+        "Celery": 2,
+        "Torch": 1,
+        "Iron Scraps": 4,
+        "Rusty Iron Plate Visor": 1,
+        "Imperfect Emerald": 1,
+        "Imperfect Jade": 1,
+        "Rusty Iron Axe": 1,
+        "Imperfect Cat's Eye Agate": 1,
+        "Rusty Iron Maul": 1,
+        "Tattered Leather Cloak": 1,
+        "Carrot": 1,
+        "Rusty Iron Plate Breastplate": 1,
+        "Potato": 1,
+        "Bell Pepper": 1,
+        "Rusty Iron Great Scythe": 1,
+        "Rusty Iron Longsword": 1
+      },
+      "zones": {
+        "Night Harbor": 128
+      },
+      "coin": 8412,
+      "corpses": 28
+    },
+    "a pale worker": {
+      "kills": 13,
+      "drops": {
+        "Rusty Iron Scimitar": 1,
+        "Cotton Scraps": 2,
+        "Raw Human Meat": 8,
+        "Embossed Medallion": 6,
+        "Rusty Iron Plate Bracer": 1,
+        "Imperfect Ruby": 1,
+        "Imperfect Peridot": 1,
+        "Garlic": 1,
+        "Rusty Iron Plate Cloak": 1
+      },
+      "zones": {
+        "Night Harbor": 39
+      },
+      "coin": 1907,
+      "corpses": 9
+    },
+    "a pale lieutenant": {
+      "kills": 7,
+      "drops": {
+        "Embossed Medallion": 2,
+        "Ironhide Girdle": 1,
+        "Leather Scraps": 2,
+        "Potato": 1,
+        "Cotton Scraps": 1,
+        "Raw Human Meat": 1,
+        "Onion": 1,
+        "Rusty Iron Mace": 1,
+        "Rusty Iron War Lance": 1,
+        "Imperfect Diamond": 1
+      },
+      "zones": {
+        "Night Harbor": 25
+      },
+      "coin": 1272,
+      "corpses": 6
+    },
+    "a pale assistant": {
+      "kills": 3,
+      "drops": {
+        "Rusty Iron Greatsword": 1,
+        "Embossed Medallion": 1,
+        "Cotton Scraps": 1
+      },
+      "zones": {
+        "Night Harbor": 8
+      },
+      "coin": 689,
+      "corpses": 2
+    },
+    "a pale senior": {
+      "kills": 1,
+      "drops": {
+        "Ornate Medallion": 1,
+        "Celery": 1
+      },
+      "zones": {
+        "Night Harbor": 4
+      },
+      "coin": 121,
+      "corpses": 1
+    },
+    "a pale seeker": {
+      "kills": 10,
+      "drops": {
+        "Tattered Cotton Cape": 1,
+        "Cotton Scraps": 6,
+        "Onion": 1,
+        "Rusty Iron Long Spear": 1,
+        "Ornate Medallion": 2,
+        "Raw Human Meat": 2,
+        "Cabbage": 2,
+        "Carrot": 1,
+        "Tomato": 1,
+        "Tattered Cotton Mantle": 1
+      },
+      "zones": {
+        "Night Harbor": 29
+      },
+      "coin": 1987,
+      "corpses": 8
+    },
     "an old elven skeleton": {
       "kills": 0,
       "drops": {
@@ -2807,15 +2953,42 @@
       "coin": 497,
       "corpses": 2
     },
-    "a sworn spellblade": {
-      "kills": 1,
+    "a putrid ghoul": {
+      "kills": 6,
       "drops": {
-        "Bone Chips": 1
+        "Iron Scraps": 1,
+        "Leather Scraps": 2,
+        "Tattered Leather Shoulderpads": 1,
+        "Cotton Scraps": 1
       },
       "zones": {
-        "Caves of Irem": 2
+        "Caves of Irem": 11
       },
-      "coin": 183,
+      "coin": 762,
+      "corpses": 5
+    },
+    "a whirling blade": {
+      "kills": 0,
+      "drops": {
+        "Lustrous Gale Grit": 2,
+        "Gleaming Storm Heartstone": 5,
+        "Gleaming Zephyr Sliver": 6
+      },
+      "zones": {
+        "Caves of Irem": 15
+      },
+      "coin": 0,
+      "corpses": 11
+    },
+    "a pale cook": {
+      "kills": 1,
+      "drops": {
+        "Eclipse Cleaver": 1
+      },
+      "zones": {
+        "Night Harbor": 2
+      },
+      "coin": 114,
       "corpses": 1
     }
   },
@@ -3012,6 +3185,12 @@
           "rate": 0.03571428571428571
         },
         {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
+        },
+        {
           "mob": "a cultist guard",
           "drops": 1,
           "corpses": 36,
@@ -3061,7 +3240,8 @@
         "Keeper's Bight",
         "Glass Flats",
         "Shallow Shoals",
-        "Fallen Pass"
+        "Fallen Pass",
+        "Night Harbor"
       ]
     },
     {
@@ -3196,12 +3376,6 @@
           "rate": 1
         },
         {
-          "mob": "a sworn spellblade",
-          "drops": 1,
-          "corpses": 1,
-          "rate": 1
-        },
-        {
           "mob": "a skeletal captive",
           "drops": 3,
           "corpses": 5,
@@ -3214,10 +3388,22 @@
           "rate": 0.6
         },
         {
+          "mob": "a hollow guardian",
+          "drops": 3,
+          "corpses": 5,
+          "rate": 0.6
+        },
+        {
           "mob": "a dusty skeleton",
           "drops": 9,
           "corpses": 16,
           "rate": 0.5625
+        },
+        {
+          "mob": "a sworn spellblade",
+          "drops": 5,
+          "corpses": 9,
+          "rate": 0.5555555555555556
         },
         {
           "mob": "a rotting skeleton",
@@ -3237,11 +3423,11 @@
       "zones": [
         "Fallen Pass",
         "Grain Cellar",
+        "Caves of Irem",
         "Evershade Weald",
         "Tomb of the Last Wyrmsbane",
         "Keeper's Bight",
-        "Night Harbor",
-        "Caves of Irem"
+        "Night Harbor"
       ]
     },
     {
@@ -3496,6 +3682,12 @@
           "rate": 0.3333333333333333
         },
         {
+          "mob": "a pale seeker",
+          "drops": 2,
+          "corpses": 8,
+          "rate": 0.25
+        },
+        {
           "mob": "a craven cultist",
           "drops": 2,
           "corpses": 14,
@@ -3541,6 +3733,12 @@
           "mob": "a poacher bruiser",
           "drops": 10,
           "corpses": 280,
+          "rate": 0.03571428571428571
+        },
+        {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
           "rate": 0.03571428571428571
         },
         {
@@ -3592,6 +3790,7 @@
         "Keeper's Bight",
         "Glass Flats",
         "Grain Cellar",
+        "Night Harbor",
         "Fallen Pass"
       ]
     },
@@ -3623,6 +3822,12 @@
           "drops": 4,
           "corpses": 28,
           "rate": 0.14285714285714285
+        },
+        {
+          "mob": "a pale seeker",
+          "drops": 1,
+          "corpses": 8,
+          "rate": 0.125
         },
         {
           "mob": "a road deacon",
@@ -3665,6 +3870,12 @@
           "drops": 3,
           "corpses": 82,
           "rate": 0.036585365853658534
+        },
+        {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
         },
         {
           "mob": "a henchman",
@@ -3724,6 +3935,7 @@
         "Blacktide Bay",
         "Grain Cellar",
         "Shallow Shoals",
+        "Night Harbor",
         "Fallen Pass"
       ]
     },
@@ -3760,6 +3972,12 @@
       "name": "Celery",
       "droppedBy": [
         {
+          "mob": "a pale senior",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
+        {
           "mob": "a heretical zealot",
           "drops": 1,
           "corpses": 2,
@@ -3770,6 +3988,12 @@
           "drops": 1,
           "corpses": 9,
           "rate": 0.1111111111111111
+        },
+        {
+          "mob": "a pale guard",
+          "drops": 2,
+          "corpses": 28,
+          "rate": 0.07142857142857142
         },
         {
           "mob": "a cultist guard",
@@ -3831,7 +4055,8 @@
       "zones": [
         "Keeper's Bight",
         "Sungreet Strand",
-        "Glass Flats"
+        "Glass Flats",
+        "Night Harbor"
       ]
     },
     {
@@ -5464,16 +5689,28 @@
       "name": "Cotton Scraps",
       "droppedBy": [
         {
-          "mob": "a starved ghoul",
-          "drops": 8,
-          "corpses": 10,
-          "rate": 0.8
+          "mob": "a sworn spellblade",
+          "drops": 7,
+          "corpses": 9,
+          "rate": 0.7777777777777778
         },
         {
           "mob": "a nefarious cultist",
           "drops": 9,
           "corpses": 12,
           "rate": 0.75
+        },
+        {
+          "mob": "a pale seeker",
+          "drops": 6,
+          "corpses": 8,
+          "rate": 0.75
+        },
+        {
+          "mob": "a starved ghoul",
+          "drops": 8,
+          "corpses": 11,
+          "rate": 0.7272727272727273
         },
         {
           "mob": "a seasoned spellslinger",
@@ -5497,6 +5734,12 @@
           "mob": "a ghostly fighter",
           "drops": 4,
           "corpses": 8,
+          "rate": 0.5
+        },
+        {
+          "mob": "a pale assistant",
+          "drops": 1,
+          "corpses": 2,
           "rate": 0.5
         },
         {
@@ -5542,12 +5785,6 @@
           "rate": 0.38095238095238093
         },
         {
-          "mob": "a famished ghoul",
-          "drops": 2,
-          "corpses": 6,
-          "rate": 0.3333333333333333
-        },
-        {
           "mob": "a Plagueborn knight",
           "drops": 8,
           "corpses": 24,
@@ -5578,6 +5815,12 @@
           "rate": 0.3333333333333333
         },
         {
+          "mob": "a pale guard",
+          "drops": 9,
+          "corpses": 28,
+          "rate": 0.32142857142857145
+        },
+        {
           "mob": "a Plagueborn veteran",
           "drops": 4,
           "corpses": 13,
@@ -5605,6 +5848,12 @@
           "mob": "a grizzled smuggler",
           "drops": 6,
           "corpses": 21,
+          "rate": 0.2857142857142857
+        },
+        {
+          "mob": "a famished ghoul",
+          "drops": 2,
+          "corpses": 7,
           "rate": 0.2857142857142857
         },
         {
@@ -5650,6 +5899,12 @@
           "rate": 0.2222222222222222
         },
         {
+          "mob": "a pale worker",
+          "drops": 2,
+          "corpses": 9,
+          "rate": 0.2222222222222222
+        },
+        {
           "mob": "a craven cultist",
           "drops": 3,
           "corpses": 14,
@@ -5680,10 +5935,22 @@
           "rate": 0.2
         },
         {
+          "mob": "a putrid ghoul",
+          "drops": 1,
+          "corpses": 5,
+          "rate": 0.2
+        },
+        {
           "mob": "a seasoned marauder",
           "drops": 5,
           "corpses": 28,
           "rate": 0.17857142857142858
+        },
+        {
+          "mob": "a pale lieutenant",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
         },
         {
           "mob": "Poacher Tolan",
@@ -5723,8 +5990,9 @@
         "Fallen Pass",
         "Glass Flats",
         "Grain Cellar",
-        "Shallow Shoals",
+        "Night Harbor",
         "Caves of Irem",
+        "Shallow Shoals",
         "Vale of Zintar"
       ]
     },
@@ -6152,6 +6420,24 @@
       ]
     },
     {
+      "id": "eclipse_cleaver",
+      "gameId": "c923761f8e153d227ab73260",
+      "name": "Eclipse Cleaver",
+      "droppedBy": [
+        {
+          "mob": "a pale cook",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Night Harbor"
+      ]
+    },
+    {
       "id": "embossed_medallion",
       "gameId": "1a89f83d1f1490e7d3f20dc0",
       "name": "Embossed Medallion",
@@ -6161,6 +6447,12 @@
           "drops": 3,
           "corpses": 4,
           "rate": 0.75
+        },
+        {
+          "mob": "a pale worker",
+          "drops": 6,
+          "corpses": 9,
+          "rate": 0.6666666666666666
         },
         {
           "mob": "a seasoned spellslinger",
@@ -6181,6 +6473,12 @@
           "rate": 0.5760869565217391
         },
         {
+          "mob": "a pale assistant",
+          "drops": 1,
+          "corpses": 2,
+          "rate": 0.5
+        },
+        {
           "mob": "a Plagueborn faithful",
           "drops": 1,
           "corpses": 2,
@@ -6191,6 +6489,12 @@
           "drops": 7,
           "corpses": 15,
           "rate": 0.4666666666666667
+        },
+        {
+          "mob": "a pale guard",
+          "drops": 13,
+          "corpses": 28,
+          "rate": 0.4642857142857143
         },
         {
           "mob": "a grizzled smuggler",
@@ -6223,6 +6527,12 @@
           "rate": 0.3541666666666667
         },
         {
+          "mob": "a pale lieutenant",
+          "drops": 2,
+          "corpses": 6,
+          "rate": 0.3333333333333333
+        },
+        {
           "mob": "Seamas Growt",
           "drops": 2,
           "corpses": 7,
@@ -6238,12 +6548,13 @@
       "prices": [
         {
           "copper": 208,
-          "count": 7
+          "count": 8
         }
       ],
       "harvested": 0,
       "zones": [
         "Fallen Pass",
+        "Night Harbor",
         "Shallow Shoals",
         "Glass Flats"
       ]
@@ -6916,6 +7227,12 @@
           "rate": 0.1111111111111111
         },
         {
+          "mob": "a pale worker",
+          "drops": 1,
+          "corpses": 9,
+          "rate": 0.1111111111111111
+        },
+        {
           "mob": "a craven cultist",
           "drops": 1,
           "corpses": 14,
@@ -6981,7 +7298,8 @@
         "Keeper's Bight",
         "Sungreet Strand",
         "Glass Flats",
-        "Grain Cellar"
+        "Grain Cellar",
+        "Night Harbor"
       ]
     },
     {
@@ -7210,6 +7528,42 @@
           "count": 1
         }
       ],
+      "harvested": 0,
+      "zones": [
+        "Caves of Irem"
+      ]
+    },
+    {
+      "id": "gleaming_storm_heartstone",
+      "gameId": "763e3edb263ea056732740e3",
+      "name": "Gleaming Storm Heartstone",
+      "droppedBy": [
+        {
+          "mob": "a whirling blade",
+          "drops": 5,
+          "corpses": 11,
+          "rate": 0.45454545454545453
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Caves of Irem"
+      ]
+    },
+    {
+      "id": "gleaming_zephyr_sliver",
+      "gameId": "d9c7c3167a16c07170602baa",
+      "name": "Gleaming Zephyr Sliver",
+      "droppedBy": [
+        {
+          "mob": "a whirling blade",
+          "drops": 6,
+          "corpses": 11,
+          "rate": 0.5454545454545454
+        }
+      ],
+      "prices": [],
       "harvested": 0,
       "zones": [
         "Caves of Irem"
@@ -7677,6 +8031,12 @@
           "rate": 0.1
         },
         {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
+        },
+        {
           "mob": "a cultist guard",
           "drops": 1,
           "corpses": 36,
@@ -7708,7 +8068,8 @@
         "Keeper's Bight",
         "Shallow Shoals",
         "Fallen Pass",
-        "Glass Flats"
+        "Glass Flats",
+        "Night Harbor"
       ]
     },
     {
@@ -7716,6 +8077,12 @@
       "gameId": "32a44743f87f67cdbf1b4b6e",
       "name": "Imperfect Diamond",
       "droppedBy": [
+        {
+          "mob": "a pale lieutenant",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
+        },
         {
           "mob": "a grizzled raider",
           "drops": 2,
@@ -7765,7 +8132,8 @@
       "zones": [
         "Glass Flats",
         "Keeper's Bight",
-        "Fallen Pass"
+        "Fallen Pass",
+        "Night Harbor"
       ]
     },
     {
@@ -7778,6 +8146,12 @@
           "drops": 1,
           "corpses": 10,
           "rate": 0.1
+        },
+        {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
         },
         {
           "mob": "a poacher bruiser",
@@ -7810,6 +8184,7 @@
       "zones": [
         "Keeper's Bight",
         "Glass Flats",
+        "Night Harbor",
         "Shallow Shoals"
       ]
     },
@@ -7832,6 +8207,12 @@
         },
         {
           "mob": "a seasoned marauder",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
+        },
+        {
+          "mob": "a pale guard",
           "drops": 1,
           "corpses": 28,
           "rate": 0.03571428571428571
@@ -7875,6 +8256,7 @@
         "Keeper's Bight",
         "Glass Flats",
         "Scarwood",
+        "Night Harbor",
         "Shallow Shoals"
       ]
     },
@@ -7883,6 +8265,12 @@
       "gameId": "e214b449f11833903b565b1d",
       "name": "Imperfect Peridot",
       "droppedBy": [
+        {
+          "mob": "a pale worker",
+          "drops": 1,
+          "corpses": 9,
+          "rate": 0.1111111111111111
+        },
         {
           "mob": "a nefarious cultist",
           "drops": 1,
@@ -7918,6 +8306,7 @@
         "Keeper's Bight",
         "Grain Cellar",
         "Glass Flats",
+        "Night Harbor",
         "Shallow Shoals"
       ]
     },
@@ -7926,6 +8315,12 @@
       "gameId": "3b9652d77fec1408f85cee35",
       "name": "Imperfect Ruby",
       "droppedBy": [
+        {
+          "mob": "a pale worker",
+          "drops": 1,
+          "corpses": 9,
+          "rate": 0.1111111111111111
+        },
         {
           "mob": "a seasoned marauder",
           "drops": 1,
@@ -7964,6 +8359,7 @@
         "Fallen Pass",
         "Keeper's Bight",
         "Glass Flats",
+        "Night Harbor",
         "Shallow Shoals"
       ]
     },
@@ -8053,8 +8449,8 @@
         {
           "mob": "a roaming shark",
           "drops": 15,
-          "corpses": 47,
-          "rate": 0.3191489361702128
+          "corpses": 48,
+          "rate": 0.3125
         }
       ],
       "prices": [
@@ -8145,12 +8541,6 @@
           "rate": 0.21428571428571427
         },
         {
-          "mob": "a starved ghoul",
-          "drops": 2,
-          "corpses": 10,
-          "rate": 0.2
-        },
-        {
           "mob": "a Plagueborn constable",
           "drops": 2,
           "corpses": 10,
@@ -8175,6 +8565,18 @@
           "rate": 0.2
         },
         {
+          "mob": "a putrid ghoul",
+          "drops": 1,
+          "corpses": 5,
+          "rate": 0.2
+        },
+        {
+          "mob": "a starved ghoul",
+          "drops": 2,
+          "corpses": 11,
+          "rate": 0.18181818181818182
+        },
+        {
           "mob": "a road deacon",
           "drops": 2,
           "corpses": 11,
@@ -8196,6 +8598,12 @@
           "mob": "a grizzled raider",
           "drops": 3,
           "corpses": 21,
+          "rate": 0.14285714285714285
+        },
+        {
+          "mob": "a pale guard",
+          "drops": 4,
+          "corpses": 28,
           "rate": 0.14285714285714285
         },
         {
@@ -8282,6 +8690,7 @@
         "Glass Flats",
         "Grain Cellar",
         "Shallow Shoals",
+        "Night Harbor",
         "Caves of Irem"
       ]
     },
@@ -8294,6 +8703,24 @@
       "harvested": 16,
       "zones": [
         "Sungreet Strand"
+      ]
+    },
+    {
+      "id": "ironhide_girdle",
+      "gameId": "dd42ec91854e48c5b6219ac1",
+      "name": "Ironhide Girdle",
+      "droppedBy": [
+        {
+          "mob": "a pale lieutenant",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Night Harbor"
       ]
     },
     {
@@ -8369,6 +8796,12 @@
           "rate": 0.5714285714285714
         },
         {
+          "mob": "a famished ghoul",
+          "drops": 4,
+          "corpses": 7,
+          "rate": 0.5714285714285714
+        },
+        {
           "mob": "a poacher herbalist",
           "drops": 4,
           "corpses": 7,
@@ -8387,22 +8820,16 @@
           "rate": 0.5
         },
         {
-          "mob": "a starved ghoul",
-          "drops": 5,
-          "corpses": 10,
-          "rate": 0.5
-        },
-        {
-          "mob": "a famished ghoul",
-          "drops": 3,
-          "corpses": 6,
-          "rate": 0.5
-        },
-        {
           "mob": "a wandering skeleton",
           "drops": 1,
           "corpses": 2,
           "rate": 0.5
+        },
+        {
+          "mob": "a starved ghoul",
+          "drops": 5,
+          "corpses": 11,
+          "rate": 0.45454545454545453
         },
         {
           "mob": "a Plagueborn worshipper",
@@ -8539,6 +8966,12 @@
           "rate": 0.4
         },
         {
+          "mob": "a putrid ghoul",
+          "drops": 2,
+          "corpses": 5,
+          "rate": 0.4
+        },
+        {
           "mob": "a glutted ghoul",
           "drops": 3,
           "corpses": 9,
@@ -8546,6 +8979,12 @@
         },
         {
           "mob": "Father Rau",
+          "drops": 2,
+          "corpses": 6,
+          "rate": 0.3333333333333333
+        },
+        {
+          "mob": "a pale lieutenant",
           "drops": 2,
           "corpses": 6,
           "rate": 0.3333333333333333
@@ -8575,6 +9014,12 @@
           "rate": 0.2222222222222222
         },
         {
+          "mob": "a pale guard",
+          "drops": 6,
+          "corpses": 28,
+          "rate": 0.21428571428571427
+        },
+        {
           "mob": "a Plagueborn watchman",
           "drops": 10,
           "corpses": 48,
@@ -8590,6 +9035,12 @@
           "mob": "a Benu Dhai brother",
           "drops": 3,
           "corpses": 15,
+          "rate": 0.2
+        },
+        {
+          "mob": "a hollow guardian",
+          "drops": 1,
+          "corpses": 5,
           "rate": 0.2
         },
         {
@@ -8617,6 +9068,12 @@
           "rate": 0.19642857142857142
         },
         {
+          "mob": "a starved ghoul",
+          "drops": 2,
+          "corpses": 11,
+          "rate": 0.18181818181818182
+        },
+        {
           "mob": "a seasoned marauder",
           "drops": 5,
           "corpses": 28,
@@ -8635,12 +9092,6 @@
           "rate": 0.171875
         },
         {
-          "mob": "a famished ghoul",
-          "drops": 1,
-          "corpses": 6,
-          "rate": 0.16666666666666666
-        },
-        {
           "mob": "a devoted cultist",
           "drops": 2,
           "corpses": 12,
@@ -8656,6 +9107,12 @@
           "mob": "a craven cultist",
           "drops": 2,
           "corpses": 14,
+          "rate": 0.14285714285714285
+        },
+        {
+          "mob": "a famished ghoul",
+          "drops": 1,
+          "corpses": 7,
           "rate": 0.14285714285714285
         },
         {
@@ -8687,12 +9144,6 @@
           "drops": 1,
           "corpses": 9,
           "rate": 0.1111111111111111
-        },
-        {
-          "mob": "a starved ghoul",
-          "drops": 1,
-          "corpses": 10,
-          "rate": 0.1
         },
         {
           "mob": "a Benu Dhai sister",
@@ -8728,6 +9179,7 @@
         "Shallow Shoals",
         "Grain Cellar",
         "Caves of Irem",
+        "Night Harbor",
         "Vale of Zintar"
       ]
     },
@@ -8936,6 +9388,12 @@
           "drops": 1,
           "corpses": 1,
           "rate": 1
+        },
+        {
+          "mob": "a whirling blade",
+          "drops": 2,
+          "corpses": 11,
+          "rate": 0.18181818181818182
         }
       ],
       "prices": [
@@ -9251,6 +9709,12 @@
           "rate": 0.2
         },
         {
+          "mob": "a pale lieutenant",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
+        },
+        {
           "mob": "Poacher Garrus",
           "drops": 1,
           "corpses": 6,
@@ -9261,6 +9725,12 @@
           "drops": 1,
           "corpses": 7,
           "rate": 0.14285714285714285
+        },
+        {
+          "mob": "a pale seeker",
+          "drops": 1,
+          "corpses": 8,
+          "rate": 0.125
         },
         {
           "mob": "a werejackal cub",
@@ -9353,7 +9823,8 @@
         "Sungreet Strand",
         "Glass Flats",
         "Fallen Pass",
-        "Shallow Shoals"
+        "Shallow Shoals",
+        "Night Harbor"
       ]
     },
     {
@@ -9369,6 +9840,12 @@
         },
         {
           "mob": "a werejackal brother",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
+        {
+          "mob": "a pale senior",
           "drops": 1,
           "corpses": 1,
           "rate": 1
@@ -9498,6 +9975,12 @@
           "drops": 3,
           "corpses": 11,
           "rate": 0.2727272727272727
+        },
+        {
+          "mob": "a pale seeker",
+          "drops": 2,
+          "corpses": 8,
+          "rate": 0.25
         }
       ],
       "prices": [
@@ -9514,7 +9997,8 @@
       "zones": [
         "Glass Flats",
         "Fallen Pass",
-        "Shallow Shoals"
+        "Shallow Shoals",
+        "Night Harbor"
       ]
     },
     {
@@ -9797,6 +10281,12 @@
           "rate": 0.5
         },
         {
+          "mob": "a pale lieutenant",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
+        },
+        {
           "mob": "Seamas Growt",
           "drops": 1,
           "corpses": 7,
@@ -9837,6 +10327,12 @@
           "drops": 2,
           "corpses": 55,
           "rate": 0.03636363636363636
+        },
+        {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
         },
         {
           "mob": "a poacher bruiser",
@@ -9900,6 +10396,7 @@
         "Glass Flats",
         "Fallen Pass",
         "Shallow Shoals",
+        "Night Harbor",
         "Grain Cellar"
       ]
     },
@@ -10185,6 +10682,12 @@
           "rate": 1
         },
         {
+          "mob": "a pale worker",
+          "drops": 8,
+          "corpses": 9,
+          "rate": 0.8888888888888888
+        },
+        {
           "mob": "a Plagueborn chaplain",
           "drops": 3,
           "corpses": 5,
@@ -10207,6 +10710,12 @@
           "drops": 1,
           "corpses": 2,
           "rate": 0.5
+        },
+        {
+          "mob": "a pale guard",
+          "drops": 10,
+          "corpses": 28,
+          "rate": 0.35714285714285715
         },
         {
           "mob": "Felix Rathmere",
@@ -10269,6 +10778,12 @@
           "rate": 0.25
         },
         {
+          "mob": "a pale seeker",
+          "drops": 2,
+          "corpses": 8,
+          "rate": 0.25
+        },
+        {
           "mob": "a cultist lookout",
           "drops": 13,
           "corpses": 55,
@@ -10309,6 +10824,12 @@
           "drops": 18,
           "corpses": 96,
           "rate": 0.1875
+        },
+        {
+          "mob": "a pale lieutenant",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
         },
         {
           "mob": "a nefarious cultist",
@@ -10416,6 +10937,7 @@
         "Sungreet Strand",
         "Keeper's Bight",
         "Glass Flats",
+        "Night Harbor",
         "Fallen Pass",
         "Shallow Shoals",
         "Grain Cellar",
@@ -10524,8 +11046,8 @@
         {
           "mob": "a roaming shark",
           "drops": 13,
-          "corpses": 47,
-          "rate": 0.2765957446808511
+          "corpses": 48,
+          "rate": 0.2708333333333333
         }
       ],
       "prices": [],
@@ -10809,6 +11331,12 @@
           "rate": 0.08333333333333333
         },
         {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
+        },
+        {
           "mob": "a Plagueborn citizen",
           "drops": 1,
           "corpses": 92,
@@ -10837,7 +11365,8 @@
       "zones": [
         "Keeper's Bight",
         "Grain Cellar",
-        "Fallen Pass"
+        "Fallen Pass",
+        "Night Harbor"
       ]
     },
     {
@@ -11037,8 +11566,8 @@
         {
           "mob": "a famished ghoul",
           "drops": 1,
-          "corpses": 6,
-          "rate": 0.16666666666666666
+          "corpses": 7,
+          "rate": 0.14285714285714285
         },
         {
           "mob": "a poacher pathfinder",
@@ -11154,8 +11683,8 @@
         {
           "mob": "a famished ghoul",
           "drops": 1,
-          "corpses": 6,
-          "rate": 0.16666666666666666
+          "corpses": 7,
+          "rate": 0.14285714285714285
         }
       ],
       "prices": [
@@ -11297,6 +11826,12 @@
       "name": "Rusty Iron Great Scythe",
       "droppedBy": [
         {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
+        },
+        {
           "mob": "a poacher pathfinder",
           "drops": 4,
           "corpses": 128,
@@ -11319,7 +11854,8 @@
       "harvested": 0,
       "zones": [
         "Keeper's Bight",
-        "Glass Flats"
+        "Glass Flats",
+        "Night Harbor"
       ]
     },
     {
@@ -11327,6 +11863,12 @@
       "gameId": "9c0138e815dcb124b0836180",
       "name": "Rusty Iron Greatsword",
       "droppedBy": [
+        {
+          "mob": "a pale assistant",
+          "drops": 1,
+          "corpses": 2,
+          "rate": 0.5
+        },
         {
           "mob": "a skeletal worker",
           "drops": 1,
@@ -11340,6 +11882,12 @@
           "rate": 0.041666666666666664
         },
         {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
+        },
+        {
           "mob": "a poacher bruiser",
           "drops": 5,
           "corpses": 280,
@@ -11351,6 +11899,7 @@
       "zones": [
         "Keeper's Bight",
         "Grain Cellar",
+        "Night Harbor",
         "Fallen Pass"
       ]
     },
@@ -11411,10 +11960,16 @@
           "rate": 0.2
         },
         {
+          "mob": "a pale seeker",
+          "drops": 1,
+          "corpses": 8,
+          "rate": 0.125
+        },
+        {
           "mob": "a starved ghoul",
           "drops": 1,
-          "corpses": 10,
-          "rate": 0.1
+          "corpses": 11,
+          "rate": 0.09090909090909091
         },
         {
           "mob": "a road deacon",
@@ -11466,7 +12021,8 @@
         "Fallen Pass",
         "Caves of Irem",
         "Grain Cellar",
-        "Glinting Hollow"
+        "Glinting Hollow",
+        "Night Harbor"
       ]
     },
     {
@@ -11479,6 +12035,12 @@
           "drops": 2,
           "corpses": 10,
           "rate": 0.2
+        },
+        {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
         },
         {
           "mob": "a Plagueborn citizen",
@@ -11504,7 +12066,8 @@
       "zones": [
         "Keeper's Bight",
         "Glass Flats",
-        "Fallen Pass"
+        "Fallen Pass",
+        "Night Harbor"
       ]
     },
     {
@@ -11513,10 +12076,16 @@
       "name": "Rusty Iron Mace",
       "droppedBy": [
         {
-          "mob": "a famished ghoul",
+          "mob": "a pale lieutenant",
           "drops": 1,
           "corpses": 6,
           "rate": 0.16666666666666666
+        },
+        {
+          "mob": "a famished ghoul",
+          "drops": 1,
+          "corpses": 7,
+          "rate": 0.14285714285714285
         },
         {
           "mob": "a glutted ghoul",
@@ -11564,7 +12133,7 @@
       "prices": [
         {
           "copper": 255,
-          "count": 2
+          "count": 3
         }
       ],
       "harvested": 0,
@@ -11573,6 +12142,7 @@
         "Fallen Pass",
         "Grain Cellar",
         "Caves of Irem",
+        "Night Harbor",
         "Glinting Hollow"
       ]
     },
@@ -11594,6 +12164,12 @@
           "rate": 0.08333333333333333
         },
         {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
+        },
+        {
           "mob": "a Plagueborn patrolman",
           "drops": 1,
           "corpses": 29,
@@ -11604,7 +12180,8 @@
       "harvested": 0,
       "zones": [
         "Grain Cellar",
-        "Fallen Pass"
+        "Fallen Pass",
+        "Night Harbor"
       ]
     },
     {
@@ -11615,8 +12192,8 @@
         {
           "mob": "a starved ghoul",
           "drops": 1,
-          "corpses": 10,
-          "rate": 0.1
+          "corpses": 11,
+          "rate": 0.09090909090909091
         },
         {
           "mob": "a Plagueborn worshipper",
@@ -11705,6 +12282,12 @@
           "drops": 1,
           "corpses": 5,
           "rate": 0.2
+        },
+        {
+          "mob": "a pale worker",
+          "drops": 1,
+          "corpses": 9,
+          "rate": 0.1111111111111111
         }
       ],
       "prices": [
@@ -11715,7 +12298,8 @@
       ],
       "harvested": 0,
       "zones": [
-        "Shallow Shoals"
+        "Shallow Shoals",
+        "Night Harbor"
       ]
     },
     {
@@ -11734,6 +12318,12 @@
           "drops": 1,
           "corpses": 18,
           "rate": 0.05555555555555555
+        },
+        {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
         },
         {
           "mob": "a cultist guard",
@@ -11760,7 +12350,8 @@
         "Glass Flats",
         "Fallen Pass",
         "Keeper's Bight",
-        "Grain Cellar"
+        "Grain Cellar",
+        "Night Harbor"
       ]
     },
     {
@@ -11793,10 +12384,22 @@
           "rate": 0.2
         },
         {
+          "mob": "a hollow guardian",
+          "drops": 1,
+          "corpses": 5,
+          "rate": 0.2
+        },
+        {
+          "mob": "a pale worker",
+          "drops": 1,
+          "corpses": 9,
+          "rate": 0.1111111111111111
+        },
+        {
           "mob": "a starved ghoul",
           "drops": 1,
-          "corpses": 10,
-          "rate": 0.1
+          "corpses": 11,
+          "rate": 0.09090909090909091
         },
         {
           "mob": "a cultist guard",
@@ -11866,7 +12469,8 @@
         "Fallen Pass",
         "Grain Cellar",
         "Caves of Irem",
-        "Shallow Shoals"
+        "Shallow Shoals",
+        "Night Harbor"
       ]
     },
     {
@@ -11877,8 +12481,8 @@
         {
           "mob": "a starved ghoul",
           "drops": 1,
-          "corpses": 10,
-          "rate": 0.1
+          "corpses": 11,
+          "rate": 0.09090909090909091
         },
         {
           "mob": "a poacher bruiser",
@@ -11933,6 +12537,12 @@
       "name": "Rusty Iron Plate Girdle",
       "droppedBy": [
         {
+          "mob": "a hollow guardian",
+          "drops": 1,
+          "corpses": 5,
+          "rate": 0.2
+        },
+        {
           "mob": "a cultist lookout",
           "drops": 1,
           "corpses": 55,
@@ -11949,7 +12559,8 @@
       "harvested": 0,
       "zones": [
         "Fallen Pass",
-        "Glass Flats"
+        "Glass Flats",
+        "Caves of Irem"
       ]
     },
     {
@@ -11984,8 +12595,8 @@
         {
           "mob": "a famished ghoul",
           "drops": 1,
-          "corpses": 6,
-          "rate": 0.16666666666666666
+          "corpses": 7,
+          "rate": 0.14285714285714285
         },
         {
           "mob": "a poacher bruiser",
@@ -12063,12 +12674,19 @@
           "drops": 1,
           "corpses": 11,
           "rate": 0.09090909090909091
+        },
+        {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Shallow Shoals"
+        "Shallow Shoals",
+        "Night Harbor"
       ]
     },
     {
@@ -12076,6 +12694,12 @@
       "gameId": "530a6933a3046f8d659f9502",
       "name": "Rusty Iron Scimitar",
       "droppedBy": [
+        {
+          "mob": "a pale worker",
+          "drops": 1,
+          "corpses": 9,
+          "rate": 0.1111111111111111
+        },
         {
           "mob": "a Plagueborn patrolman",
           "drops": 2,
@@ -12114,7 +12738,8 @@
       "harvested": 0,
       "zones": [
         "Fallen Pass",
-        "Keeper's Bight"
+        "Keeper's Bight",
+        "Night Harbor"
       ]
     },
     {
@@ -12379,6 +13004,12 @@
           "rate": 0.18181818181818182
         },
         {
+          "mob": "a pale lieutenant",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
+        },
+        {
           "mob": "a poacher herbalist",
           "drops": 1,
           "corpses": 7,
@@ -12421,7 +13052,8 @@
         "Keeper's Bight",
         "Glass Flats",
         "Fallen Pass",
-        "Grain Cellar"
+        "Grain Cellar",
+        "Night Harbor"
       ]
     },
     {
@@ -12442,6 +13074,12 @@
           "rate": 0.047619047619047616
         },
         {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
+        },
+        {
           "mob": "a Plagueborn watchman",
           "drops": 1,
           "corpses": 48,
@@ -12458,7 +13096,8 @@
       "harvested": 0,
       "zones": [
         "Fallen Pass",
-        "Keeper's Bight"
+        "Keeper's Bight",
+        "Night Harbor"
       ]
     },
     {
@@ -12868,9 +13507,9 @@
         },
         {
           "mob": "a roaming shark",
-          "drops": 16,
-          "corpses": 47,
-          "rate": 0.3404255319148936
+          "drops": 17,
+          "corpses": 48,
+          "rate": 0.3541666666666667
         }
       ],
       "prices": [],
@@ -13026,8 +13665,8 @@
         {
           "mob": "a roaming shark",
           "drops": 24,
-          "corpses": 47,
-          "rate": 0.5106382978723404
+          "corpses": 48,
+          "rate": 0.5
         },
         {
           "mob": "Sharkie",
@@ -13132,9 +13771,9 @@
         },
         {
           "mob": "a roaming shark",
-          "drops": 20,
-          "corpses": 47,
-          "rate": 0.425531914893617
+          "drops": 21,
+          "corpses": 48,
+          "rate": 0.4375
         }
       ],
       "prices": [
@@ -13272,8 +13911,8 @@
         {
           "mob": "a roaming shark",
           "drops": 1,
-          "corpses": 47,
-          "rate": 0.02127659574468085
+          "corpses": 48,
+          "rate": 0.020833333333333332
         }
       ],
       "prices": [],
@@ -13573,6 +14212,12 @@
       "name": "Tattered Cotton Cap",
       "droppedBy": [
         {
+          "mob": "a sworn spellblade",
+          "drops": 1,
+          "corpses": 9,
+          "rate": 0.1111111111111111
+        },
+        {
           "mob": "a Plagueborn watchman",
           "drops": 1,
           "corpses": 48,
@@ -13589,6 +14234,7 @@
       "harvested": 0,
       "zones": [
         "Fallen Pass",
+        "Caves of Irem",
         "Keeper's Bight"
       ]
     },
@@ -13597,6 +14243,12 @@
       "gameId": "5e5539ff0b4c87b4bf6386a9",
       "name": "Tattered Cotton Cape",
       "droppedBy": [
+        {
+          "mob": "a pale seeker",
+          "drops": 1,
+          "corpses": 8,
+          "rate": 0.125
+        },
         {
           "mob": "a werejackal cub",
           "drops": 1,
@@ -13621,7 +14273,8 @@
       "zones": [
         "Shallow Shoals",
         "Keeper's Bight",
-        "Grain Cellar"
+        "Grain Cellar",
+        "Night Harbor"
       ]
     },
     {
@@ -13692,6 +14345,12 @@
       "name": "Tattered Cotton Mantle",
       "droppedBy": [
         {
+          "mob": "a pale seeker",
+          "drops": 1,
+          "corpses": 8,
+          "rate": 0.125
+        },
+        {
           "mob": "a seasoned marauder",
           "drops": 1,
           "corpses": 28,
@@ -13708,7 +14367,8 @@
       "harvested": 0,
       "zones": [
         "Keeper's Bight",
-        "Glass Flats"
+        "Glass Flats",
+        "Night Harbor"
       ]
     },
     {
@@ -14182,6 +14842,12 @@
           "rate": 0.05555555555555555
         },
         {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
+        },
+        {
           "mob": "a Plagueborn citizen",
           "drops": 1,
           "corpses": 92,
@@ -14199,7 +14865,8 @@
       "zones": [
         "Fallen Pass",
         "Keeper's Bight",
-        "Glass Flats"
+        "Glass Flats",
+        "Night Harbor"
       ]
     },
     {
@@ -14263,6 +14930,12 @@
           "rate": 0.14285714285714285
         },
         {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
+        },
+        {
           "mob": "a poacher bruiser",
           "drops": 4,
           "corpses": 280,
@@ -14273,7 +14946,8 @@
       "harvested": 0,
       "zones": [
         "Keeper's Bight",
-        "Grain Cellar"
+        "Grain Cellar",
+        "Night Harbor"
       ]
     },
     {
@@ -14338,6 +15012,12 @@
           "rate": 0.041666666666666664
         },
         {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
+        },
+        {
           "mob": "a cultist lookout",
           "drops": 1,
           "corpses": 55,
@@ -14354,6 +15034,7 @@
       "harvested": 0,
       "zones": [
         "Fallen Pass",
+        "Night Harbor",
         "Keeper's Bight",
         "Glass Flats"
       ]
@@ -14413,6 +15094,12 @@
       "name": "Tattered Leather Shoulderpads",
       "droppedBy": [
         {
+          "mob": "a putrid ghoul",
+          "drops": 1,
+          "corpses": 5,
+          "rate": 0.2
+        },
+        {
           "mob": "a poacher herbalist",
           "drops": 1,
           "corpses": 7,
@@ -14435,7 +15122,8 @@
       "harvested": 0,
       "zones": [
         "Keeper's Bight",
-        "Grain Cellar"
+        "Grain Cellar",
+        "Caves of Irem"
       ]
     },
     {
@@ -14921,6 +15609,12 @@
           "rate": 0.25
         },
         {
+          "mob": "a pale seeker",
+          "drops": 1,
+          "corpses": 8,
+          "rate": 0.125
+        },
+        {
           "mob": "a road captain",
           "drops": 1,
           "corpses": 9,
@@ -14999,7 +15693,8 @@
         "Sungreet Strand",
         "Keeper's Bight",
         "Glass Flats",
-        "Grain Cellar"
+        "Grain Cellar",
+        "Night Harbor"
       ]
     },
     {
@@ -15044,6 +15739,12 @@
           "rate": 0.041666666666666664
         },
         {
+          "mob": "a pale guard",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
+        },
+        {
           "mob": "a seasoned marauder",
           "drops": 1,
           "corpses": 28,
@@ -15074,10 +15775,16 @@
           "rate": 0.007142857142857143
         }
       ],
-      "prices": [],
+      "prices": [
+        {
+          "copper": 27,
+          "count": 1
+        }
+      ],
       "harvested": 0,
       "zones": [
         "Keeper's Bight",
+        "Night Harbor",
         "Sungreet Strand",
         "Blacktide Bay",
         "Vale of Zintar",
@@ -15829,8 +16536,8 @@
         {
           "mob": "a famished ghoul",
           "drops": 1,
-          "corpses": 6,
-          "rate": 0.16666666666666666
+          "corpses": 7,
+          "rate": 0.14285714285714285
         },
         {
           "mob": "a Plagueborn veteran",
