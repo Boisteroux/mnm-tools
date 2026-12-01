@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:00:37.376Z",
+  "generatedAt": "2026-12-01T08:00:47.025Z",
   "items": {
     "Ancient Painted Urn": {
       "hasPage": true,
@@ -151939,9 +151939,43 @@
       "fromTrade": true
     },
     "Mother's Sticky Swaddle": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0012AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.25,
+      "size": "MEDIUM",
+      "class": "ARC BRD BST FTR INQ MNK PAL RNG ROG SHD SPB",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": 3,
+      "stats": {
+        "STR": 2,
+        "AGI": 1,
+        "DEX": 2
+      },
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "Blind Midden",
+        "Mother Gummer"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/2/27/Itemicon0012AA.png/64px-Itemicon0012AA.png"
     },
     "Zarakh's Jointed Spine": {
       "hasPage": false,
@@ -158861,9 +158895,41 @@
       ]
     },
     "Yard Grunt's Mask": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_mask_bone_equipment_7a4c4e",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.25,
+      "size": "SMALL",
+      "class": "ARC BRD BST FTR INQ MNK PAL RNG ROG SHD SPB",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 2,
+      "stats": {
+        "STR": 1,
+        "AGI": 2
+      },
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "Ail'Vorith",
+        "A failed experiment",
+        "A bubbling oozeling"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/4/40/Game_mask_bone_equipment_7a4c4e.png/64px-Game_mask_bone_equipment_7a4c4e.png"
     },
     "Dark Aspirant's Earring": {
       "hasPage": false,
@@ -158871,11 +158937,93 @@
       "fromTrade": true
     },
     "Dark Archivist's Scroll": {
+      "hasPage": true,
+      "wikiOnly": true,
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0124AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 3,
+      "size": "MEDIUM",
+      "class": "ELE ENC NEC WIZ",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": null,
+      "stats": {
+        "INT": 2
+      },
+      "hp": null,
+      "mana": 10,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "A Deepgulp mystic",
+        "Ail'Vorith"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/c/cd/Itemicon0124AA.png/64px-Itemicon0124AA.png"
+    },
+    "Bounty Hunter's Shoulderguards": {
       "hasPage": false,
       "wikiOnly": true,
       "fromTrade": true
     },
-    "Bounty Hunter's Shoulderguards": {
+    "Belt of the Breaker": {
+      "hasPage": true,
+      "wikiOnly": true,
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_belt_leather_equipment_4b3e2a",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.25,
+      "size": "SMALL",
+      "class": "ARC BRD BST FTR INQ MNK PAL RNG ROG SHD SPB",
+      "race": "ALL",
+      "flags": [
+        "MAGIC",
+        "NO DROP"
+      ],
+      "handed": null,
+      "ac": 5,
+      "stats": {},
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": 11,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/7/70/Game_belt_leather_equipment_4b3e2a.png/64px-Game_belt_leather_equipment_4b3e2a.png"
+    },
+    "Greater Elixir Of Concentration": {
+      "hasPage": false,
+      "wikiOnly": true,
+      "fromTrade": true
+    },
+    "Sublime Templar Iron Walkers": {
+      "hasPage": false,
+      "wikiOnly": true,
+      "fromTrade": true
+    },
+    "Ornate Beguiler's Muse Idol": {
+      "hasPage": false,
+      "wikiOnly": true,
+      "fromTrade": true
+    },
+    "Vault Curator's Signet": {
       "hasPage": false,
       "wikiOnly": true,
       "fromTrade": true
