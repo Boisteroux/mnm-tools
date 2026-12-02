@@ -1,249 +1,32 @@
 {
-  "generatedAt": "2026-12-02T02:00:09.933Z",
+  "generatedAt": "2026-12-02T08:00:16.869Z",
   "source": "mnm-tools",
-  "ledgerFiles": 67,
-  "events": 15384,
+  "ledgerFiles": 66,
+  "events": 15074,
   "era": "early-access",
   "servers": [
-    "estaire"
+    "estaire",
+    "ptr"
   ],
   "contributors": [
     {
       "character": "Boisterous",
-      "events": 15384
+      "events": 15074
     }
   ],
   "contributorCount": 1,
   "mobs": {
-    "a cave bear": {
-      "kills": 0,
-      "drops": {
-        "Raw Bear Meat": 2,
-        "Scuffed Bear Paw": 1,
-        "Torn Leather Bracer": 1
-      },
-      "zones": {
-        "Keeper's Bight": 5
-      },
-      "coin": 0,
-      "corpses": 2
-    },
-    "a fat cave bear": {
-      "kills": 0,
-      "drops": {
-        "Scuffed Bear Paw": 1,
-        "Medium-Quality Bear Pelt": 1
-      },
-      "zones": {
-        "Keeper's Bight": 2
-      },
-      "coin": 0,
-      "corpses": 2
-    },
-    "a Bloodchain guard": {
-      "kills": 73,
-      "drops": {
-        "Simple Medallion": 7,
-        "Wool Scraps": 13,
-        "Corroded Bronze Chain Shoulderguards": 1,
-        "Raw Orc Meat": 10,
-        "Hide Scraps": 9,
-        "Corroded Bronze Battle Axe": 1,
-        "Corroded Bronze Shortsword": 1,
-        "Corroded Bronze Plate Collar": 1,
-        "Bronze Scraps": 4,
-        "Corroded Bronze Chain Gambeson": 1,
-        "Worn Fine Wood Great Staff": 2,
-        "Weathered Medallion": 14,
-        "Corroded Bronze Kite Shield": 1,
-        "Corroded Bronze Scythe": 1,
-        "Cracked Fine Wood Staff": 2,
-        "Corroded Bronze Plate Helm": 1,
-        "Corroded Bronze War Lance": 1,
-        "Corroded Bronze Chain Cloak": 1,
-        "Corroded Bronze Dagger": 1,
-        "Tattered Hide Leggings": 1,
-        "Tattered Hide Belt": 1
-      },
-      "zones": {
-        "Blacktide Bay": 165
-      },
-      "coin": 3418,
-      "corpses": 49
-    },
-    "a Bloodchain sentry": {
-      "kills": 47,
-      "drops": {
-        "Wool Scraps": 11,
-        "Simple Medallion": 15,
-        "Hide Scraps": 6,
-        "Raw Orc Meat": 8,
-        "Bronze Scraps": 4,
-        "Tattered Hide Vest": 1,
-        "Tattered Wool Gorget": 1,
-        "Corroded Bronze Plate Bracer": 2,
-        "Tattered Wool Cape": 1,
-        "Corroded Bronze Plate Cloak": 2,
-        "Worn Fine Wood Buckler": 1,
-        "Tattered Hide Bracer": 1,
-        "Corroded Bronze Longsword": 1,
-        "Tattered Hide Mask": 1,
-        "Corroded Bronze Tower Shield": 1,
-        "Corroded Bronze Shortsword": 1
-      },
-      "zones": {
-        "Blacktide Bay": 114
-      },
-      "coin": 2599,
-      "corpses": 38
-    },
-    "a Bloodchain champion": {
-      "kills": 4,
-      "drops": {
-        "Blooded Sage Gloves": 1,
-        "Tattered Hide Cap": 1,
-        "Simple Medallion": 2,
-        "Raw Orc Meat": 1,
-        "Bloodmark Token": 1,
-        "Wool Scraps": 1,
-        "Bloodsworn Buckler": 1
-      },
-      "zones": {
-        "Blacktide Bay": 15
-      },
-      "coin": 604,
-      "corpses": 3
-    },
-    "a Bloodchain mender": {
-      "kills": 7,
-      "drops": {
-        "Raw Orc Meat": 4,
-        "Bronze Scraps": 2,
-        "Wool Scraps": 1
-      },
-      "zones": {
-        "Blacktide Bay": 15
-      },
-      "coin": 368,
-      "corpses": 5
-    },
-    "an evil eye": {
-      "kills": 0,
-      "drops": {
-        "Glowing Eyestalk": 3,
-        "Glowing Iris": 3,
-        "Glowing Ocular Lens": 1
-      },
-      "zones": {
-        "Blacktide Bay": 11
-      },
-      "coin": 0,
-      "corpses": 7
-    },
-    "an enslaved elf": {
-      "kills": 17,
-      "drops": {
-        "Hide Scraps": 5,
-        "Corroded Bronze Mace": 1,
-        "Wool Scraps": 1,
-        "Raw Wood Elf Meat": 2,
-        "Lemon": 1,
-        "Tattered Hide Gorget": 1,
-        "Tattered Wool Tunic": 1,
-        "Flawed Ruby": 1
-      },
-      "zones": {
-        "Blacktide Bay": 34
-      },
-      "coin": 917,
-      "corpses": 11
-    },
-    "a Bloodchain mindbreaker": {
-      "kills": 12,
-      "drops": {
-        "Wool Scraps": 4,
-        "Corroded Bronze Battle Axe": 1,
-        "Simple Medallion": 4,
-        "Tattered Wool Boots": 1,
-        "Raw Orc Meat": 2,
-        "Tattered Wool Veil": 1,
-        "Worn Fine Wood Buckler": 1
-      },
-      "zones": {
-        "Blacktide Bay": 32
-      },
-      "coin": 1199,
-      "corpses": 8
-    },
-    "a Bloodchain taskmaster": {
-      "kills": 29,
-      "drops": {
-        "Tattered Hide Gloves": 1,
-        "Raw Orc Meat": 4,
-        "Simple Medallion": 10,
-        "Bronze Scraps": 7,
-        "Corroded Bronze Kite Shield": 1,
-        "Hide Scraps": 2,
-        "Corroded Bronze Scimitar": 1,
-        "Corroded Bronze Longsword": 1,
-        "Wool Scraps": 3,
-        "Cooked Orc Meat": 1,
-        "Torch": 1
-      },
-      "zones": {
-        "Blacktide Bay": 68
-      },
-      "coin": 2327,
-      "corpses": 18
-    },
-    "a captured dockhand": {
-      "kills": 19,
-      "drops": {
-        "Bronze Scraps": 2,
-        "Hide Scraps": 2,
-        "Wool Scraps": 4,
-        "Tattered Wool Pantaloons": 1,
-        "Raw Human Meat": 3,
-        "Corroded Bronze Plate Boots": 1,
-        "Tattered Hide Shoulderpads": 1,
-        "Carrot": 1,
-        "Lemon": 1,
-        "Mushroom": 1,
-        "Corroded Bronze Axe": 1
-      },
-      "zones": {
-        "Blacktide Bay": 42
-      },
-      "coin": 930,
-      "corpses": 12
-    },
-    "Orbilis the Overseer": {
-      "kills": 0,
-      "drops": {
-        "Glowing Eyestalk": 1,
-        "Glowing Ocular Lens": 1,
-        "Watcher's Hood": 1
-      },
-      "zones": {
-        "Blacktide Bay": 5
-      },
-      "coin": 0,
-      "corpses": 2
-    },
     "a grizzly bear": {
       "kills": 0,
       "drops": {
-        "Scuffed Bear Paw": 8,
-        "Medium-Quality Bear Pelt": 3,
-        "Raw Bear Meat": 1,
-        "Intact Bear Claw": 1
+        "Scuffed Bear Paw": 2,
+        "Medium-Quality Bear Pelt": 1
       },
       "zones": {
-        "Keeper's Bight": 3,
-        "Scarwood": 10
+        "Keeper's Bight": 3
       },
       "coin": 0,
-      "corpses": 9
+      "corpses": 2
     },
     "a forest stalker": {
       "kills": 0,
@@ -979,6 +762,29 @@
       },
       "coin": 942,
       "corpses": 6
+    },
+    "a fat cave bear": {
+      "kills": 0,
+      "drops": {
+        "Medium-Quality Bear Pelt": 1
+      },
+      "zones": {
+        "Keeper's Bight": 1
+      },
+      "coin": 0,
+      "corpses": 1
+    },
+    "a cave bear": {
+      "kills": 0,
+      "drops": {
+        "Torn Leather Bracer": 1,
+        "Raw Bear Meat": 1
+      },
+      "zones": {
+        "Keeper's Bight": 2
+      },
+      "coin": 0,
+      "corpses": 1
     },
     "a chasm drake": {
       "kills": 3,
@@ -2479,80 +2285,113 @@
       "coin": 1987,
       "corpses": 8
     },
-    "an old elven skeleton": {
-      "kills": 0,
+    "a Grimtide moondrowner": {
+      "kills": 57,
       "drops": {
-        "Bone Chips": 1,
-        "Cloth Scraps": 1
+        "Jade": 1,
+        "Steel Scraps": 7,
+        "Filigreed Medallion": 20,
+        "Rusty Steel Chain Mask": 1,
+        "Spirit World Ch. 16": 1,
+        "Lemon": 2,
+        "Cheese": 3,
+        "Rusty Steel Plate Bracer": 1,
+        "Grimtide Goblin Ear": 3,
+        "Linen Scraps": 5,
+        "Rusty Steel Scythe": 2,
+        "Cat's Eye Agate": 1,
+        "Potato": 1,
+        "Rusty Steel Plate Visor": 1,
+        "Raw Goblin Meat": 9,
+        "Rusty Steel War Lance": 1,
+        "Tomato": 2,
+        "Padded Leather Scraps": 1,
+        "Rusty Steel Chain Wristguard": 1,
+        "Sapphire": 1,
+        "Mushroom": 1,
+        "Tattered Linen Pantaloons": 1,
+        "Rusty Steel Mace": 1,
+        "Bell Pepper": 1,
+        "Rusty Steel Greatsword": 1
       },
       "zones": {
-        "Evershade Weald": 4
+        "Grimtide Sanctum": 146
       },
-      "coin": 0,
-      "corpses": 1
+      "coin": 13778,
+      "corpses": 33
     },
-    "a Fellstone sentry": {
-      "kills": 3,
+    "a Grimtide shellcaller": {
+      "kills": 16,
       "drops": {
-        "Cloth Scraps": 3,
-        "Rawhide Scraps": 1,
-        "Tarnished Medallion": 1
+        "Linen Scraps": 8,
+        "Filigreed Medallion": 6,
+        "Ruby": 1,
+        "Raw Goblin Meat": 4,
+        "Spirit World Ch. 20": 1,
+        "Tattered Linen Veil": 1,
+        "Tattered Linen Belt": 1
       },
       "zones": {
-        "Blacktide Bay": 8
+        "Grimtide Sanctum": 48
       },
-      "coin": 88,
-      "corpses": 3
+      "coin": 4067,
+      "corpses": 13
     },
-    "a Fellstone guard": {
-      "kills": 3,
+    "a Grimtide echohexer": {
+      "kills": 9,
       "drops": {
-        "Cloth Scraps": 2
+        "Linen Scraps": 4,
+        "Filigreed Medallion": 2,
+        "Tattered Linen Boots": 1,
+        "Carrot": 1,
+        "Grimtide Goblin Ear": 1,
+        "Raw Goblin Meat": 1
       },
       "zones": {
-        "Blacktide Bay": 5
+        "Grimtide Sanctum": 23
       },
-      "coin": 114,
-      "corpses": 2
-    },
-    "a Bloodchain soulherder": {
-      "kills": 6,
-      "drops": {
-        "Bronze Scraps": 2,
-        "Hide Scraps": 1,
-        "Wool Scraps": 2,
-        "Simple Medallion": 2,
-        "Raw Orc Meat": 2
-      },
-      "zones": {
-        "Blacktide Bay": 15
-      },
-      "coin": 387,
+      "coin": 2680,
       "corpses": 6
     },
-    "a beguiled builder": {
-      "kills": 2,
+    "a Grimtide fangbearer": {
+      "kills": 17,
       "drops": {
-        "Flawed Cat's Eye Agate": 1,
-        "Hide Scraps": 2,
-        "Carrot": 1
+        "Filigreed Medallion": 8,
+        "Bell Pepper": 1,
+        "Raw Goblin Meat": 4,
+        "Linen Scraps": 1,
+        "Rusty Steel Mace": 1,
+        "Mushroom": 1,
+        "Cheese": 1,
+        "Rusty Steel Spear": 1,
+        "Onion": 1,
+        "Steel Scraps": 3,
+        "Rusty Steel Maul": 1,
+        "Cracked Elderwood Staff": 1
       },
       "zones": {
-        "Blacktide Bay": 6
+        "Grimtide Sanctum": 44
       },
-      "coin": 109,
-      "corpses": 3
+      "coin": 4019,
+      "corpses": 15
     },
-    "an emerald grass viper": {
-      "kills": 0,
+    "a Grimtide deepseeress": {
+      "kills": 13,
       "drops": {
-        "Raw Snake Meat": 1
+        "Rusty Steel Long Spear": 1,
+        "Linen Scraps": 2,
+        "Filigreed Medallion": 4,
+        "Onion": 1,
+        "Padded Leather Scraps": 2,
+        "Grimtide Goblin Ear": 1,
+        "Rusty Steel Maul": 1,
+        "Raw Goblin Meat": 1
       },
       "zones": {
-        "Scarwood": 1
+        "Grimtide Sanctum": 28
       },
-      "coin": 0,
-      "corpses": 1
+      "coin": 3259,
+      "corpses": 9
     },
     "a giant fire beetle": {
       "kills": 0,
@@ -2990,6 +2829,15 @@
       },
       "coin": 114,
       "corpses": 1
+    },
+    "a fallen sentinel": {
+      "kills": 2,
+      "drops": {},
+      "zones": {
+        "Ancient Crypt": 2
+      },
+      "coin": 85,
+      "corpses": 0
     }
   },
   "items": [
@@ -3155,6 +3003,12 @@
           "rate": 0.09090909090909091
         },
         {
+          "mob": "a Grimtide fangbearer",
+          "drops": 1,
+          "corpses": 15,
+          "rate": 0.06666666666666667
+        },
+        {
           "mob": "a cultist lookout",
           "drops": 3,
           "corpses": 55,
@@ -3189,6 +3043,12 @@
           "drops": 1,
           "corpses": 28,
           "rate": 0.03571428571428571
+        },
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
         },
         {
           "mob": "a cultist guard",
@@ -3240,6 +3100,7 @@
         "Keeper's Bight",
         "Glass Flats",
         "Shallow Shoals",
+        "Grimtide Sanctum",
         "Fallen Pass",
         "Night Harbor"
       ]
@@ -3281,60 +3142,6 @@
       ]
     },
     {
-      "id": "blooded_sage_gloves",
-      "gameId": "6f96faa8a978d8639a733ee3",
-      "name": "Blooded Sage Gloves",
-      "droppedBy": [
-        {
-          "mob": "a Bloodchain champion",
-          "drops": 1,
-          "corpses": 3,
-          "rate": 0.3333333333333333
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
-      ]
-    },
-    {
-      "id": "bloodmark_token",
-      "gameId": "7aabc68fe485667531338238",
-      "name": "Bloodmark Token",
-      "droppedBy": [
-        {
-          "mob": "a Bloodchain champion",
-          "drops": 1,
-          "corpses": 3,
-          "rate": 0.3333333333333333
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
-      ]
-    },
-    {
-      "id": "bloodsworn_buckler",
-      "gameId": "af1ef0fedb381310a949092a",
-      "name": "Bloodsworn Buckler",
-      "droppedBy": [
-        {
-          "mob": "a Bloodchain champion",
-          "drops": 1,
-          "corpses": 3,
-          "rate": 0.3333333333333333
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
-      ]
-    },
-    {
       "id": "bone_chips",
       "gameId": "9fae14dfbd2ef030e0993461",
       "name": "Bone Chips",
@@ -3365,12 +3172,6 @@
         },
         {
           "mob": "a skeletal slave",
-          "drops": 1,
-          "corpses": 1,
-          "rate": 1
-        },
-        {
-          "mob": "an old elven skeleton",
           "drops": 1,
           "corpses": 1,
           "rate": 1
@@ -3424,7 +3225,6 @@
         "Fallen Pass",
         "Grain Cellar",
         "Caves of Irem",
-        "Evershade Weald",
         "Tomb of the Last Wyrmsbane",
         "Keeper's Bight",
         "Night Harbor"
@@ -3524,24 +3324,6 @@
           "rate": 1
         },
         {
-          "mob": "a Bloodchain mender",
-          "drops": 2,
-          "corpses": 5,
-          "rate": 0.4
-        },
-        {
-          "mob": "a Bloodchain taskmaster",
-          "drops": 7,
-          "corpses": 18,
-          "rate": 0.3888888888888889
-        },
-        {
-          "mob": "a Bloodchain soulherder",
-          "drops": 2,
-          "corpses": 6,
-          "rate": 0.3333333333333333
-        },
-        {
           "mob": "a Dustrend foot soldier",
           "drops": 6,
           "corpses": 35,
@@ -3552,12 +3334,6 @@
           "drops": 18,
           "corpses": 106,
           "rate": 0.16981132075471697
-        },
-        {
-          "mob": "a captured dockhand",
-          "drops": 2,
-          "corpses": 12,
-          "rate": 0.16666666666666666
         },
         {
           "mob": "a henchman",
@@ -3572,12 +3348,6 @@
           "rate": 0.12280701754385964
         },
         {
-          "mob": "a Bloodchain sentry",
-          "drops": 4,
-          "corpses": 38,
-          "rate": 0.10526315789473684
-        },
-        {
           "mob": "a hired tracker",
           "drops": 7,
           "corpses": 82,
@@ -3588,12 +3358,6 @@
           "drops": 6,
           "corpses": 72,
           "rate": 0.08333333333333333
-        },
-        {
-          "mob": "a Bloodchain guard",
-          "drops": 4,
-          "corpses": 49,
-          "rate": 0.08163265306122448
         },
         {
           "mob": "a burly henchman",
@@ -3620,16 +3384,10 @@
           "rate": 0.0078125
         }
       ],
-      "prices": [
-        {
-          "copper": 4,
-          "count": 1
-        }
-      ],
+      "prices": [],
       "harvested": 0,
       "zones": [
         "Sungreet Strand",
-        "Blacktide Bay",
         "Vale of Zintar",
         "Fallen Pass",
         "Keeper's Bight"
@@ -3801,12 +3559,6 @@
       "name": "Carrot",
       "droppedBy": [
         {
-          "mob": "a beguiled builder",
-          "drops": 1,
-          "corpses": 3,
-          "rate": 0.3333333333333333
-        },
-        {
           "mob": "Sister Elsi",
           "drops": 1,
           "corpses": 3,
@@ -3817,6 +3569,12 @@
           "drops": 1,
           "corpses": 4,
           "rate": 0.25
+        },
+        {
+          "mob": "a Grimtide echohexer",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
         },
         {
           "mob": "a seasoned marauder",
@@ -3835,12 +3593,6 @@
           "drops": 1,
           "corpses": 11,
           "rate": 0.09090909090909091
-        },
-        {
-          "mob": "a captured dockhand",
-          "drops": 1,
-          "corpses": 12,
-          "rate": 0.08333333333333333
         },
         {
           "mob": "a nefarious cultist",
@@ -3933,8 +3685,8 @@
         "Sungreet Strand",
         "Keeper's Bight",
         "Glass Flats",
-        "Blacktide Bay",
         "Grain Cellar",
+        "Grimtide Sanctum",
         "Shallow Shoals",
         "Night Harbor",
         "Fallen Pass"
@@ -3950,6 +3702,12 @@
           "drops": 2,
           "corpses": 55,
           "rate": 0.03636363636363636
+        },
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
         }
       ],
       "prices": [
@@ -3964,6 +3722,7 @@
         "Scarwood",
         "Shallow Shoals",
         "Sungreet Strand",
+        "Grimtide Sanctum",
         "Vale of Zintar"
       ]
     },
@@ -4078,10 +3837,22 @@
           "rate": 0.14285714285714285
         },
         {
+          "mob": "a Grimtide moondrowner",
+          "drops": 3,
+          "corpses": 33,
+          "rate": 0.09090909090909091
+        },
+        {
           "mob": "a visiting cultist",
           "drops": 1,
           "corpses": 12,
           "rate": 0.08333333333333333
+        },
+        {
+          "mob": "a Grimtide fangbearer",
+          "drops": 1,
+          "corpses": 15,
+          "rate": 0.06666666666666667
         },
         {
           "mob": "a Plagueborn worshipper",
@@ -4141,12 +3912,13 @@
       "prices": [
         {
           "copper": 3,
-          "count": 1
+          "count": 2
         }
       ],
       "harvested": 0,
       "zones": [
         "Keeper's Bight",
+        "Grimtide Sanctum",
         "Sungreet Strand",
         "Glass Flats",
         "Fallen Pass"
@@ -4389,24 +4161,6 @@
           "rate": 1
         },
         {
-          "mob": "an old elven skeleton",
-          "drops": 1,
-          "corpses": 1,
-          "rate": 1
-        },
-        {
-          "mob": "a Fellstone sentry",
-          "drops": 3,
-          "corpses": 3,
-          "rate": 1
-        },
-        {
-          "mob": "a Fellstone guard",
-          "drops": 2,
-          "corpses": 2,
-          "rate": 1
-        },
-        {
           "mob": "a hired thug",
           "drops": 1,
           "corpses": 1,
@@ -4459,11 +4213,9 @@
       "harvested": 0,
       "zones": [
         "Sungreet Strand",
-        "Blacktide Bay",
         "Tomb of the Last Wyrmsbane",
         "Night Harbor",
-        "Keeper's Bight",
-        "Evershade Weald"
+        "Keeper's Bight"
       ]
     },
     {
@@ -4543,24 +4295,6 @@
       ]
     },
     {
-      "id": "cooked_orc_meat",
-      "gameId": "e6d257c5bd7d121f37100310",
-      "name": "Cooked Orc Meat",
-      "droppedBy": [
-        {
-          "mob": "a Bloodchain taskmaster",
-          "drops": 1,
-          "corpses": 18,
-          "rate": 0.05555555555555555
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
-      ]
-    },
-    {
       "id": "copper_ore",
       "gameId": null,
       "name": "Copper Ore",
@@ -4585,18 +4319,11 @@
           "drops": 1,
           "corpses": 7,
           "rate": 0.14285714285714285
-        },
-        {
-          "mob": "a captured dockhand",
-          "drops": 1,
-          "corpses": 12,
-          "rate": 0.08333333333333333
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Vale of Zintar"
       ]
     },
@@ -4605,18 +4332,6 @@
       "gameId": "2c7787a70e07c9eb17415908",
       "name": "Corroded Bronze Battle Axe",
       "droppedBy": [
-        {
-          "mob": "a Bloodchain mindbreaker",
-          "drops": 1,
-          "corpses": 8,
-          "rate": 0.125
-        },
-        {
-          "mob": "a Bloodchain guard",
-          "drops": 1,
-          "corpses": 49,
-          "rate": 0.02040816326530612
-        },
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
@@ -4639,7 +4354,6 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Sungreet Strand"
       ]
     },
@@ -4667,12 +4381,6 @@
       "name": "Corroded Bronze Chain Cloak",
       "droppedBy": [
         {
-          "mob": "a Bloodchain guard",
-          "drops": 1,
-          "corpses": 49,
-          "rate": 0.02040816326530612
-        },
-        {
           "mob": "a hired tracker",
           "drops": 1,
           "corpses": 82,
@@ -4688,26 +4396,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
-        "Blacktide Bay"
-      ]
-    },
-    {
-      "id": "corroded_bronze_chain_gambeson",
-      "gameId": "1f34a9d325689320ef16fca7",
-      "name": "Corroded Bronze Chain Gambeson",
-      "droppedBy": [
-        {
-          "mob": "a Bloodchain guard",
-          "drops": 1,
-          "corpses": 49,
-          "rate": 0.02040816326530612
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
+        "Sungreet Strand"
       ]
     },
     {
@@ -4788,12 +4477,6 @@
       "name": "Corroded Bronze Chain Shoulderguards",
       "droppedBy": [
         {
-          "mob": "a Bloodchain guard",
-          "drops": 1,
-          "corpses": 49,
-          "rate": 0.02040816326530612
-        },
-        {
           "mob": "a hired tracker",
           "drops": 1,
           "corpses": 82,
@@ -4809,8 +4492,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
-        "Blacktide Bay"
+        "Sungreet Strand"
       ]
     },
     {
@@ -4897,12 +4579,6 @@
           "rate": 0.02857142857142857
         },
         {
-          "mob": "a Bloodchain guard",
-          "drops": 1,
-          "corpses": 49,
-          "rate": 0.02040816326530612
-        },
-        {
           "mob": "a corrupt clergyman",
           "drops": 1,
           "corpses": 57,
@@ -4937,7 +4613,6 @@
       "harvested": 0,
       "zones": [
         "Sungreet Strand",
-        "Blacktide Bay",
         "Vale of Zintar"
       ]
     },
@@ -4985,30 +4660,6 @@
       ]
     },
     {
-      "id": "corroded_bronze_kite_shield",
-      "gameId": "0763d32616a25676bed32782",
-      "name": "Corroded Bronze Kite Shield",
-      "droppedBy": [
-        {
-          "mob": "a Bloodchain taskmaster",
-          "drops": 1,
-          "corpses": 18,
-          "rate": 0.05555555555555555
-        },
-        {
-          "mob": "a Bloodchain guard",
-          "drops": 1,
-          "corpses": 49,
-          "rate": 0.02040816326530612
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
-      ]
-    },
-    {
       "id": "corroded_bronze_long_spear",
       "gameId": "59e3ceecc85569abc004fe55",
       "name": "Corroded Bronze Long Spear",
@@ -5032,22 +4683,10 @@
       "name": "Corroded Bronze Longsword",
       "droppedBy": [
         {
-          "mob": "a Bloodchain taskmaster",
-          "drops": 1,
-          "corpses": 18,
-          "rate": 0.05555555555555555
-        },
-        {
           "mob": "a Dustrend foot soldier",
           "drops": 1,
           "corpses": 35,
           "rate": 0.02857142857142857
-        },
-        {
-          "mob": "a Bloodchain sentry",
-          "drops": 1,
-          "corpses": 38,
-          "rate": 0.02631578947368421
         },
         {
           "mob": "a henchman",
@@ -5065,7 +4704,6 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Sungreet Strand",
         "Vale of Zintar"
       ]
@@ -5075,12 +4713,6 @@
       "gameId": "27c2915249c51af934c40ea9",
       "name": "Corroded Bronze Mace",
       "droppedBy": [
-        {
-          "mob": "an enslaved elf",
-          "drops": 1,
-          "corpses": 11,
-          "rate": 0.09090909090909091
-        },
         {
           "mob": "a burly henchman",
           "drops": 1,
@@ -5112,16 +4744,10 @@
           "rate": 0.009433962264150943
         }
       ],
-      "prices": [
-        {
-          "copper": 136,
-          "count": 1
-        }
-      ],
+      "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
-        "Blacktide Bay"
+        "Sungreet Strand"
       ]
     },
     {
@@ -5179,34 +4805,10 @@
       ]
     },
     {
-      "id": "corroded_bronze_plate_boots",
-      "gameId": "7692fb08f9d7f15dcacff686",
-      "name": "Corroded Bronze Plate Boots",
-      "droppedBy": [
-        {
-          "mob": "a captured dockhand",
-          "drops": 1,
-          "corpses": 12,
-          "rate": 0.08333333333333333
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
-      ]
-    },
-    {
       "id": "corroded_bronze_plate_bracer",
       "gameId": "df305f2da5fb608e69602af3",
       "name": "Corroded Bronze Plate Bracer",
       "droppedBy": [
-        {
-          "mob": "a Bloodchain sentry",
-          "drops": 2,
-          "corpses": 38,
-          "rate": 0.05263157894736842
-        },
         {
           "mob": "a gruff farmhand",
           "drops": 1,
@@ -5217,7 +4819,6 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Sungreet Strand"
       ]
     },
@@ -5250,12 +4851,6 @@
       "name": "Corroded Bronze Plate Cloak",
       "droppedBy": [
         {
-          "mob": "a Bloodchain sentry",
-          "drops": 2,
-          "corpses": 38,
-          "rate": 0.05263157894736842
-        },
-        {
           "mob": "a Dustrend foot soldier",
           "drops": 1,
           "corpses": 35,
@@ -5271,27 +4866,8 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Vale of Zintar",
         "Sungreet Strand"
-      ]
-    },
-    {
-      "id": "corroded_bronze_plate_collar",
-      "gameId": "90bef43bf8cbd79730a7c9aa",
-      "name": "Corroded Bronze Plate Collar",
-      "droppedBy": [
-        {
-          "mob": "a Bloodchain guard",
-          "drops": 1,
-          "corpses": 49,
-          "rate": 0.02040816326530612
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
       ]
     },
     {
@@ -5343,12 +4919,6 @@
       "name": "Corroded Bronze Plate Helm",
       "droppedBy": [
         {
-          "mob": "a Bloodchain guard",
-          "drops": 1,
-          "corpses": 49,
-          "rate": 0.02040816326530612
-        },
-        {
           "mob": "a gruff farmhand",
           "drops": 1,
           "corpses": 87,
@@ -5358,7 +4928,6 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Sungreet Strand"
       ]
     },
@@ -5392,12 +4961,6 @@
           "rate": 0.0625
         },
         {
-          "mob": "a Bloodchain taskmaster",
-          "drops": 1,
-          "corpses": 18,
-          "rate": 0.05555555555555555
-        },
-        {
           "mob": "a hired tracker",
           "drops": 2,
           "corpses": 82,
@@ -5414,7 +4977,6 @@
       "harvested": 0,
       "zones": [
         "Sungreet Strand",
-        "Blacktide Bay",
         "Fallen Pass"
       ]
     },
@@ -5436,12 +4998,6 @@
           "rate": 0.03125
         },
         {
-          "mob": "a Bloodchain guard",
-          "drops": 1,
-          "corpses": 49,
-          "rate": 0.02040816326530612
-        },
-        {
           "mob": "a gruff farmhand",
           "drops": 1,
           "corpses": 87,
@@ -5461,8 +5017,7 @@
       "harvested": 0,
       "zones": [
         "Sungreet Strand",
-        "Fallen Pass",
-        "Blacktide Bay"
+        "Fallen Pass"
       ]
     },
     {
@@ -5470,18 +5025,6 @@
       "gameId": "16c39cb0f1ded858c2bcb95d",
       "name": "Corroded Bronze Shortsword",
       "droppedBy": [
-        {
-          "mob": "a Bloodchain sentry",
-          "drops": 1,
-          "corpses": 38,
-          "rate": 0.02631578947368421
-        },
-        {
-          "mob": "a Bloodchain guard",
-          "drops": 1,
-          "corpses": 49,
-          "rate": 0.02040816326530612
-        },
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
@@ -5513,16 +5056,10 @@
           "rate": 0.0078125
         }
       ],
-      "prices": [
-        {
-          "copper": 136,
-          "count": 1
-        }
-      ],
+      "prices": [],
       "harvested": 0,
       "zones": [
         "Sungreet Strand",
-        "Blacktide Bay",
         "Keeper's Bight"
       ]
     },
@@ -5575,12 +5112,6 @@
       "name": "Corroded Bronze Tower Shield",
       "droppedBy": [
         {
-          "mob": "a Bloodchain sentry",
-          "drops": 1,
-          "corpses": 38,
-          "rate": 0.02631578947368421
-        },
-        {
           "mob": "a sly farmhand",
           "drops": 1,
           "corpses": 72,
@@ -5590,7 +5121,6 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Sungreet Strand"
       ]
     },
@@ -5647,12 +5177,6 @@
           "rate": 0.020833333333333332
         },
         {
-          "mob": "a Bloodchain guard",
-          "drops": 1,
-          "corpses": 49,
-          "rate": 0.02040816326530612
-        },
-        {
           "mob": "a corrupt clergyman",
           "drops": 1,
           "corpses": 57,
@@ -5662,8 +5186,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
-        "Blacktide Bay"
+        "Sungreet Strand"
       ]
     },
     {
@@ -6021,16 +5544,33 @@
       ]
     },
     {
+      "id": "cracked_elderwood_staff",
+      "gameId": "a04452acff7927706f8fa77b",
+      "name": "Cracked Elderwood Staff",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide fangbearer",
+          "drops": 1,
+          "corpses": 15,
+          "rate": 0.06666666666666667
+        }
+      ],
+      "prices": [
+        {
+          "copper": 2550,
+          "count": 1
+        }
+      ],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum"
+      ]
+    },
+    {
       "id": "cracked_fine_wood_staff",
       "gameId": "c8945854c8b1a0659e5fd748",
       "name": "Cracked Fine Wood Staff",
       "droppedBy": [
-        {
-          "mob": "a Bloodchain guard",
-          "drops": 2,
-          "corpses": 49,
-          "rate": 0.04081632653061224
-        },
         {
           "mob": "a henchman",
           "drops": 2,
@@ -6054,16 +5594,11 @@
         {
           "copper": 883,
           "count": 1
-        },
-        {
-          "copper": 960,
-          "count": 1
         }
       ],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
-        "Blacktide Bay"
+        "Sungreet Strand"
       ]
     },
     {
@@ -6648,15 +6183,51 @@
           "rate": 1
         },
         {
+          "mob": "a Grimtide moondrowner",
+          "drops": 20,
+          "corpses": 33,
+          "rate": 0.6060606060606061
+        },
+        {
+          "mob": "a Grimtide fangbearer",
+          "drops": 8,
+          "corpses": 15,
+          "rate": 0.5333333333333333
+        },
+        {
           "mob": "a visiting cultist",
           "drops": 6,
           "corpses": 12,
           "rate": 0.5
+        },
+        {
+          "mob": "a Grimtide shellcaller",
+          "drops": 6,
+          "corpses": 13,
+          "rate": 0.46153846153846156
+        },
+        {
+          "mob": "a Grimtide deepseeress",
+          "drops": 4,
+          "corpses": 9,
+          "rate": 0.4444444444444444
+        },
+        {
+          "mob": "a Grimtide echohexer",
+          "drops": 2,
+          "corpses": 6,
+          "rate": 0.3333333333333333
         }
       ],
-      "prices": [],
+      "prices": [
+        {
+          "copper": 299,
+          "count": 1
+        }
+      ],
       "harvested": 0,
       "zones": [
+        "Grimtide Sanctum",
         "Glass Flats"
       ]
     },
@@ -6747,12 +6318,6 @@
       "name": "Flawed Cat's Eye Agate",
       "droppedBy": [
         {
-          "mob": "a beguiled builder",
-          "drops": 1,
-          "corpses": 3,
-          "rate": 0.3333333333333333
-        },
-        {
           "mob": "a henchman",
           "drops": 2,
           "corpses": 96,
@@ -6790,7 +6355,6 @@
       "harvested": 1,
       "zones": [
         "Sungreet Strand",
-        "Blacktide Bay",
         "Scarwood"
       ]
     },
@@ -6967,12 +6531,6 @@
       "name": "Flawed Ruby",
       "droppedBy": [
         {
-          "mob": "an enslaved elf",
-          "drops": 1,
-          "corpses": 11,
-          "rate": 0.09090909090909091
-        },
-        {
           "mob": "a sly farmhand",
           "drops": 1,
           "corpses": 72,
@@ -7001,7 +6559,6 @@
       "harvested": 0,
       "zones": [
         "Sungreet Strand",
-        "Blacktide Bay",
         "Keeper's Bight"
       ]
     },
@@ -7606,72 +7163,6 @@
       ]
     },
     {
-      "id": "glowing_eyestalk",
-      "gameId": "82a0a221de62587b8fe67cb4",
-      "name": "Glowing Eyestalk",
-      "droppedBy": [
-        {
-          "mob": "Orbilis the Overseer",
-          "drops": 1,
-          "corpses": 2,
-          "rate": 0.5
-        },
-        {
-          "mob": "an evil eye",
-          "drops": 3,
-          "corpses": 7,
-          "rate": 0.42857142857142855
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
-      ]
-    },
-    {
-      "id": "glowing_iris",
-      "gameId": "c1daae7a40b78d6a27b2a33d",
-      "name": "Glowing Iris",
-      "droppedBy": [
-        {
-          "mob": "an evil eye",
-          "drops": 3,
-          "corpses": 7,
-          "rate": 0.42857142857142855
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
-      ]
-    },
-    {
-      "id": "glowing_ocular_lens",
-      "gameId": "ad25f5b49b55cb46758c87bb",
-      "name": "Glowing Ocular Lens",
-      "droppedBy": [
-        {
-          "mob": "Orbilis the Overseer",
-          "drops": 1,
-          "corpses": 2,
-          "rate": 0.5
-        },
-        {
-          "mob": "an evil eye",
-          "drops": 1,
-          "corpses": 7,
-          "rate": 0.14285714285714285
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
-      ]
-    },
-    {
       "id": "gold_ore",
       "gameId": null,
       "name": "Gold Ore",
@@ -7718,6 +7209,36 @@
       "harvested": 0,
       "zones": [
         "Fallen Pass"
+      ]
+    },
+    {
+      "id": "grimtide_goblin_ear",
+      "gameId": "9debd107846f373382ff9a99",
+      "name": "Grimtide Goblin Ear",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide echohexer",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
+        },
+        {
+          "mob": "a Grimtide deepseeress",
+          "drops": 1,
+          "corpses": 9,
+          "rate": 0.1111111111111111
+        },
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 3,
+          "corpses": 33,
+          "rate": 0.09090909090909091
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum"
       ]
     },
     {
@@ -7872,18 +7393,6 @@
           "rate": 1
         },
         {
-          "mob": "a beguiled builder",
-          "drops": 2,
-          "corpses": 3,
-          "rate": 0.6666666666666666
-        },
-        {
-          "mob": "an enslaved elf",
-          "drops": 5,
-          "corpses": 11,
-          "rate": 0.45454545454545453
-        },
-        {
           "mob": "a Dustrend patroller",
           "drops": 3,
           "corpses": 7,
@@ -7926,46 +7435,16 @@
           "rate": 0.1839080459770115
         },
         {
-          "mob": "a Bloodchain guard",
-          "drops": 9,
-          "corpses": 49,
-          "rate": 0.1836734693877551
-        },
-        {
           "mob": "a bodyguard",
           "drops": 18,
           "corpses": 106,
           "rate": 0.16981132075471697
         },
         {
-          "mob": "a Bloodchain soulherder",
-          "drops": 1,
-          "corpses": 6,
-          "rate": 0.16666666666666666
-        },
-        {
-          "mob": "a captured dockhand",
-          "drops": 2,
-          "corpses": 12,
-          "rate": 0.16666666666666666
-        },
-        {
-          "mob": "a Bloodchain sentry",
-          "drops": 6,
-          "corpses": 38,
-          "rate": 0.15789473684210525
-        },
-        {
           "mob": "a sly farmhand",
           "drops": 11,
           "corpses": 72,
           "rate": 0.1527777777777778
-        },
-        {
-          "mob": "a Bloodchain taskmaster",
-          "drops": 2,
-          "corpses": 18,
-          "rate": 0.1111111111111111
         },
         {
           "mob": "a hired tracker",
@@ -7990,7 +7469,6 @@
       "harvested": 0,
       "zones": [
         "Sungreet Strand",
-        "Blacktide Bay",
         "Vale of Zintar",
         "Fallen Pass",
         "Keeper's Bight"
@@ -8425,24 +7903,6 @@
       ]
     },
     {
-      "id": "intact_bear_claw",
-      "gameId": "990644b93ffa1bfd3bd0c0ff",
-      "name": "Intact Bear Claw",
-      "droppedBy": [
-        {
-          "mob": "a grizzly bear",
-          "drops": 1,
-          "corpses": 9,
-          "rate": 0.1111111111111111
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Scarwood"
-      ]
-    },
-    {
       "id": "intact_shark_vertebra",
       "gameId": "765c7ca66c6febcce989c6b0",
       "name": "Intact Shark Vertebra",
@@ -8498,7 +7958,7 @@
       "name": "Iron Ore",
       "droppedBy": [],
       "prices": [],
-      "harvested": 400,
+      "harvested": 402,
       "zones": [
         "Fallen Pass",
         "Shallow Shoals",
@@ -8739,14 +8199,22 @@
     },
     {
       "id": "jade",
-      "gameId": null,
+      "gameId": "1c22836d1c7a3a5e72fefbc0",
       "name": "Jade",
-      "droppedBy": [],
+      "droppedBy": [
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
+        }
+      ],
       "prices": [],
       "harvested": 7,
       "zones": [
         "Scarwood",
         "Sungreet Strand",
+        "Grimtide Sanctum",
         "Fallen Pass"
       ]
     },
@@ -9208,18 +8676,6 @@
           "rate": 0.09523809523809523
         },
         {
-          "mob": "an enslaved elf",
-          "drops": 1,
-          "corpses": 11,
-          "rate": 0.09090909090909091
-        },
-        {
-          "mob": "a captured dockhand",
-          "drops": 1,
-          "corpses": 12,
-          "rate": 0.08333333333333333
-        },
-        {
           "mob": "a nefarious cultist",
           "drops": 1,
           "corpses": 12,
@@ -9230,6 +8686,12 @@
           "drops": 1,
           "corpses": 15,
           "rate": 0.06666666666666667
+        },
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 2,
+          "corpses": 33,
+          "rate": 0.06060606060606061
         },
         {
           "mob": "a henchman",
@@ -9298,8 +8760,8 @@
         "Sungreet Strand",
         "Keeper's Bight",
         "Fallen Pass",
-        "Blacktide Bay",
         "Glass Flats",
+        "Grimtide Sanctum",
         "Grain Cellar",
         "Shallow Shoals"
       ]
@@ -9322,6 +8784,18 @@
       "gameId": "05a0fb6a248bb844855c6e23",
       "name": "Linen Scraps",
       "droppedBy": [
+        {
+          "mob": "a Grimtide echohexer",
+          "drops": 4,
+          "corpses": 6,
+          "rate": 0.6666666666666666
+        },
+        {
+          "mob": "a Grimtide shellcaller",
+          "drops": 8,
+          "corpses": 13,
+          "rate": 0.6153846153846154
+        },
         {
           "mob": "Thrallmaker Zladen",
           "drops": 1,
@@ -9347,6 +8821,18 @@
           "rate": 0.25
         },
         {
+          "mob": "a Grimtide deepseeress",
+          "drops": 2,
+          "corpses": 9,
+          "rate": 0.2222222222222222
+        },
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 5,
+          "corpses": 33,
+          "rate": 0.15151515151515152
+        },
+        {
           "mob": "Felix Rathmere",
           "drops": 1,
           "corpses": 9,
@@ -9357,11 +8843,18 @@
           "drops": 1,
           "corpses": 11,
           "rate": 0.09090909090909091
+        },
+        {
+          "mob": "a Grimtide fangbearer",
+          "drops": 1,
+          "corpses": 15,
+          "rate": 0.06666666666666667
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Grimtide Sanctum",
         "Glass Flats",
         "Fallen Pass",
         "Shallow Shoals"
@@ -9464,21 +8957,20 @@
         {
           "mob": "a fat cave bear",
           "drops": 1,
-          "corpses": 2,
-          "rate": 0.5
+          "corpses": 1,
+          "rate": 1
         },
         {
           "mob": "a grizzly bear",
-          "drops": 3,
-          "corpses": 9,
-          "rate": 0.3333333333333333
+          "drops": 1,
+          "corpses": 2,
+          "rate": 0.5
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Keeper's Bight",
-        "Scarwood"
+        "Keeper's Bight"
       ]
     },
     {
@@ -9556,11 +9048,11 @@
       "name": "Moonveil",
       "droppedBy": [],
       "prices": [],
-      "harvested": 30,
+      "harvested": 23,
       "zones": [
         "Keeper's Bight",
-        "Scarwood",
-        "Evershade Weald"
+        "Evershade Weald",
+        "Scarwood"
       ]
     },
     {
@@ -9589,16 +9081,16 @@
           "rate": 0.1111111111111111
         },
         {
-          "mob": "a captured dockhand",
+          "mob": "a devoted cultist",
           "drops": 1,
           "corpses": 12,
           "rate": 0.08333333333333333
         },
         {
-          "mob": "a devoted cultist",
+          "mob": "a Grimtide fangbearer",
           "drops": 1,
-          "corpses": 12,
-          "rate": 0.08333333333333333
+          "corpses": 15,
+          "rate": 0.06666666666666667
         },
         {
           "mob": "a cultist guard",
@@ -9611,6 +9103,12 @@
           "drops": 1,
           "corpses": 28,
           "rate": 0.03571428571428571
+        },
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
         },
         {
           "mob": "a poacher bruiser",
@@ -9655,7 +9153,7 @@
         "Keeper's Bight",
         "Sungreet Strand",
         "Glass Flats",
-        "Blacktide Bay",
+        "Grimtide Sanctum",
         "Grain Cellar",
         "Fallen Pass"
       ]
@@ -9734,6 +9232,12 @@
           "rate": 0.125
         },
         {
+          "mob": "a Grimtide deepseeress",
+          "drops": 1,
+          "corpses": 9,
+          "rate": 0.1111111111111111
+        },
+        {
           "mob": "a werejackal cub",
           "drops": 1,
           "corpses": 11,
@@ -9750,6 +9254,12 @@
           "drops": 1,
           "corpses": 14,
           "rate": 0.07142857142857142
+        },
+        {
+          "mob": "a Grimtide fangbearer",
+          "drops": 1,
+          "corpses": 15,
+          "rate": 0.06666666666666667
         },
         {
           "mob": "a grizzled smuggler",
@@ -9825,7 +9335,8 @@
         "Glass Flats",
         "Fallen Pass",
         "Shallow Shoals",
-        "Night Harbor"
+        "Night Harbor",
+        "Grimtide Sanctum"
       ]
     },
     {
@@ -10038,6 +9549,12 @@
           "rate": 0.5
         },
         {
+          "mob": "a Grimtide deepseeress",
+          "drops": 2,
+          "corpses": 9,
+          "rate": 0.2222222222222222
+        },
+        {
           "mob": "a visiting cultist",
           "drops": 2,
           "corpses": 12,
@@ -10048,12 +9565,19 @@
           "drops": 6,
           "corpses": 55,
           "rate": 0.10909090909090909
+        },
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
         "Glass Flats",
+        "Grimtide Sanctum",
         "Shallow Shoals"
       ]
     },
@@ -10348,6 +9872,12 @@
           "rate": 0.03125
         },
         {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
+        },
+        {
           "mob": "a sly farmhand",
           "drops": 2,
           "corpses": 72,
@@ -10398,7 +9928,8 @@
         "Fallen Pass",
         "Shallow Shoals",
         "Night Harbor",
-        "Grain Cellar"
+        "Grain Cellar",
+        "Grimtide Sanctum"
       ]
     },
     {
@@ -10601,22 +10132,12 @@
       "droppedBy": [
         {
           "mob": "a cave bear",
-          "drops": 2,
-          "corpses": 2,
-          "rate": 1
-        },
-        {
-          "mob": "a grizzly bear",
           "drops": 1,
-          "corpses": 9,
-          "rate": 0.1111111111111111
+          "corpses": 1,
+          "rate": 1
         }
       ],
       "prices": [
-        {
-          "copper": 1,
-          "count": 1
-        },
         {
           "copper": 3,
           "count": 1
@@ -10624,8 +10145,7 @@
       ],
       "harvested": 0,
       "zones": [
-        "Keeper's Bight",
-        "Scarwood"
+        "Keeper's Bight"
       ]
     },
     {
@@ -10679,6 +10199,48 @@
       "harvested": 0,
       "zones": [
         "Scarwood"
+      ]
+    },
+    {
+      "id": "raw_goblin_meat",
+      "gameId": "174fd4ba1c8246774787ea7d",
+      "name": "Raw Goblin Meat",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide shellcaller",
+          "drops": 4,
+          "corpses": 13,
+          "rate": 0.3076923076923077
+        },
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 9,
+          "corpses": 33,
+          "rate": 0.2727272727272727
+        },
+        {
+          "mob": "a Grimtide fangbearer",
+          "drops": 4,
+          "corpses": 15,
+          "rate": 0.26666666666666666
+        },
+        {
+          "mob": "a Grimtide echohexer",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
+        },
+        {
+          "mob": "a Grimtide deepseeress",
+          "drops": 1,
+          "corpses": 9,
+          "rate": 0.1111111111111111
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum"
       ]
     },
     {
@@ -10769,12 +10331,6 @@
           "drops": 21,
           "corpses": 82,
           "rate": 0.25609756097560976
-        },
-        {
-          "mob": "a captured dockhand",
-          "drops": 3,
-          "corpses": 12,
-          "rate": 0.25
         },
         {
           "mob": "a seasoned marauder",
@@ -10935,12 +10491,8 @@
       ],
       "prices": [
         {
-          "copper": 2,
-          "count": 1
-        },
-        {
           "copper": 5,
-          "count": 6
+          "count": 7
         }
       ],
       "harvested": 0,
@@ -10951,8 +10503,7 @@
         "Night Harbor",
         "Fallen Pass",
         "Shallow Shoals",
-        "Grain Cellar",
-        "Blacktide Bay"
+        "Grain Cellar"
       ]
     },
     {
@@ -10979,48 +10530,6 @@
       "name": "Raw Orc Meat",
       "droppedBy": [
         {
-          "mob": "a Bloodchain mender",
-          "drops": 4,
-          "corpses": 5,
-          "rate": 0.8
-        },
-        {
-          "mob": "a Bloodchain champion",
-          "drops": 1,
-          "corpses": 3,
-          "rate": 0.3333333333333333
-        },
-        {
-          "mob": "a Bloodchain soulherder",
-          "drops": 2,
-          "corpses": 6,
-          "rate": 0.3333333333333333
-        },
-        {
-          "mob": "a Bloodchain mindbreaker",
-          "drops": 2,
-          "corpses": 8,
-          "rate": 0.25
-        },
-        {
-          "mob": "a Bloodchain taskmaster",
-          "drops": 4,
-          "corpses": 18,
-          "rate": 0.2222222222222222
-        },
-        {
-          "mob": "a Bloodchain sentry",
-          "drops": 8,
-          "corpses": 38,
-          "rate": 0.21052631578947367
-        },
-        {
-          "mob": "a Bloodchain guard",
-          "drops": 10,
-          "corpses": 49,
-          "rate": 0.20408163265306123
-        },
-        {
           "mob": "a Dustrend foot soldier",
           "drops": 5,
           "corpses": 35,
@@ -11029,17 +10538,12 @@
       ],
       "prices": [
         {
-          "copper": 2,
-          "count": 1
-        },
-        {
           "copper": 5,
           "count": 1
         }
       ],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Vale of Zintar"
       ]
     },
@@ -11074,12 +10578,6 @@
       "name": "Raw Snake Meat",
       "droppedBy": [
         {
-          "mob": "an emerald grass viper",
-          "drops": 1,
-          "corpses": 1,
-          "rate": 1
-        },
-        {
           "mob": "a rattlesnake",
           "drops": 2,
           "corpses": 8,
@@ -11094,8 +10592,7 @@
       ],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
-        "Scarwood"
+        "Sungreet Strand"
       ]
     },
     {
@@ -11123,10 +10620,6 @@
         }
       ],
       "prices": [
-        {
-          "copper": 1,
-          "count": 1
-        },
         {
           "copper": 3,
           "count": 1
@@ -11168,24 +10661,6 @@
       ]
     },
     {
-      "id": "raw_wood_elf_meat",
-      "gameId": "a10c7ecc70ea7ea59e69e6c1",
-      "name": "Raw Wood Elf Meat",
-      "droppedBy": [
-        {
-          "mob": "an enslaved elf",
-          "drops": 2,
-          "corpses": 11,
-          "rate": 0.18181818181818182
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
-      ]
-    },
-    {
       "id": "rawhide_scraps",
       "gameId": "6a2f49f8c5733b91b9fa1bd9",
       "name": "Rawhide Scraps",
@@ -11197,12 +10672,6 @@
           "rate": 0.6666666666666666
         },
         {
-          "mob": "a Fellstone sentry",
-          "drops": 1,
-          "corpses": 3,
-          "rate": 0.3333333333333333
-        },
-        {
           "mob": "a grim farmhand",
           "drops": 1,
           "corpses": 4,
@@ -11212,8 +10681,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
-        "Blacktide Bay"
+        "Sungreet Strand"
       ]
     },
     {
@@ -11297,6 +10765,12 @@
       "name": "Ruby",
       "droppedBy": [
         {
+          "mob": "a Grimtide shellcaller",
+          "drops": 1,
+          "corpses": 13,
+          "rate": 0.07692307692307693
+        },
+        {
           "mob": "a cult initiate",
           "drops": 1,
           "corpses": 55,
@@ -11307,6 +10781,7 @@
       "harvested": 7,
       "zones": [
         "Scarwood",
+        "Grimtide Sanctum",
         "Shallow Shoals",
         "Glass Flats",
         "Sungreet Strand"
@@ -13166,6 +12641,47 @@
       ]
     },
     {
+      "id": "rusty_steel_chain_mask",
+      "gameId": "d45b11b640f058f008bca501",
+      "name": "Rusty Steel Chain Mask",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum"
+      ]
+    },
+    {
+      "id": "rusty_steel_chain_wristguard",
+      "gameId": "5a080b7266c47535f3ebfefe",
+      "name": "Rusty Steel Chain Wristguard",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
+        }
+      ],
+      "prices": [
+        {
+          "copper": 306,
+          "count": 1
+        }
+      ],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum"
+      ]
+    },
+    {
       "id": "rusty_steel_greatsword",
       "gameId": "f4ae7baf0a0997457359eb34",
       "name": "Rusty Steel Greatsword",
@@ -13175,11 +12691,23 @@
           "drops": 1,
           "corpses": 4,
           "rate": 0.25
+        },
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
         }
       ],
-      "prices": [],
+      "prices": [
+        {
+          "copper": 892,
+          "count": 1
+        }
+      ],
       "harvested": 0,
       "zones": [
+        "Grimtide Sanctum",
         "Fallen Pass"
       ]
     },
@@ -13202,20 +12730,75 @@
       ]
     },
     {
-      "id": "rusty_steel_maul",
-      "gameId": "9722897caa27c81fe0caebd4",
-      "name": "Rusty Steel Maul",
+      "id": "rusty_steel_long_spear",
+      "gameId": "1b66809f41472833c632f2e8",
+      "name": "Rusty Steel Long Spear",
       "droppedBy": [
         {
-          "mob": "a visiting cultist",
+          "mob": "a Grimtide deepseeress",
           "drops": 1,
-          "corpses": 12,
-          "rate": 0.08333333333333333
+          "corpses": 9,
+          "rate": 0.1111111111111111
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Grimtide Sanctum"
+      ]
+    },
+    {
+      "id": "rusty_steel_mace",
+      "gameId": "a349f63cd7a898eb72e2e755",
+      "name": "Rusty Steel Mace",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide fangbearer",
+          "drops": 1,
+          "corpses": 15,
+          "rate": 0.06666666666666667
+        },
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum"
+      ]
+    },
+    {
+      "id": "rusty_steel_maul",
+      "gameId": "9722897caa27c81fe0caebd4",
+      "name": "Rusty Steel Maul",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide deepseeress",
+          "drops": 1,
+          "corpses": 9,
+          "rate": 0.1111111111111111
+        },
+        {
+          "mob": "a visiting cultist",
+          "drops": 1,
+          "corpses": 12,
+          "rate": 0.08333333333333333
+        },
+        {
+          "mob": "a Grimtide fangbearer",
+          "drops": 1,
+          "corpses": 15,
+          "rate": 0.06666666666666667
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum",
         "Glass Flats"
       ]
     },
@@ -13247,6 +12830,12 @@
           "drops": 1,
           "corpses": 3,
           "rate": 0.3333333333333333
+        },
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
         }
       ],
       "prices": [
@@ -13257,7 +12846,8 @@
       ],
       "harvested": 0,
       "zones": [
-        "Fallen Pass"
+        "Fallen Pass",
+        "Grimtide Sanctum"
       ]
     },
     {
@@ -13279,10 +12869,34 @@
       ]
     },
     {
+      "id": "rusty_steel_plate_visor",
+      "gameId": "dbab905828e1d375d305128b",
+      "name": "Rusty Steel Plate Visor",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum"
+      ]
+    },
+    {
       "id": "rusty_steel_scythe",
       "gameId": "2d24877dc7ab9670c101eb10",
       "name": "Rusty Steel Scythe",
       "droppedBy": [
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 2,
+          "corpses": 33,
+          "rate": 0.06060606060606061
+        },
         {
           "mob": "a cult initiate",
           "drops": 1,
@@ -13293,6 +12907,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Grimtide Sanctum",
         "Glass Flats"
       ]
     },
@@ -13315,6 +12930,24 @@
       ]
     },
     {
+      "id": "rusty_steel_spear",
+      "gameId": "12f116b7d122a6e821df2973",
+      "name": "Rusty Steel Spear",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide fangbearer",
+          "drops": 1,
+          "corpses": 15,
+          "rate": 0.06666666666666667
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum"
+      ]
+    },
+    {
       "id": "rusty_steel_tower_shield",
       "gameId": "627d98bf361276316fb0a423",
       "name": "Rusty Steel Tower Shield",
@@ -13333,15 +12966,41 @@
       ]
     },
     {
+      "id": "rusty_steel_war_lance",
+      "gameId": "796cf06ab1ded981c5756b4b",
+      "name": "Rusty Steel War Lance",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum"
+      ]
+    },
+    {
       "id": "sapphire",
-      "gameId": null,
+      "gameId": "e2fed17af9e10552711defa2",
       "name": "Sapphire",
-      "droppedBy": [],
+      "droppedBy": [
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
+        }
+      ],
       "prices": [],
       "harvested": 6,
       "zones": [
         "Shallow Shoals",
         "Scarwood",
+        "Grimtide Sanctum",
         "Vale of Zintar"
       ]
     },
@@ -13376,7 +13035,7 @@
         },
         {
           "copper": 27,
-          "count": 2
+          "count": 1
         }
       ],
       "harvested": 0,
@@ -13393,36 +13052,19 @@
       "droppedBy": [
         {
           "mob": "a grizzly bear",
-          "drops": 8,
-          "corpses": 9,
-          "rate": 0.8888888888888888
-        },
-        {
-          "mob": "a fat cave bear",
-          "drops": 1,
+          "drops": 2,
           "corpses": 2,
-          "rate": 0.5
-        },
-        {
-          "mob": "a cave bear",
-          "drops": 1,
-          "corpses": 2,
-          "rate": 0.5
+          "rate": 1
         }
       ],
       "prices": [
         {
           "copper": 131,
           "count": 1
-        },
-        {
-          "copper": 142,
-          "count": 1
         }
       ],
       "harvested": 0,
       "zones": [
-        "Scarwood",
         "Keeper's Bight"
       ]
     },
@@ -13500,7 +13142,7 @@
       "name": "Shadeshroom",
       "droppedBy": [],
       "prices": [],
-      "harvested": 18,
+      "harvested": 34,
       "zones": [
         "Vale of Zintar"
       ]
@@ -13591,24 +13233,6 @@
           "rate": 1
         },
         {
-          "mob": "a Bloodchain champion",
-          "drops": 2,
-          "corpses": 3,
-          "rate": 0.6666666666666666
-        },
-        {
-          "mob": "a Bloodchain taskmaster",
-          "drops": 10,
-          "corpses": 18,
-          "rate": 0.5555555555555556
-        },
-        {
-          "mob": "a Bloodchain mindbreaker",
-          "drops": 4,
-          "corpses": 8,
-          "rate": 0.5
-        },
-        {
           "mob": "a gruff farmhand",
           "drops": 40,
           "corpses": 87,
@@ -13619,24 +13243,6 @@
           "drops": 30,
           "corpses": 72,
           "rate": 0.4166666666666667
-        },
-        {
-          "mob": "a Bloodchain sentry",
-          "drops": 15,
-          "corpses": 38,
-          "rate": 0.39473684210526316
-        },
-        {
-          "mob": "a Bloodchain soulherder",
-          "drops": 2,
-          "corpses": 6,
-          "rate": 0.3333333333333333
-        },
-        {
-          "mob": "a Bloodchain guard",
-          "drops": 7,
-          "corpses": 49,
-          "rate": 0.14285714285714285
         },
         {
           "mob": "a hired tracker",
@@ -13655,16 +13261,11 @@
         {
           "copper": 65,
           "count": 3
-        },
-        {
-          "copper": 70,
-          "count": 1
         }
       ],
       "harvested": 0,
       "zones": [
         "Sungreet Strand",
-        "Blacktide Bay",
         "Night Harbor"
       ]
     },
@@ -13939,10 +13540,34 @@
       ]
     },
     {
+      "id": "spirit_world_ch_16",
+      "gameId": "45c791260ee89c7f2af553ff",
+      "name": "Spirit World Ch. 16",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum"
+      ]
+    },
+    {
       "id": "spirit_world_ch_20",
       "gameId": "cd41ab6233aa30915665ba73",
       "name": "Spirit World Ch. 20",
       "droppedBy": [
+        {
+          "mob": "a Grimtide shellcaller",
+          "drops": 1,
+          "corpses": 13,
+          "rate": 0.07692307692307693
+        },
         {
           "mob": "a cultist lookout",
           "drops": 1,
@@ -13953,7 +13578,8 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Glass Flats"
+        "Glass Flats",
+        "Grimtide Sanctum"
       ]
     },
     {
@@ -13966,6 +13592,18 @@
           "drops": 2,
           "corpses": 9,
           "rate": 0.2222222222222222
+        },
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 7,
+          "corpses": 33,
+          "rate": 0.21212121212121213
+        },
+        {
+          "mob": "a Grimtide fangbearer",
+          "drops": 3,
+          "corpses": 15,
+          "rate": 0.2
         },
         {
           "mob": "a visiting cultist",
@@ -13983,6 +13621,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Grimtide Sanctum",
         "Glass Flats",
         "Scarwood"
       ]
@@ -14054,12 +13693,6 @@
           "drops": 2,
           "corpses": 3,
           "rate": 0.6666666666666666
-        },
-        {
-          "mob": "a Fellstone sentry",
-          "drops": 1,
-          "corpses": 3,
-          "rate": 0.3333333333333333
         }
       ],
       "prices": [
@@ -14071,8 +13704,7 @@
       "harvested": 0,
       "zones": [
         "Sungreet Strand",
-        "Keeper's Bight",
-        "Blacktide Bay"
+        "Keeper's Bight"
       ]
     },
     {
@@ -14518,12 +14150,6 @@
       "name": "Tattered Hide Belt",
       "droppedBy": [
         {
-          "mob": "a Bloodchain guard",
-          "drops": 1,
-          "corpses": 49,
-          "rate": 0.02040816326530612
-        },
-        {
           "mob": "a sly farmhand",
           "drops": 1,
           "corpses": 72,
@@ -14533,7 +14159,6 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Sungreet Strand"
       ]
     },
@@ -14561,12 +14186,6 @@
       "name": "Tattered Hide Bracer",
       "droppedBy": [
         {
-          "mob": "a Bloodchain sentry",
-          "drops": 1,
-          "corpses": 38,
-          "rate": 0.02631578947368421
-        },
-        {
           "mob": "a henchman",
           "drops": 1,
           "corpses": 96,
@@ -14576,7 +14195,6 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Sungreet Strand"
       ]
     },
@@ -14585,12 +14203,6 @@
       "gameId": "c0b27c433e9526db1c199a7f",
       "name": "Tattered Hide Cap",
       "droppedBy": [
-        {
-          "mob": "a Bloodchain champion",
-          "drops": 1,
-          "corpses": 3,
-          "rate": 0.3333333333333333
-        },
         {
           "mob": "a hired tracker",
           "drops": 1,
@@ -14607,8 +14219,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
-        "Blacktide Bay"
+        "Sungreet Strand"
       ]
     },
     {
@@ -14653,12 +14264,6 @@
       "name": "Tattered Hide Gloves",
       "droppedBy": [
         {
-          "mob": "a Bloodchain taskmaster",
-          "drops": 1,
-          "corpses": 18,
-          "rate": 0.05555555555555555
-        },
-        {
           "mob": "a corrupt clergyman",
           "drops": 1,
           "corpses": 57,
@@ -14674,8 +14279,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
-        "Blacktide Bay"
+        "Sungreet Strand"
       ]
     },
     {
@@ -14683,12 +14287,6 @@
       "gameId": "a439e01f612f78594fb4a8f3",
       "name": "Tattered Hide Gorget",
       "droppedBy": [
-        {
-          "mob": "an enslaved elf",
-          "drops": 1,
-          "corpses": 11,
-          "rate": 0.09090909090909091
-        },
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
@@ -14705,8 +14303,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
-        "Blacktide Bay"
+        "Sungreet Strand"
       ]
     },
     {
@@ -14725,19 +14322,12 @@
           "drops": 2,
           "corpses": 87,
           "rate": 0.022988505747126436
-        },
-        {
-          "mob": "a Bloodchain guard",
-          "drops": 1,
-          "corpses": 49,
-          "rate": 0.02040816326530612
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
         "Sungreet Strand",
-        "Blacktide Bay",
         "Vale of Zintar"
       ]
     },
@@ -14746,12 +14336,6 @@
       "gameId": "7e32ab4ce05324f1979d043c",
       "name": "Tattered Hide Mask",
       "droppedBy": [
-        {
-          "mob": "a Bloodchain sentry",
-          "drops": 1,
-          "corpses": 38,
-          "rate": 0.02631578947368421
-        },
         {
           "mob": "a gruff farmhand",
           "drops": 1,
@@ -14768,26 +14352,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
-        "Blacktide Bay"
-      ]
-    },
-    {
-      "id": "tattered_hide_shoulderpads",
-      "gameId": "f3095c2c19fd14bee8f94004",
-      "name": "Tattered Hide Shoulderpads",
-      "droppedBy": [
-        {
-          "mob": "a captured dockhand",
-          "drops": 1,
-          "corpses": 12,
-          "rate": 0.08333333333333333
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
+        "Sungreet Strand"
       ]
     },
     {
@@ -14795,12 +14360,6 @@
       "gameId": "6caed6ca66cde82c52e3cd4b",
       "name": "Tattered Hide Vest",
       "droppedBy": [
-        {
-          "mob": "a Bloodchain sentry",
-          "drops": 1,
-          "corpses": 38,
-          "rate": 0.02631578947368421
-        },
         {
           "mob": "a henchman",
           "drops": 1,
@@ -14811,7 +14370,6 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Sungreet Strand"
       ]
     },
@@ -15190,12 +14748,42 @@
           "drops": 1,
           "corpses": 12,
           "rate": 0.08333333333333333
+        },
+        {
+          "mob": "a Grimtide shellcaller",
+          "drops": 1,
+          "corpses": 13,
+          "rate": 0.07692307692307693
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Glass Flats"
+        "Glass Flats",
+        "Grimtide Sanctum"
+      ]
+    },
+    {
+      "id": "tattered_linen_boots",
+      "gameId": "63a5fded3ff9c57b036f68ea",
+      "name": "Tattered Linen Boots",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide echohexer",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
+        }
+      ],
+      "prices": [
+        {
+          "copper": 163,
+          "count": 1
+        }
+      ],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum"
       ]
     },
     {
@@ -15214,6 +14802,24 @@
       "harvested": 0,
       "zones": [
         "Fallen Pass"
+      ]
+    },
+    {
+      "id": "tattered_linen_pantaloons",
+      "gameId": "852c5f7f027b1e2dcbaba939",
+      "name": "Tattered Linen Pantaloons",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide moondrowner",
+          "drops": 1,
+          "corpses": 33,
+          "rate": 0.030303030303030304
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum"
       ]
     },
     {
@@ -15250,6 +14856,24 @@
       "harvested": 0,
       "zones": [
         "Glass Flats"
+      ]
+    },
+    {
+      "id": "tattered_linen_veil",
+      "gameId": "a9b296212a61bfab3cf03d63",
+      "name": "Tattered Linen Veil",
+      "droppedBy": [
+        {
+          "mob": "a Grimtide shellcaller",
+          "drops": 1,
+          "corpses": 13,
+          "rate": 0.07692307692307693
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Grimtide Sanctum"
       ]
     },
     {
@@ -15325,24 +14949,6 @@
       ]
     },
     {
-      "id": "tattered_wool_boots",
-      "gameId": "dca7bf26db93772648f0f992",
-      "name": "Tattered Wool Boots",
-      "droppedBy": [
-        {
-          "mob": "a Bloodchain mindbreaker",
-          "drops": 1,
-          "corpses": 8,
-          "rate": 0.125
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
-      ]
-    },
-    {
       "id": "tattered_wool_bracer",
       "gameId": "46c32b605a3419a8a6e95af3",
       "name": "Tattered Wool Bracer",
@@ -15397,12 +15003,6 @@
       "name": "Tattered Wool Cape",
       "droppedBy": [
         {
-          "mob": "a Bloodchain sentry",
-          "drops": 1,
-          "corpses": 38,
-          "rate": 0.02631578947368421
-        },
-        {
           "mob": "a bodyguard",
           "drops": 1,
           "corpses": 106,
@@ -15412,7 +15012,6 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Sungreet Strand"
       ]
     },
@@ -15446,12 +15045,6 @@
       "name": "Tattered Wool Gorget",
       "droppedBy": [
         {
-          "mob": "a Bloodchain sentry",
-          "drops": 1,
-          "corpses": 38,
-          "rate": 0.02631578947368421
-        },
-        {
           "mob": "a henchman",
           "drops": 1,
           "corpses": 96,
@@ -15461,7 +15054,6 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Sungreet Strand"
       ]
     },
@@ -15489,12 +15081,6 @@
       "name": "Tattered Wool Pantaloons",
       "droppedBy": [
         {
-          "mob": "a captured dockhand",
-          "drops": 1,
-          "corpses": 12,
-          "rate": 0.08333333333333333
-        },
-        {
           "mob": "a Dustrend foot soldier",
           "drops": 1,
           "corpses": 35,
@@ -15510,7 +15096,6 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Vale of Zintar",
         "Keeper's Bight"
       ]
@@ -15539,12 +15124,6 @@
       "name": "Tattered Wool Tunic",
       "droppedBy": [
         {
-          "mob": "an enslaved elf",
-          "drops": 1,
-          "corpses": 11,
-          "rate": 0.09090909090909091
-        },
-        {
           "mob": "a sly farmhand",
           "drops": 1,
           "corpses": 72,
@@ -15560,27 +15139,8 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Sungreet Strand",
         "Keeper's Bight"
-      ]
-    },
-    {
-      "id": "tattered_wool_veil",
-      "gameId": "72544cee18fbdacc8a267d2d",
-      "name": "Tattered Wool Veil",
-      "droppedBy": [
-        {
-          "mob": "a Bloodchain mindbreaker",
-          "drops": 1,
-          "corpses": 8,
-          "rate": 0.125
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
       ]
     },
     {
@@ -15589,7 +15149,7 @@
       "name": "Tin Ore",
       "droppedBy": [],
       "prices": [],
-      "harvested": 107,
+      "harvested": 103,
       "zones": [
         "Scarwood",
         "Sungreet Strand"
@@ -15655,6 +15215,12 @@
           "rate": 0.08333333333333333
         },
         {
+          "mob": "a Grimtide moondrowner",
+          "drops": 2,
+          "corpses": 33,
+          "rate": 0.06060606060606061
+        },
+        {
           "mob": "a cultist lookout",
           "drops": 3,
           "corpses": 55,
@@ -15709,6 +15275,7 @@
         "Sungreet Strand",
         "Keeper's Bight",
         "Glass Flats",
+        "Grimtide Sanctum",
         "Grain Cellar",
         "Night Harbor"
       ]
@@ -15735,12 +15302,6 @@
           "drops": 1,
           "corpses": 12,
           "rate": 0.08333333333333333
-        },
-        {
-          "mob": "a Bloodchain taskmaster",
-          "drops": 1,
-          "corpses": 18,
-          "rate": 0.05555555555555555
         },
         {
           "mob": "a flourishing treant",
@@ -15802,7 +15363,6 @@
         "Keeper's Bight",
         "Night Harbor",
         "Sungreet Strand",
-        "Blacktide Bay",
         "Vale of Zintar",
         "Grain Cellar",
         "Fallen Pass",
@@ -15837,8 +15397,8 @@
         {
           "mob": "a cave bear",
           "drops": 1,
-          "corpses": 2,
-          "rate": 0.5
+          "corpses": 1,
+          "rate": 1
         }
       ],
       "prices": [],
@@ -15920,24 +15480,6 @@
       ]
     },
     {
-      "id": "watcher_s_hood",
-      "gameId": "0990123bfb3a083b3b467905",
-      "name": "Watcher's Hood",
-      "droppedBy": [
-        {
-          "mob": "Orbilis the Overseer",
-          "drops": 1,
-          "corpses": 2,
-          "rate": 0.5
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Blacktide Bay"
-      ]
-    },
-    {
       "id": "water_flask",
       "gameId": null,
       "name": "Water Flask",
@@ -15981,12 +15523,6 @@
           "rate": 0.5
         },
         {
-          "mob": "a Bloodchain guard",
-          "drops": 14,
-          "corpses": 49,
-          "rate": 0.2857142857142857
-        },
-        {
           "mob": "a dusty skeleton",
           "drops": 2,
           "corpses": 16,
@@ -15997,15 +15533,10 @@
         {
           "copper": 18,
           "count": 1
-        },
-        {
-          "copper": 19,
-          "count": 1
         }
       ],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Fallen Pass"
       ]
     },
@@ -16052,7 +15583,7 @@
       "name": "Whispering Sage",
       "droppedBy": [],
       "prices": [],
-      "harvested": 60,
+      "harvested": 58,
       "zones": [
         "Sungreet Strand",
         "Keeper's Bight",
@@ -16183,12 +15714,6 @@
           "rate": 1
         },
         {
-          "mob": "a Bloodchain mindbreaker",
-          "drops": 4,
-          "corpses": 8,
-          "rate": 0.5
-        },
-        {
           "mob": "a burly henchman",
           "drops": 7,
           "corpses": 14,
@@ -16201,24 +15726,6 @@
           "rate": 0.4444444444444444
         },
         {
-          "mob": "a Bloodchain champion",
-          "drops": 1,
-          "corpses": 3,
-          "rate": 0.3333333333333333
-        },
-        {
-          "mob": "a Bloodchain soulherder",
-          "drops": 2,
-          "corpses": 6,
-          "rate": 0.3333333333333333
-        },
-        {
-          "mob": "a captured dockhand",
-          "drops": 4,
-          "corpses": 12,
-          "rate": 0.3333333333333333
-        },
-        {
           "mob": "a dusty skeleton",
           "drops": 5,
           "corpses": 16,
@@ -16229,18 +15736,6 @@
           "drops": 21,
           "corpses": 72,
           "rate": 0.2916666666666667
-        },
-        {
-          "mob": "a Bloodchain sentry",
-          "drops": 11,
-          "corpses": 38,
-          "rate": 0.2894736842105263
-        },
-        {
-          "mob": "a Bloodchain guard",
-          "drops": 13,
-          "corpses": 49,
-          "rate": 0.2653061224489796
         },
         {
           "mob": "a henchman",
@@ -16273,28 +15768,10 @@
           "rate": 0.21839080459770116
         },
         {
-          "mob": "a Bloodchain mender",
-          "drops": 1,
-          "corpses": 5,
-          "rate": 0.2
-        },
-        {
-          "mob": "a Bloodchain taskmaster",
-          "drops": 3,
-          "corpses": 18,
-          "rate": 0.16666666666666666
-        },
-        {
           "mob": "a Dustrend foot soldier",
           "drops": 5,
           "corpses": 35,
           "rate": 0.14285714285714285
-        },
-        {
-          "mob": "an enslaved elf",
-          "drops": 1,
-          "corpses": 11,
-          "rate": 0.09090909090909091
         },
         {
           "mob": "a poacher pathfinder",
@@ -16307,7 +15784,6 @@
       "harvested": 0,
       "zones": [
         "Sungreet Strand",
-        "Blacktide Bay",
         "Vale of Zintar",
         "Fallen Pass",
         "Keeper's Bight",
@@ -16379,18 +15855,6 @@
       "name": "Worn Fine Wood Buckler",
       "droppedBy": [
         {
-          "mob": "a Bloodchain mindbreaker",
-          "drops": 1,
-          "corpses": 8,
-          "rate": 0.125
-        },
-        {
-          "mob": "a Bloodchain sentry",
-          "drops": 1,
-          "corpses": 38,
-          "rate": 0.02631578947368421
-        },
-        {
           "mob": "a hired tracker",
           "drops": 1,
           "corpses": 82,
@@ -16409,15 +15873,9 @@
           "rate": 0.009433962264150943
         }
       ],
-      "prices": [
-        {
-          "copper": 54,
-          "count": 1
-        }
-      ],
+      "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Sungreet Strand"
       ]
     },
@@ -16426,12 +15884,6 @@
       "gameId": "a778a3917487bf93015f4089",
       "name": "Worn Fine Wood Great Staff",
       "droppedBy": [
-        {
-          "mob": "a Bloodchain guard",
-          "drops": 2,
-          "corpses": 49,
-          "rate": 0.04081632653061224
-        },
         {
           "mob": "a hired tracker",
           "drops": 1,
@@ -16442,7 +15894,6 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Blacktide Bay",
         "Sungreet Strand"
       ]
     },
@@ -16680,13 +16131,12 @@
     }
   ],
   "harvest": {
-    "Moonveil": 30,
-    "Tin Ore": 107,
-    "Whispering Sage": 60,
+    "Moonveil": 23,
     "Coal": 1121,
     "Platinum Ore": 175,
     "Rigid Stone": 248,
     "Ruby": 7,
+    "Whispering Sage": 58,
     "Copper Ore": 130,
     "Clouded Crystallized Magic": 7,
     "Brittle Stone": 35,
@@ -16703,7 +16153,8 @@
     "Limestone": 479,
     "Ironroot": 67,
     "Nomad's Grace": 31,
-    "Iron Ore": 400,
+    "Tin Ore": 103,
+    "Iron Ore": 402,
     "Weighty Stone": 120,
     "Imperfect Ruby": 4,
     "Gold Ore": 90,
@@ -16740,7 +16191,7 @@
     "Arcane Frond": 4,
     "Ironbark Wood": 16,
     "Stygian Moss": 95,
-    "Shadeshroom": 18
+    "Shadeshroom": 34
   },
   "harvestNodes": [
     {
@@ -16814,57 +16265,57 @@
     },
     {
       "name": "Iron Ore",
-      "pulls": 400,
+      "pulls": 402,
       "yields": [
         {
           "res": "Iron Ore",
-          "count": 400,
+          "count": 402,
           "rate": 1
         },
         {
           "res": "Weighty Stone",
           "count": 104,
-          "rate": 0.26
+          "rate": 0.25870646766169153
         },
         {
           "res": "Imperfect Jade",
           "count": 4,
-          "rate": 0.01
+          "rate": 0.009950248756218905
         },
         {
           "res": "Shining Crystallized Magic",
           "count": 4,
-          "rate": 0.01
+          "rate": 0.009950248756218905
         },
         {
           "res": "Imperfect Ruby",
           "count": 3,
-          "rate": 0.0075
+          "rate": 0.007462686567164179
         },
         {
           "res": "Imperfect Diamond",
           "count": 3,
-          "rate": 0.0075
+          "rate": 0.007462686567164179
         },
         {
           "res": "Imperfect Cat's Eye Agate",
           "count": 2,
-          "rate": 0.005
+          "rate": 0.004975124378109453
         },
         {
           "res": "Imperfect Sapphire",
           "count": 2,
-          "rate": 0.005
+          "rate": 0.004975124378109453
         },
         {
           "res": "Imperfect Peridot",
           "count": 2,
-          "rate": 0.005
+          "rate": 0.004975124378109453
         },
         {
           "res": "Imperfect Emerald",
           "count": 1,
-          "rate": 0.0025
+          "rate": 0.0024875621890547263
         }
       ],
       "zones": [
@@ -17011,47 +16462,47 @@
     },
     {
       "name": "Tin Ore",
-      "pulls": 100,
+      "pulls": 96,
       "yields": [
         {
           "res": "Tin Ore",
-          "count": 100,
+          "count": 96,
           "rate": 1
         },
         {
           "res": "Jagged Stone",
           "count": 20,
-          "rate": 0.2
+          "rate": 0.20833333333333334
         },
         {
           "res": "Glinting Crystallized Magic",
           "count": 2,
-          "rate": 0.02
+          "rate": 0.020833333333333332
         },
         {
           "res": "Flawed Peridot",
           "count": 1,
-          "rate": 0.01
+          "rate": 0.010416666666666666
         },
         {
           "res": "Flawed Jade",
           "count": 1,
-          "rate": 0.01
+          "rate": 0.010416666666666666
         },
         {
           "res": "Flawed Cat's Eye Agate",
           "count": 1,
-          "rate": 0.01
+          "rate": 0.010416666666666666
         },
         {
           "res": "Flawed Sapphire",
           "count": 1,
-          "rate": 0.01
+          "rate": 0.010416666666666666
         },
         {
           "res": "Flawed Emerald",
           "count": 1,
-          "rate": 0.01
+          "rate": 0.010416666666666666
         }
       ],
       "zones": [
@@ -17162,17 +16613,17 @@
     },
     {
       "name": "Whispering Sage",
-      "pulls": 40,
+      "pulls": 39,
       "yields": [
         {
           "res": "Whispering Sage",
-          "count": 40,
+          "count": 39,
           "rate": 1
         },
         {
           "res": "Magic Frond",
           "count": 2,
-          "rate": 0.05
+          "rate": 0.05128205128205128
         }
       ],
       "zones": [
@@ -17198,6 +16649,20 @@
       ],
       "zones": [
         "Fallen Pass"
+      ]
+    },
+    {
+      "name": "Herbs - Vale of Zintar",
+      "pulls": 23,
+      "yields": [
+        {
+          "res": "Shadeshroom",
+          "count": 23,
+          "rate": 1
+        }
+      ],
+      "zones": [
+        "Vale of Zintar"
       ]
     },
     {
@@ -17294,30 +16759,16 @@
     },
     {
       "name": "Herbs - Keeper's Bight",
-      "pulls": 12,
+      "pulls": 10,
       "yields": [
         {
           "res": "Moonveil",
-          "count": 12,
+          "count": 10,
           "rate": 1
         }
       ],
       "zones": [
         "Keeper's Bight"
-      ]
-    },
-    {
-      "name": "Herbs - Vale of Zintar",
-      "pulls": 12,
-      "yields": [
-        {
-          "res": "Shadeshroom",
-          "count": 12,
-          "rate": 1
-        }
-      ],
-      "zones": [
-        "Vale of Zintar"
       ]
     },
     {
@@ -17372,20 +16823,6 @@
       ],
       "zones": [
         "Sungreet Strand"
-      ]
-    },
-    {
-      "name": "Herbs - Scarwood",
-      "pulls": 3,
-      "yields": [
-        {
-          "res": "Moonveil",
-          "count": 3,
-          "rate": 1
-        }
-      ],
-      "zones": [
-        "Scarwood"
       ]
     },
     {
