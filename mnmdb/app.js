@@ -827,6 +827,140 @@ async function fillHomeMarket() {
     '<div><h3 class="bracket">🛠 Crafting demand</h3>' + reqHtml + '</div></div>';
 }
 
+// ---- Similar items -------------------------------------------------------------
+// Other gear for the same slot, found four ways (closest match, easier to get,
+// upgrades, on the market). "Power" is one rough number for how much an item gives,
+// so items can be compared: 1 AC = 1 stat point = 5 HP/mana = 2 resist points.
+const SIM_KEY = 'mnmdb-similar';
+const SIM_MODES = [
+  ['close', 'Closest match', 'Same slot, the most alike in which stats it gives and how much.'],
+  ['easy', 'Easier to get', 'At least 70% as strong, from the lowest-level source first. Vendor and crafted items count as easy.'],
+  ['up', 'Upgrades', 'Stronger items that give the same kind of stats, the next step up first (up to twice as strong).'],
+  ['market', 'On the market', 'Similar items players have traded, cheapest first.'],
+];
+const simSum = (o) => Object.values(o || {}).reduce((a, b) => a + (+b || 0), 0);
+const simPower = (w) => (w.ac || 0) + (w.hp || 0) / 5 + (w.mana || 0) / 5 + simSum(w.stats) + simSum(w.resists) / 2 +
+  (w.hpRegen || 0) * 2 + (w.manaRegen || 0) * 2 + (w.haste || 0) / 2;
+const simVec = (w) => {
+  const v = { AC: w.ac || 0, HP: (w.hp || 0) / 5, MANA: (w.mana || 0) / 5 };
+  for (const [k, x] of Object.entries(w.stats || {})) v[k] = +x || 0;
+  for (const [k, x] of Object.entries(w.resists || {})) v['r' + k] = (+x || 0) / 2;
+  return v;
+};
+const simCos = (a, b) => {
+  let d = 0, na = 0, nb = 0;
+  for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) { const x = a[k] || 0, y = b[k] || 0; d += x * y; na += x * x; nb += y * y; }
+  return na && nb ? d / Math.sqrt(na * nb) : 0;
+};
+const simStatsText = (w) => {
+  const b = [];
+  if (w.ac) b.push('AC ' + w.ac);
+  if (w.hp) b.push('HP ' + w.hp);
+  if (w.mana) b.push('Mana ' + w.mana);
+  for (const [k, x] of Object.entries(w.stats || {})) if (x) b.push(k + ' ' + (x > 0 ? '+' : '') + x);
+  const r = Object.entries(w.resists || {}).filter(([, x]) => x);
+  if (r.length) b.push(r.map(([k, x]) => k + ' ' + x).join(' '));
+  if (w.effect) b.push('effect');
+  return b.join(' · ');
+};
+// Every stat that differs from the item you're looking at: green = this one gives
+// more, red = less. Stats in a fixed order so rows line up by eye.
+const SIM_ORDER = ['AC', 'HP', 'Mana', 'STR', 'STA', 'AGI', 'DEX', 'WIS', 'INT', 'CHA'];
+function simFlat(w) {
+  const o = { AC: w.ac || 0, HP: w.hp || 0, Mana: w.mana || 0 };
+  for (const [k, x] of Object.entries(w.stats || {})) o[k] = (o[k] || 0) + (+x || 0);
+  for (const [k, x] of Object.entries(w.resists || {})) o[k] = (o[k] || 0) + (+x || 0);
+  if (w.hpRegen) o['HP regen'] = w.hpRegen;
+  if (w.manaRegen) o['Mana regen'] = w.manaRegen;
+  if (w.haste) o.Haste = w.haste;
+  return o;
+}
+function simDiffHtml(base, other) {
+  const a = simFlat(base), b = simFlat(other);
+  const keys = [...new Set([...Object.keys(a), ...Object.keys(b)])]
+    .sort((x, y) => (SIM_ORDER.indexOf(x) + 1 || 99) - (SIM_ORDER.indexOf(y) + 1 || 99));
+  const bits = [];
+  for (const k of keys) {
+    const d = (b[k] || 0) - (a[k] || 0);
+    if (!d) continue;
+    bits.push('<span class="sim-d ' + (d > 0 ? 'up' : 'dn') + '">' + (d > 0 ? '+' : '−') + Math.abs(d) + ' ' + esc(k) + '</span>');
+  }
+  if (!!base.effect !== !!other.effect) bits.push('<span class="sim-d fx">' + (other.effect ? '+ effect' : 'no effect') + '</span>');
+  return bits.length ? bits.join(' ') : '<span class="muted">same stats</span>';
+}
+// How you get it, plus a rough effort number for sorting (lower = easier).
+function simSource(i) {
+  const w = i.wiki || {};
+  const lvl = itemMinDropperLevel(i);
+  const from = (w.from || []).slice(0, 2);
+  const crafted = !!(recipesByResult[i.name.toLowerCase()] || []).length;
+  const sold = w.soldBy && w.soldBy.base != null;
+  const parts = [];
+  if (sold) parts.push('Vendor, ' + coin(w.soldBy.base));
+  if (crafted) parts.push('Crafted');
+  if (from.length) parts.push(from.map(sourceLink).join(', ') + (lvl != null ? ' <span class="tag">L' + lvl + '</span>' : ''));
+  const effort = sold || crafted ? 0 : lvl != null ? lvl : 999;
+  return { html: parts.join(' · ') || '<span class="muted">unknown</span>', effort };
+}
+function simFind(it, mode, cls) {
+  const T = it.wiki || {};
+  const tp = simPower(T), tv = simVec(T);
+  const out = [];
+  for (const i of DATA.items) {
+    const w = i.wiki;
+    if (i === it || !w || w.slot !== T.slot || isUnreleased(i.name) || !bisClassFits(w, cls)) continue;
+    const p = simPower(w); if (!p) continue;
+    const ratio = p / tp, like = simCos(tv, simVec(w));
+    const r = { i, ratio, like, src: simSource(i), price: itemMarketValue(i.name) };
+    if (mode === 'close') { if (ratio < 0.5 || ratio > 1.5) continue; r.sort = -(like * 0.7 + (1 - Math.abs(1 - ratio)) * 0.3); }
+    else if (mode === 'easy') { if (ratio < 0.7 || like < 0.5 || r.src.effort === 999) continue; r.sort = r.src.effort - like; }
+    else if (mode === 'up') { if (ratio < 1.05 || ratio > 2 || like < 0.6) continue; r.sort = ratio - like / 2; }
+    else { if (ratio < 0.5 || ratio > 1.5 || like < 0.4 || r.price.source !== 'trade') continue; r.sort = r.price.value; }
+    out.push(r);
+  }
+  return out.sort((a, b) => a.sort - b.sort).slice(0, 10);
+}
+function simState() {
+  let st = {}; try { st = JSON.parse(localStorage.getItem(SIM_KEY) || '{}'); } catch {}
+  return { mode: SIM_MODES.some((m) => m[0] === st.mode) ? st.mode : 'close', cls: MNM_CLASSES.includes(st.cls) ? st.cls : '' };
+}
+function similarSection(it) {
+  const w = it.wiki || {};
+  if (!w.slot || !simPower(w)) return '';
+  return '<h2>Similar items</h2><div class="card sim">' +
+    '<div class="sim-bar"><div class="sim-modes">' +
+    SIM_MODES.map(([k, label]) => '<button type="button" class="toggle-btn" data-sim="' + k + '">' + label + '</button>').join('') +
+    '</div><label class="sim-cls">Class <select id="sim-class"><option value="">Any</option>' +
+    MNM_CLASSES.map((c) => '<option>' + c + '</option>').join('') + '</select></label></div>' +
+    '<p class="note" id="sim-note"></p><div id="sim-list"></div>' +
+    '<p class="note">Strength is a rough score: 1 AC = 1 stat point = 5 HP or mana = 2 resist points. Effects aren’t counted.</p></div>';
+}
+function wireSimilar(it) {
+  const box = $('sim-list'); if (!box) return;
+  const st = simState();
+  const paint = () => {
+    try { localStorage.setItem(SIM_KEY, JSON.stringify(st)); } catch {}
+    document.querySelectorAll('[data-sim]').forEach((b) => b.classList.toggle('is-on', b.dataset.sim === st.mode));
+    $('sim-class').value = st.cls;
+    $('sim-note').textContent = SIM_MODES.find((m) => m[0] === st.mode)[2];
+    const rows = simFind(it, st.mode, st.cls);
+    box.innerHTML = rows.length
+      ? '<table><thead><tr><th>Item</th><th>Compared with this</th><th class="num">Strength</th><th>How to get it</th><th class="num">Price</th></tr></thead><tbody>' +
+        rows.map((r) => {
+          const fl = r.i.wiki.flags || [];
+          return '<tr><td>' + itemLink(r.i.id, r.i.name) + (fl.includes('NO DROP') ? ' <span class="tag warn" title="Can’t be traded">NO DROP</span>' : '') + '</td>' +
+            '<td class="sim-diff" title="' + esc('Gives: ' + simStatsText(r.i.wiki)) + '">' + simDiffHtml(it.wiki, r.i.wiki) + '</td>' +
+            '<td class="num">' + Math.round(r.ratio * 100) + '%</td>' +
+            '<td>' + r.src.html + '</td>' +
+            '<td class="num">' + (r.price.value ? coin(r.price.value) + (r.price.source === 'vendor' ? ' <span class="sample">vendor</span>' : '') : '<span class="sample">—</span>') + '</td></tr>';
+        }).join('') + '</tbody></table>'
+      : '<p class="sub">Nothing found this way' + (st.cls ? ' for ' + st.cls : '') + '.</p>';
+  };
+  document.querySelectorAll('[data-sim]').forEach((b) => b.addEventListener('click', () => { st.mode = b.dataset.sim; paint(); }));
+  $('sim-class').addEventListener('change', (e) => { st.cls = e.target.value; paint(); });
+  paint();
+}
+
 function renderItem(id) {
   const it = DATA.items.find((i) => i.id === id) || DATA.items.find((i) => i.name === id)
     || DATA.items.find((i) => i.gameId === id); // keep old hash-based URLs working
@@ -1041,6 +1175,7 @@ function renderItem(id) {
     sections.push('<p class="muted">No drop, harvest, or vendor data recorded for this item yet. ' +
       'It\'ll fill in as more is collected.</p>');
   }
+  sections.push(similarSection(it));
 
   const icon = w.icon ? '<img class="entity-icon" src="' + w.icon + '" alt="" /> ' : '';
   const wikiLine = wikiLinks((it.wiki && it.wiki.hasPage) ? wikiUrl(it.name) : null, 'items', it.name);
@@ -1050,6 +1185,7 @@ function renderItem(id) {
     '<h1>' + icon + esc(it.name) + unreleasedTag(it.name) + '</h1>' +
     wikiLine +
     sections.join('');
+  wireSimilar(it);
 }
 
 // Market overview: the most lopsided buyer's / seller's markets right now, per server.

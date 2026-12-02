@@ -12,6 +12,7 @@
   --accent-dk: #fdf7e7; /* text/icon ON the accent (cream, since accent is dark) */
   --good:      #3f6624; /* green, AA-tuned for cream */
   --warn:      #9e3422; /* red, AA-tuned for cream */
+  --up:        #1d5a9e; /* blue for gains (Similar items), AA on cream */
   /* Stat / data-viz palette — kept distinct from the oxblood --accent (which is for
      interactive elements) so charts read as data, not buttons. */
   --stat:      #974828; /* rust — primary stat colour (AA-tuned) */
@@ -40,6 +41,7 @@
   --accent-dk: #241405; /* dark text/icon ON the amber accent */
   --good:      #3ad17a;
   --warn:      #e5484d;
+  --up:        #5aa2f0;
   --stat:      #e0a83a; /* amber gold — warm data colour, pairs with the green */
   --stat-dk:   #4a3a17; /* dark amber tint — gradient start */
   --stat-2:    #cf7a3a; /* copper — secondary data colour */
@@ -999,3 +1001,17 @@ tr.bis-total td { border-top: 2px solid var(--line-2); background: var(--panel-2
 .cost-modes input:checked + label { color: var(--text); background: var(--panel-2); border-color: var(--accent); position: relative; }
 .cost-modes input:focus-visible + label { outline: 2px solid var(--accent); outline-offset: 2px; }
 .cost-modes input[value="buy"]:checked ~ .cost-pane-gather, .cost-modes input[value="gather"]:checked ~ .cost-pane-buy { display: none; }
+
+/* Similar items */
+.sim-bar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; }
+.sim-modes { display: flex; flex-wrap: wrap; gap: 6px; }
+.sim-cls select { margin-left: 6px; }
+.sim table { width: 100%; }
+#sim-list { overflow-x: auto; }
+.sim .tag { white-space: nowrap; }
+@media (max-width: 700px) { .sim table { min-width: 620px; } }
+.sim-diff { font-size: 0.86em; line-height: 1.7; }
+.sim-d { white-space: nowrap; margin-right: 4px; font-variant-numeric: tabular-nums; }
+.sim-d.up { color: var(--up); font-weight: 600; }
+.sim-d.dn { color: var(--warn); }
+.sim-d.fx { color: var(--muted); font-style: italic; }
