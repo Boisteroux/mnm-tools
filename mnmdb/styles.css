@@ -1012,6 +1012,6 @@ tr.bis-total td { border-top: 2px solid var(--line-2); background: var(--panel-2
 @media (max-width: 700px) { .sim table { min-width: 620px; } }
 .sim-diff { font-size: 0.86em; line-height: 1.7; }
 .sim-d { white-space: nowrap; margin-right: 4px; font-variant-numeric: tabular-nums; }
-.sim-d.up { color: var(--up); font-weight: 600; }
+.sim-d.up { color: var(--up); }
 .sim-d.dn { color: var(--warn); }
 .sim-d.fx { color: var(--muted); font-style: italic; }
