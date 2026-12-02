@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T20:00:08.947Z",
+  "generatedAt": "2026-12-02T02:00:09.933Z",
   "source": "mnm-tools",
-  "ledgerFiles": 66,
-  "events": 15364,
+  "ledgerFiles": 67,
+  "events": 15384,
   "era": "early-access",
   "servers": [
     "estaire"
@@ -10,7 +10,7 @@
   "contributors": [
     {
       "character": "Boisterous",
-      "events": 15364
+      "events": 15384
     }
   ],
   "contributorCount": 1,
@@ -6414,7 +6414,7 @@
       "name": "Duneleaf",
       "droppedBy": [],
       "prices": [],
-      "harvested": 108,
+      "harvested": 113,
       "zones": [
         "Sungreet Strand",
         "Vale of Zintar"
@@ -8498,7 +8498,7 @@
       "name": "Iron Ore",
       "droppedBy": [],
       "prices": [],
-      "harvested": 398,
+      "harvested": 400,
       "zones": [
         "Fallen Pass",
         "Shallow Shoals",
@@ -13500,7 +13500,7 @@
       "name": "Shadeshroom",
       "droppedBy": [],
       "prices": [],
-      "harvested": 12,
+      "harvested": 18,
       "zones": [
         "Vale of Zintar"
       ]
@@ -16703,7 +16703,7 @@
     "Limestone": 479,
     "Ironroot": 67,
     "Nomad's Grace": 31,
-    "Iron Ore": 398,
+    "Iron Ore": 400,
     "Weighty Stone": 120,
     "Imperfect Ruby": 4,
     "Gold Ore": 90,
@@ -16732,7 +16732,7 @@
     "Ghost Poppy": 39,
     "Stranglevine": 64,
     "Imperfect Peridot": 4,
-    "Duneleaf": 108,
+    "Duneleaf": 113,
     "Magic Frond": 2,
     "Flawed Emerald": 1,
     "Whisperpine Wood": 3,
@@ -16740,7 +16740,7 @@
     "Arcane Frond": 4,
     "Ironbark Wood": 16,
     "Stygian Moss": 95,
-    "Shadeshroom": 12
+    "Shadeshroom": 18
   },
   "harvestNodes": [
     {
@@ -16814,57 +16814,57 @@
     },
     {
       "name": "Iron Ore",
-      "pulls": 398,
+      "pulls": 400,
       "yields": [
         {
           "res": "Iron Ore",
-          "count": 398,
+          "count": 400,
           "rate": 1
         },
         {
           "res": "Weighty Stone",
           "count": 104,
-          "rate": 0.2613065326633166
+          "rate": 0.26
         },
         {
           "res": "Imperfect Jade",
           "count": 4,
-          "rate": 0.010050251256281407
+          "rate": 0.01
         },
         {
           "res": "Shining Crystallized Magic",
           "count": 4,
-          "rate": 0.010050251256281407
+          "rate": 0.01
         },
         {
           "res": "Imperfect Ruby",
           "count": 3,
-          "rate": 0.007537688442211055
+          "rate": 0.0075
         },
         {
           "res": "Imperfect Diamond",
           "count": 3,
-          "rate": 0.007537688442211055
+          "rate": 0.0075
         },
         {
           "res": "Imperfect Cat's Eye Agate",
           "count": 2,
-          "rate": 0.005025125628140704
+          "rate": 0.005
         },
         {
           "res": "Imperfect Sapphire",
           "count": 2,
-          "rate": 0.005025125628140704
+          "rate": 0.005
         },
         {
           "res": "Imperfect Peridot",
           "count": 2,
-          "rate": 0.005025125628140704
+          "rate": 0.005
         },
         {
           "res": "Imperfect Emerald",
           "count": 1,
-          "rate": 0.002512562814070352
+          "rate": 0.0025
         }
       ],
       "zones": [
@@ -17102,17 +17102,17 @@
     },
     {
       "name": "Duneleaf",
-      "pulls": 67,
+      "pulls": 69,
       "yields": [
         {
           "res": "Duneleaf",
-          "count": 67,
+          "count": 69,
           "rate": 1
         },
         {
           "res": "Arcane Frond",
           "count": 2,
-          "rate": 0.029850746268656716
+          "rate": 0.028985507246376812
         }
       ],
       "zones": [
@@ -17307,6 +17307,20 @@
       ]
     },
     {
+      "name": "Herbs - Vale of Zintar",
+      "pulls": 12,
+      "yields": [
+        {
+          "res": "Shadeshroom",
+          "count": 12,
+          "rate": 1
+        }
+      ],
+      "zones": [
+        "Vale of Zintar"
+      ]
+    },
+    {
       "name": "Lionleaf",
       "pulls": 9,
       "yields": [
@@ -17319,20 +17333,6 @@
       "zones": [
         "Sungreet Strand",
         "Shaded Dunes"
-      ]
-    },
-    {
-      "name": "Herbs - Vale of Zintar",
-      "pulls": 8,
-      "yields": [
-        {
-          "res": "Shadeshroom",
-          "count": 8,
-          "rate": 1
-        }
-      ],
-      "zones": [
-        "Vale of Zintar"
       ]
     },
     {
