@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T08:00:16.869Z",
+  "generatedAt": "2026-12-03T08:00:16.808Z",
   "source": "mnm-tools",
-  "ledgerFiles": 66,
-  "events": 15074,
+  "ledgerFiles": 67,
+  "events": 14867,
   "era": "early-access",
   "servers": [
     "estaire",
@@ -11,7 +11,7 @@
   "contributors": [
     {
       "character": "Boisterous",
-      "events": 15074
+      "events": 14867
     }
   ],
   "contributorCount": 1,
@@ -69,16 +69,16 @@
       "kills": 0,
       "drops": {
         "Savage Wolf Claw": 5,
-        "Scuffed Canine Ear": 17,
-        "Raw Wolf Meat": 7,
-        "Grizzled Canine Ear": 10,
-        "Medium-Quality Wolf Pelt": 12
+        "Grizzled Canine Ear": 6,
+        "Medium-Quality Wolf Pelt": 10,
+        "Raw Wolf Meat": 5,
+        "Scuffed Canine Ear": 10
       },
       "zones": {
-        "Sungreet Strand": 55
+        "Sungreet Strand": 39
       },
       "coin": 0,
-      "corpses": 38
+      "corpses": 25
     },
     "a giant spider": {
       "kills": 0,
@@ -86,37 +86,30 @@
         "Rotten Spinneret": 1
       },
       "zones": {
-        "Sungreet Strand": 2
+        "Sungreet Strand": 1
       },
       "coin": 0,
       "corpses": 1
     },
     "a bodyguard": {
-      "kills": 130,
+      "kills": 107,
       "drops": {
-        "Polished Medallion": 44,
-        "Flawed Ruby": 1,
-        "Cabbage": 1,
-        "Lemon": 3,
-        "Cracked Fine Wood Staff": 1,
-        "Bell Pepper": 2,
-        "Mushroom": 1,
-        "Wool Scraps": 24,
-        "Hide Scraps": 18,
-        "Tomato": 5,
-        "Potato": 1,
-        "Bronze Scraps": 18,
-        "Raw Human Meat": 22,
-        "Corroded Bronze Maul": 1,
-        "Celery": 3,
+        "Bronze Scraps": 16,
+        "Polished Medallion": 35,
+        "Raw Human Meat": 19,
         "Corroded Bronze Chain Tunic": 1,
         "Corroded Bronze Chain Boots": 1,
+        "Celery": 2,
+        "Wool Scraps": 18,
         "Tattered Wool Cape": 1,
+        "Tomato": 4,
+        "Hide Scraps": 17,
         "Worn Fine Wood Buckler": 1,
         "Cooked Human Meat": 1,
         "Cheese": 3,
         "Tattered Wool Cap": 1,
         "Carrot": 2,
+        "Lemon": 2,
         "Tattered Wool Gloves": 2,
         "Flawed Diamond": 1,
         "Corroded Bronze Chain Gloves": 1,
@@ -124,6 +117,7 @@
         "Corroded Bronze Greatsword": 1,
         "Corroded Bronze Long Spear": 1,
         "Corroded Bronze Chain Waistguard": 1,
+        "Bell Pepper": 1,
         "Garlic": 2,
         "Flawed Cat's Eye Agate": 1,
         "Corroded Bronze Spear": 2,
@@ -133,83 +127,69 @@
         "Tattered Wool Bracer": 1
       },
       "zones": {
-        "Sungreet Strand": 327
+        "Sungreet Strand": 271
       },
-      "coin": 9996,
-      "corpses": 106
+      "coin": 8407,
+      "corpses": 84
     },
     "a sly farmhand": {
-      "kills": 94,
+      "kills": 68,
       "drops": {
-        "Celery": 2,
-        "Corroded Bronze Chain Waistguard": 1,
-        "Simple Medallion": 30,
-        "Hide Scraps": 11,
-        "Cabbage": 2,
-        "Raw Human Meat": 8,
+        "Raw Human Meat": 7,
         "Tattered Hide Cloak": 1,
-        "Flawed Ruby": 1,
-        "Flawed Sapphire": 3,
-        "Tattered Hide Belt": 1,
-        "Wool Scraps": 21,
-        "Flawed Diamond": 1,
-        "Bell Pepper": 1,
-        "Flawed Peridot": 3,
-        "Bronze Scraps": 6,
-        "Onion": 1,
+        "Wool Scraps": 16,
+        "Simple Medallion": 23,
         "Tomato": 3,
+        "Hide Scraps": 9,
+        "Flawed Sapphire": 2,
         "Potato": 2,
         "Corroded Bronze Shortsword": 1,
         "Carrot": 2,
         "Corroded Bronze Dagger": 1,
         "Lemon": 1,
+        "Bronze Scraps": 3,
+        "Flawed Peridot": 2,
         "Flawed Cat's Eye Agate": 1,
         "Tattered Wool Tunic": 1,
         "Corroded Bronze Tower Shield": 1,
         "Corroded Bronze Chain Wristguard": 1,
+        "Cabbage": 1,
         "Corroded Bronze Mace": 1,
         "Corroded Bronze Trident": 1,
         "Mushroom": 1
       },
       "zones": {
-        "Sungreet Strand": 216
+        "Sungreet Strand": 159
       },
-      "coin": 7686,
-      "corpses": 72
+      "coin": 5664,
+      "corpses": 52
     },
     "a henchman": {
-      "kills": 141,
+      "kills": 118,
       "drops": {
-        "Polished Medallion": 45,
-        "Bronze Scraps": 12,
-        "Raw Human Meat": 18,
-        "Carrot": 3,
-        "Corroded Bronze Chain Shoulderguards": 1,
-        "Corroded Bronze Mace": 2,
-        "Hide Scraps": 22,
-        "Wool Scraps": 22,
-        "Bell Pepper": 2,
-        "Corroded Bronze Scythe": 3,
-        "Corroded Bronze Maul": 3,
-        "Cabbage": 2,
-        "Tattered Hide Mask": 1,
-        "Tattered Wool Gorget": 1,
-        "Cracked Fine Wood Staff": 2,
-        "Flawed Sapphire": 2,
-        "Flawed Peridot": 1,
+        "Raw Human Meat": 16,
+        "Bronze Scraps": 8,
+        "Polished Medallion": 36,
         "Potato": 3,
+        "Hide Scraps": 17,
         "Flawed Cat's Eye Agate": 2,
         "Mushroom": 1,
         "Tomato": 1,
         "Tattered Hide Gloves": 1,
+        "Cracked Fine Wood Staff": 1,
         "Corroded Bronze Plate Breastplate": 1,
         "Corroded Bronze Plate Visor": 1,
         "Lemon": 4,
         "Corroded Bronze Battle Axe": 1,
+        "Wool Scraps": 19,
         "Corroded Bronze Great Scythe": 1,
         "Garlic": 1,
+        "Corroded Bronze Maul": 2,
         "Corroded Bronze Plate Arming Doublet": 1,
+        "Cabbage": 1,
+        "Carrot": 2,
         "Corroded Bronze War Lance": 2,
+        "Corroded Bronze Scythe": 2,
         "Flawed Diamond": 2,
         "Tattered Hide Bracer": 1,
         "Onion": 3,
@@ -217,40 +197,35 @@
         "Tattered Hide Vest": 1,
         "Corroded Bronze Dagger": 1,
         "Corroded Bronze Longsword": 2,
+        "Corroded Bronze Mace": 1,
         "Corroded Bronze Warhammer": 1,
+        "Flawed Sapphire": 1,
         "Torch": 1,
         "Tattered Wool Gloves": 1,
         "Corroded Bronze Trident": 1,
+        "Bell Pepper": 1,
         "Worn Fine Wood Buckler": 1
       },
       "zones": {
-        "Sungreet Strand": 350
+        "Sungreet Strand": 290
       },
-      "coin": 12557,
-      "corpses": 96
+      "coin": 10630,
+      "corpses": 77
     },
     "a corrupt clergyman": {
-      "kills": 67,
+      "kills": 48,
       "drops": {
-        "Simple Medallion": 7,
-        "Wool Scraps": 13,
-        "Corroded Bronze War Lance": 1,
-        "Raw Human Meat": 16,
-        "Tattered Hide Gorget": 1,
-        "Bronze Scraps": 7,
-        "Polished Medallion": 19,
-        "Tattered Wool Shirt": 1,
-        "Mushroom": 1,
-        "Cabbage": 1,
-        "Flawed Diamond": 1,
-        "Lemon": 2,
-        "Celery": 2,
-        "Hide Scraps": 6,
-        "Tomato": 1,
+        "Bronze Scraps": 5,
         "Corroded Bronze Plate Greaves": 1,
+        "Polished Medallion": 16,
+        "Wool Scraps": 11,
+        "Raw Human Meat": 12,
+        "Simple Medallion": 4,
+        "Hide Scraps": 3,
         "Corroded Bronze Dagger": 1,
         "Corroded Bronze Maul": 1,
         "Onion": 1,
+        "Celery": 1,
         "Carrot": 1,
         "Flawed Emerald": 1,
         "Corroded Bronze Plate Cloak": 1,
@@ -263,54 +238,50 @@
         "Corroded Bronze Battle Axe": 1
       },
       "zones": {
-        "Sungreet Strand": 173
+        "Sungreet Strand": 126
       },
-      "coin": 5420,
-      "corpses": 57
+      "coin": 3919,
+      "corpses": 43
     },
     "a hired tracker": {
-      "kills": 98,
+      "kills": 74,
       "drops": {
-        "Carrot": 3,
-        "Raw Human Meat": 21,
-        "Simple Medallion": 11,
-        "Hide Scraps": 9,
-        "Worn Fine Wood Bow": 2,
-        "Wool Scraps": 18,
-        "Flawed Diamond": 2,
-        "Flawed Sapphire": 1,
-        "Cabbage": 5,
-        "Bronze Scraps": 7,
-        "Polished Medallion": 23,
-        "Corroded Bronze Dagger": 1,
-        "Celery": 1,
-        "Potato": 1,
-        "Corroded Bronze Scimitar": 2,
+        "Raw Human Meat": 17,
+        "Hide Scraps": 8,
+        "Wool Scraps": 14,
+        "Simple Medallion": 9,
         "Garlic": 1,
         "Flawed Jade": 1,
         "Corroded Bronze Trident": 1,
+        "Cabbage": 4,
         "Worn Fine Wood Buckler": 1,
         "Lemon": 2,
         "Bell Pepper": 3,
+        "Polished Medallion": 17,
         "Cracked Fine Wood Staff": 1,
+        "Flawed Diamond": 1,
         "Tattered Hide Cap": 1,
+        "Bronze Scraps": 5,
         "Torch": 1,
         "Corroded Bronze Chain Tunic": 1,
+        "Carrot": 1,
+        "Worn Fine Wood Bow": 1,
         "Flawed Emerald": 1,
         "Flawed Ruby": 1,
         "Tattered Hide Cloak": 1,
         "Corroded Bronze Chain Cloak": 1,
         "Corroded Bronze Spear": 1,
         "Worn Fine Wood Great Staff": 1,
+        "Corroded Bronze Scimitar": 1,
         "Corroded Bronze Shortsword": 1,
         "Onion": 1,
         "Corroded Bronze Chain Shoulderguards": 1
       },
       "zones": {
-        "Sungreet Strand": 242
+        "Sungreet Strand": 187
       },
-      "coin": 7983,
-      "corpses": 82
+      "coin": 6104,
+      "corpses": 61
     },
     "a rattlesnake": {
       "kills": 0,
@@ -323,7 +294,7 @@
         "Shattered Snake Vertebra": 1
       },
       "zones": {
-        "Sungreet Strand": 23
+        "Sungreet Strand": 21
       },
       "coin": 0,
       "corpses": 8
@@ -374,28 +345,16 @@
       "corpses": 16
     },
     "a gruff farmhand": {
-      "kills": 107,
+      "kills": 70,
       "drops": {
-        "Wool Scraps": 19,
-        "Raw Human Meat": 18,
-        "Simple Medallion": 40,
-        "Cheese": 2,
-        "Flawed Cat's Eye Agate": 1,
-        "Corroded Bronze Battle Axe": 1,
-        "Corroded Bronze Chain Gloves": 1,
-        "Hide Scraps": 16,
-        "Cooked Human Meat": 3,
-        "Tattered Hide Leggings": 2,
-        "Corroded Bronze Plate Helm": 1,
-        "Corroded Bronze Scimitar": 1,
-        "Bell Pepper": 1,
-        "Garlic": 2,
-        "Corroded Bronze Plate Bracer": 1,
-        "Cabbage": 1,
-        "Tattered Hide Mask": 1,
-        "Bronze Scraps": 6,
+        "Raw Human Meat": 9,
         "Potato": 2,
+        "Bronze Scraps": 5,
+        "Wool Scraps": 11,
+        "Simple Medallion": 29,
+        "Cooked Human Meat": 2,
         "Tattered Hide Cap": 1,
+        "Hide Scraps": 7,
         "Carrot": 2,
         "Lemon": 2,
         "Flawed Peridot": 1,
@@ -404,6 +363,7 @@
         "Corroded Bronze Chain Leggings": 1,
         "Corroded Bronze Scythe": 1,
         "Tattered Wool Mantle": 1,
+        "Garlic": 1,
         "Flawed Sapphire": 1,
         "Corroded Bronze Chain Wristguard": 1,
         "Tomato": 1,
@@ -414,10 +374,10 @@
         "Corroded Bronze Plate Arming Doublet": 1
       },
       "zones": {
-        "Sungreet Strand": 259
+        "Sungreet Strand": 166
       },
-      "coin": 8778,
-      "corpses": 87
+      "coin": 5665,
+      "corpses": 54
     },
     "a restless skeleton": {
       "kills": 2,
@@ -1222,18 +1182,19 @@
     "a roaming shark": {
       "kills": 0,
       "drops": {
-        "Sleek Shark Skin": 29,
-        "Shark Fin": 22,
+        "Sleek Shark Skin": 30,
+        "Shark Fin": 24,
         "Intact Shark Vertebra": 21,
-        "Smooth Shark Vertebra": 24,
-        "Raw Shark Meat": 17,
-        "Spirit World Ch. 11": 1
+        "Smooth Shark Vertebra": 26,
+        "Raw Shark Meat": 18,
+        "Spirit World Ch. 11": 1,
+        "Metamorphosis Journal Page": 1
       },
       "zones": {
-        "Shallow Shoals": 138
+        "Shallow Shoals": 151
       },
       "coin": 0,
-      "corpses": 58
+      "corpses": 61
     },
     "Sharkie": {
       "kills": 0,
@@ -1410,15 +1371,34 @@
       "corpses": 2
     },
     "a corrupted hill giant": {
-      "kills": 0,
+      "kills": 48,
       "drops": {
-        "Raw Giant Meat": 2
+        "Raw Giant Meat": 12,
+        "Steel Scraps": 4,
+        "Filigreed Medallion": 4,
+        "Ornate Medallion": 20,
+        "Rusty Steel Trident": 1,
+        "Rusty Iron Plate Cloak": 1,
+        "Hill Giant Heart": 4,
+        "Rusty Iron Kite Shield": 2,
+        "Iron Scraps": 1,
+        "Rusty Iron Plate Helm": 1,
+        "Linen Scraps": 5,
+        "Leather Scraps": 2,
+        "Tattered Linen Veil": 1,
+        "Rusty Steel Long Spear": 1,
+        "Tattered Cotton Gorget": 1,
+        "Rusty Iron Plate Breastplate": 1,
+        "Tattered Padded Leather Mask": 1,
+        "Cotton Scraps": 2,
+        "Rusty Steel Plate Gauntlets": 1,
+        "Tattered Leather Mask": 1
       },
       "zones": {
-        "Scarwood": 2
+        "Scarwood": 134
       },
-      "coin": 0,
-      "corpses": 2
+      "coin": 10776,
+      "corpses": 42
     },
     "a black drake": {
       "kills": 21,
@@ -3015,6 +2995,12 @@
           "rate": 0.05454545454545454
         },
         {
+          "mob": "a hired tracker",
+          "drops": 3,
+          "corpses": 61,
+          "rate": 0.04918032786885246
+        },
+        {
           "mob": "a grizzled smuggler",
           "drops": 1,
           "corpses": 21,
@@ -3025,12 +3011,6 @@
           "drops": 1,
           "corpses": 21,
           "rate": 0.047619047619047616
-        },
-        {
-          "mob": "a hired tracker",
-          "drops": 3,
-          "corpses": 82,
-          "rate": 0.036585365853658534
         },
         {
           "mob": "a seasoned marauder",
@@ -3063,42 +3043,30 @@
           "rate": 0.0234375
         },
         {
-          "mob": "a henchman",
-          "drops": 2,
-          "corpses": 96,
-          "rate": 0.020833333333333332
-        },
-        {
-          "mob": "a bodyguard",
-          "drops": 2,
-          "corpses": 106,
-          "rate": 0.018867924528301886
-        },
-        {
           "mob": "a poacher bruiser",
           "drops": 5,
           "corpses": 280,
           "rate": 0.017857142857142856
         },
         {
-          "mob": "a sly farmhand",
+          "mob": "a henchman",
           "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
+          "corpses": 77,
+          "rate": 0.012987012987012988
         },
         {
-          "mob": "a gruff farmhand",
+          "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
         "Keeper's Bight",
         "Glass Flats",
+        "Sungreet Strand",
         "Shallow Shoals",
         "Grimtide Sanctum",
         "Fallen Pass",
@@ -3324,40 +3292,40 @@
           "rate": 1
         },
         {
+          "mob": "a bodyguard",
+          "drops": 16,
+          "corpses": 84,
+          "rate": 0.19047619047619047
+        },
+        {
           "mob": "a Dustrend foot soldier",
           "drops": 6,
           "corpses": 35,
           "rate": 0.17142857142857143
         },
         {
-          "mob": "a bodyguard",
-          "drops": 18,
-          "corpses": 106,
-          "rate": 0.16981132075471697
+          "mob": "a corrupt clergyman",
+          "drops": 5,
+          "corpses": 43,
+          "rate": 0.11627906976744186
         },
         {
           "mob": "a henchman",
-          "drops": 12,
-          "corpses": 96,
-          "rate": 0.125
+          "drops": 8,
+          "corpses": 77,
+          "rate": 0.1038961038961039
         },
         {
-          "mob": "a corrupt clergyman",
-          "drops": 7,
-          "corpses": 57,
-          "rate": 0.12280701754385964
+          "mob": "a gruff farmhand",
+          "drops": 5,
+          "corpses": 54,
+          "rate": 0.09259259259259259
         },
         {
           "mob": "a hired tracker",
-          "drops": 7,
-          "corpses": 82,
-          "rate": 0.08536585365853659
-        },
-        {
-          "mob": "a sly farmhand",
-          "drops": 6,
-          "corpses": 72,
-          "rate": 0.08333333333333333
+          "drops": 5,
+          "corpses": 61,
+          "rate": 0.08196721311475409
         },
         {
           "mob": "a burly henchman",
@@ -3366,16 +3334,16 @@
           "rate": 0.07142857142857142
         },
         {
-          "mob": "a gruff farmhand",
-          "drops": 6,
-          "corpses": 87,
-          "rate": 0.06896551724137931
-        },
-        {
           "mob": "a dusty skeleton",
           "drops": 1,
           "corpses": 16,
           "rate": 0.0625
+        },
+        {
+          "mob": "a sly farmhand",
+          "drops": 3,
+          "corpses": 52,
+          "rate": 0.057692307692307696
         },
         {
           "mob": "a poacher pathfinder",
@@ -3460,9 +3428,9 @@
         },
         {
           "mob": "a hired tracker",
-          "drops": 5,
-          "corpses": 82,
-          "rate": 0.06097560975609756
+          "drops": 4,
+          "corpses": 61,
+          "rate": 0.06557377049180328
         },
         {
           "mob": "a grizzled raider",
@@ -3501,40 +3469,22 @@
           "rate": 0.03571428571428571
         },
         {
-          "mob": "a sly farmhand",
-          "drops": 2,
-          "corpses": 72,
-          "rate": 0.027777777777777776
-        },
-        {
           "mob": "a poacher pathfinder",
           "drops": 3,
           "corpses": 128,
           "rate": 0.0234375
         },
         {
+          "mob": "a sly farmhand",
+          "drops": 1,
+          "corpses": 52,
+          "rate": 0.019230769230769232
+        },
+        {
           "mob": "a henchman",
-          "drops": 2,
-          "corpses": 96,
-          "rate": 0.020833333333333332
-        },
-        {
-          "mob": "a corrupt clergyman",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
-        },
-        {
-          "mob": "a gruff farmhand",
-          "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
-        },
-        {
-          "mob": "a bodyguard",
-          "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [
@@ -3545,9 +3495,9 @@
       ],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
         "Keeper's Bight",
         "Glass Flats",
+        "Sungreet Strand",
         "Grain Cellar",
         "Night Harbor",
         "Fallen Pass"
@@ -3619,22 +3569,22 @@
           "rate": 0.047619047619047616
         },
         {
-          "mob": "a hired tracker",
-          "drops": 3,
-          "corpses": 82,
-          "rate": 0.036585365853658534
+          "mob": "a sly farmhand",
+          "drops": 2,
+          "corpses": 52,
+          "rate": 0.038461538461538464
+        },
+        {
+          "mob": "a gruff farmhand",
+          "drops": 2,
+          "corpses": 54,
+          "rate": 0.037037037037037035
         },
         {
           "mob": "a pale guard",
           "drops": 1,
           "corpses": 28,
           "rate": 0.03571428571428571
-        },
-        {
-          "mob": "a henchman",
-          "drops": 3,
-          "corpses": 96,
-          "rate": 0.03125
         },
         {
           "mob": "a poacher pathfinder",
@@ -3649,22 +3599,22 @@
           "rate": 0.02857142857142857
         },
         {
-          "mob": "a sly farmhand",
+          "mob": "a henchman",
           "drops": 2,
-          "corpses": 72,
-          "rate": 0.027777777777777776
-        },
-        {
-          "mob": "a gruff farmhand",
-          "drops": 2,
-          "corpses": 87,
-          "rate": 0.022988505747126436
+          "corpses": 77,
+          "rate": 0.025974025974025976
         },
         {
           "mob": "a bodyguard",
           "drops": 2,
-          "corpses": 106,
-          "rate": 0.018867924528301886
+          "corpses": 84,
+          "rate": 0.023809523809523808
+        },
+        {
+          "mob": "a corrupt clergyman",
+          "drops": 1,
+          "corpses": 43,
+          "rate": 0.023255813953488372
         },
         {
           "mob": "a cultist lookout",
@@ -3673,17 +3623,17 @@
           "rate": 0.01818181818181818
         },
         {
-          "mob": "a corrupt clergyman",
+          "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
+          "corpses": 61,
+          "rate": 0.01639344262295082
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
         "Keeper's Bight",
+        "Sungreet Strand",
         "Glass Flats",
         "Grain Cellar",
         "Grimtide Sanctum",
@@ -3716,11 +3666,11 @@
           "count": 1
         }
       ],
-      "harvested": 9,
+      "harvested": 10,
       "zones": [
+        "Shallow Shoals",
         "Glass Flats",
         "Scarwood",
-        "Shallow Shoals",
         "Sungreet Strand",
         "Grimtide Sanctum",
         "Vale of Zintar"
@@ -3768,12 +3718,6 @@
           "rate": 0.047619047619047616
         },
         {
-          "mob": "a corrupt clergyman",
-          "drops": 2,
-          "corpses": 57,
-          "rate": 0.03508771929824561
-        },
-        {
           "mob": "a poacher bruiser",
           "drops": 9,
           "corpses": 280,
@@ -3781,15 +3725,9 @@
         },
         {
           "mob": "a bodyguard",
-          "drops": 3,
-          "corpses": 106,
-          "rate": 0.02830188679245283
-        },
-        {
-          "mob": "a sly farmhand",
           "drops": 2,
-          "corpses": 72,
-          "rate": 0.027777777777777776
+          "corpses": 84,
+          "rate": 0.023809523809523808
         },
         {
           "mob": "a poacher pathfinder",
@@ -3798,25 +3736,25 @@
           "rate": 0.0234375
         },
         {
+          "mob": "a corrupt clergyman",
+          "drops": 1,
+          "corpses": 43,
+          "rate": 0.023255813953488372
+        },
+        {
           "mob": "a cult initiate",
           "drops": 1,
           "corpses": 55,
           "rate": 0.01818181818181818
-        },
-        {
-          "mob": "a hired tracker",
-          "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
         "Keeper's Bight",
-        "Sungreet Strand",
         "Glass Flats",
-        "Night Harbor"
+        "Night Harbor",
+        "Sungreet Strand"
       ]
     },
     {
@@ -3881,8 +3819,8 @@
         {
           "mob": "a bodyguard",
           "drops": 3,
-          "corpses": 106,
-          "rate": 0.02830188679245283
+          "corpses": 84,
+          "rate": 0.03571428571428571
         },
         {
           "mob": "a cultist guard",
@@ -3891,16 +3829,10 @@
           "rate": 0.027777777777777776
         },
         {
-          "mob": "a gruff farmhand",
-          "drops": 2,
-          "corpses": 87,
-          "rate": 0.022988505747126436
-        },
-        {
           "mob": "a corrupt clergyman",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
+          "corpses": 43,
+          "rate": 0.023255813953488372
         },
         {
           "mob": "a poacher pathfinder",
@@ -3919,9 +3851,9 @@
       "zones": [
         "Keeper's Bight",
         "Grimtide Sanctum",
-        "Sungreet Strand",
         "Glass Flats",
-        "Fallen Pass"
+        "Fallen Pass",
+        "Sungreet Strand"
       ]
     },
     {
@@ -4242,7 +4174,7 @@
           "count": 2
         }
       ],
-      "harvested": 1121,
+      "harvested": 1137,
       "zones": [
         "Sungreet Strand",
         "Shallow Shoals",
@@ -4277,15 +4209,15 @@
       "droppedBy": [
         {
           "mob": "a gruff farmhand",
-          "drops": 3,
-          "corpses": 87,
-          "rate": 0.034482758620689655
+          "drops": 2,
+          "corpses": 54,
+          "rate": 0.037037037037037035
         },
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -4335,20 +4267,14 @@
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
-        },
-        {
-          "mob": "a gruff farmhand",
-          "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 43,
+          "rate": 0.023255813953488372
         },
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [],
@@ -4365,8 +4291,8 @@
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -4381,16 +4307,16 @@
       "name": "Corroded Bronze Chain Cloak",
       "droppedBy": [
         {
-          "mob": "a hired tracker",
-          "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
-        },
-        {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
+        },
+        {
+          "mob": "a hired tracker",
+          "drops": 1,
+          "corpses": 61,
+          "rate": 0.01639344262295082
         }
       ],
       "prices": [],
@@ -4405,16 +4331,10 @@
       "name": "Corroded Bronze Chain Gloves",
       "droppedBy": [
         {
-          "mob": "a gruff farmhand",
-          "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
-        },
-        {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -4431,8 +4351,8 @@
         {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
         }
       ],
       "prices": [
@@ -4460,8 +4380,8 @@
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
+          "corpses": 43,
+          "rate": 0.023255813953488372
         }
       ],
       "prices": [],
@@ -4479,14 +4399,8 @@
         {
           "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
-        },
-        {
-          "mob": "a henchman",
-          "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 61,
+          "rate": 0.01639344262295082
         }
       ],
       "prices": [],
@@ -4503,14 +4417,14 @@
         {
           "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 61,
+          "rate": 0.01639344262295082
         },
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -4525,16 +4439,10 @@
       "name": "Corroded Bronze Chain Waistguard",
       "droppedBy": [
         {
-          "mob": "a sly farmhand",
-          "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
-        },
-        {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -4551,14 +4459,14 @@
         {
           "mob": "a sly farmhand",
           "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
+          "corpses": 52,
+          "rate": 0.019230769230769232
         },
         {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
         }
       ],
       "prices": [],
@@ -4581,32 +4489,26 @@
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
+          "corpses": 43,
+          "rate": 0.023255813953488372
         },
         {
           "mob": "a sly farmhand",
           "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
-        },
-        {
-          "mob": "a hired tracker",
-          "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 52,
+          "rate": 0.019230769230769232
         },
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         },
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -4630,8 +4532,8 @@
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [],
@@ -4649,8 +4551,8 @@
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -4667,8 +4569,8 @@
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -4691,14 +4593,14 @@
         {
           "mob": "a henchman",
           "drops": 2,
-          "corpses": 96,
-          "rate": 0.020833333333333332
+          "corpses": 77,
+          "rate": 0.025974025974025976
         },
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -4720,28 +4622,28 @@
           "rate": 0.07142857142857142
         },
         {
-          "mob": "a henchman",
-          "drops": 2,
-          "corpses": 96,
-          "rate": 0.020833333333333332
-        },
-        {
           "mob": "a sly farmhand",
           "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
+          "corpses": 52,
+          "rate": 0.019230769230769232
         },
         {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
+        },
+        {
+          "mob": "a henchman",
+          "drops": 1,
+          "corpses": 77,
+          "rate": 0.012987012987012988
         },
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -4757,21 +4659,15 @@
       "droppedBy": [
         {
           "mob": "a henchman",
-          "drops": 3,
-          "corpses": 96,
-          "rate": 0.03125
+          "drops": 2,
+          "corpses": 77,
+          "rate": 0.025974025974025976
         },
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
-        },
-        {
-          "mob": "a bodyguard",
-          "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 43,
+          "rate": 0.023255813953488372
         }
       ],
       "prices": [],
@@ -4788,32 +4684,14 @@
         {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
         },
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Sungreet Strand"
-      ]
-    },
-    {
-      "id": "corroded_bronze_plate_bracer",
-      "gameId": "df305f2da5fb608e69602af3",
-      "name": "Corroded Bronze Plate Bracer",
-      "droppedBy": [
-        {
-          "mob": "a gruff farmhand",
-          "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [],
@@ -4830,8 +4708,8 @@
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [
@@ -4859,8 +4737,8 @@
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
+          "corpses": 43,
+          "rate": 0.023255813953488372
         }
       ],
       "prices": [],
@@ -4884,8 +4762,8 @@
         {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
         }
       ],
       "prices": [],
@@ -4903,26 +4781,8 @@
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Sungreet Strand"
-      ]
-    },
-    {
-      "id": "corroded_bronze_plate_helm",
-      "gameId": "59bacc502cb79e12d1db0634",
-      "name": "Corroded Bronze Plate Helm",
-      "droppedBy": [
-        {
-          "mob": "a gruff farmhand",
-          "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 43,
+          "rate": 0.023255813953488372
         }
       ],
       "prices": [],
@@ -4939,8 +4799,8 @@
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [],
@@ -4962,22 +4822,16 @@
         },
         {
           "mob": "a hired tracker",
-          "drops": 2,
-          "corpses": 82,
-          "rate": 0.024390243902439025
-        },
-        {
-          "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 61,
+          "rate": 0.01639344262295082
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
-        "Fallen Pass"
+        "Fallen Pass",
+        "Sungreet Strand"
       ]
     },
     {
@@ -4993,15 +4847,15 @@
         },
         {
           "mob": "a henchman",
-          "drops": 3,
-          "corpses": 96,
-          "rate": 0.03125
+          "drops": 2,
+          "corpses": 77,
+          "rate": 0.025974025974025976
         },
         {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
         }
       ],
       "prices": [
@@ -5028,26 +4882,26 @@
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
+          "corpses": 43,
+          "rate": 0.023255813953488372
         },
         {
           "mob": "a sly farmhand",
           "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
-        },
-        {
-          "mob": "a hired tracker",
-          "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 52,
+          "rate": 0.019230769230769232
         },
         {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
+        },
+        {
+          "mob": "a hired tracker",
+          "drops": 1,
+          "corpses": 61,
+          "rate": 0.01639344262295082
         },
         {
           "mob": "a poacher pathfinder",
@@ -5083,14 +4937,14 @@
         {
           "mob": "a bodyguard",
           "drops": 2,
-          "corpses": 106,
-          "rate": 0.018867924528301886
+          "corpses": 84,
+          "rate": 0.023809523809523808
         },
         {
           "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 61,
+          "rate": 0.01639344262295082
         }
       ],
       "prices": [
@@ -5114,8 +4968,8 @@
         {
           "mob": "a sly farmhand",
           "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
+          "corpses": 52,
+          "rate": 0.019230769230769232
         }
       ],
       "prices": [],
@@ -5138,20 +4992,20 @@
         {
           "mob": "a sly farmhand",
           "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
+          "corpses": 52,
+          "rate": 0.019230769230769232
         },
         {
           "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 61,
+          "rate": 0.01639344262295082
         },
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [
@@ -5173,14 +5027,8 @@
         {
           "mob": "a henchman",
           "drops": 2,
-          "corpses": 96,
-          "rate": 0.020833333333333332
-        },
-        {
-          "mob": "a corrupt clergyman",
-          "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
+          "corpses": 77,
+          "rate": 0.025974025974025976
         }
       ],
       "prices": [],
@@ -5197,8 +5045,8 @@
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [],
@@ -5501,6 +5349,12 @@
           "rate": 0.09090909090909091
         },
         {
+          "mob": "a corrupted hill giant",
+          "drops": 2,
+          "corpses": 42,
+          "rate": 0.047619047619047616
+        },
+        {
           "mob": "a cultist guard",
           "drops": 1,
           "corpses": 36,
@@ -5517,7 +5371,8 @@
         "Night Harbor",
         "Caves of Irem",
         "Shallow Shoals",
-        "Vale of Zintar"
+        "Vale of Zintar",
+        "Scarwood"
       ]
     },
     {
@@ -5572,22 +5427,16 @@
       "name": "Cracked Fine Wood Staff",
       "droppedBy": [
         {
-          "mob": "a henchman",
-          "drops": 2,
-          "corpses": 96,
-          "rate": 0.020833333333333332
-        },
-        {
           "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 61,
+          "rate": 0.01639344262295082
         },
         {
-          "mob": "a bodyguard",
+          "mob": "a henchman",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [
@@ -6217,6 +6066,12 @@
           "drops": 2,
           "corpses": 6,
           "rate": 0.3333333333333333
+        },
+        {
+          "mob": "a corrupted hill giant",
+          "drops": 4,
+          "corpses": 42,
+          "rate": 0.09523809523809523
         }
       ],
       "prices": [
@@ -6228,7 +6083,8 @@
       "harvested": 0,
       "zones": [
         "Grimtide Sanctum",
-        "Glass Flats"
+        "Glass Flats",
+        "Scarwood"
       ]
     },
     {
@@ -6320,26 +6176,20 @@
         {
           "mob": "a henchman",
           "drops": 2,
-          "corpses": 96,
-          "rate": 0.020833333333333332
+          "corpses": 77,
+          "rate": 0.025974025974025976
         },
         {
           "mob": "a sly farmhand",
           "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
-        },
-        {
-          "mob": "a gruff farmhand",
-          "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 52,
+          "rate": 0.019230769230769232
         },
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [
@@ -6376,34 +6226,22 @@
           "rate": 0.05555555555555555
         },
         {
-          "mob": "a hired tracker",
-          "drops": 2,
-          "corpses": 82,
-          "rate": 0.024390243902439025
-        },
-        {
           "mob": "a henchman",
           "drops": 2,
-          "corpses": 96,
-          "rate": 0.020833333333333332
+          "corpses": 77,
+          "rate": 0.025974025974025976
         },
         {
-          "mob": "a corrupt clergyman",
+          "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
-        },
-        {
-          "mob": "a sly farmhand",
-          "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
+          "corpses": 61,
+          "rate": 0.01639344262295082
         },
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [
@@ -6427,20 +6265,20 @@
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
-        },
-        {
-          "mob": "a hired tracker",
-          "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 43,
+          "rate": 0.023255813953488372
         },
         {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
+        },
+        {
+          "mob": "a hired tracker",
+          "drops": 1,
+          "corpses": 61,
+          "rate": 0.01639344262295082
         }
       ],
       "prices": [
@@ -6467,14 +6305,14 @@
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
+          "corpses": 43,
+          "rate": 0.023255813953488372
         },
         {
           "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 61,
+          "rate": 0.01639344262295082
         }
       ],
       "prices": [
@@ -6496,21 +6334,15 @@
       "droppedBy": [
         {
           "mob": "a sly farmhand",
-          "drops": 3,
-          "corpses": 72,
-          "rate": 0.041666666666666664
+          "drops": 2,
+          "corpses": 52,
+          "rate": 0.038461538461538464
         },
         {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
-        },
-        {
-          "mob": "a henchman",
-          "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 54,
+          "rate": 0.018518518518518517
         }
       ],
       "prices": [
@@ -6531,22 +6363,10 @@
       "name": "Flawed Ruby",
       "droppedBy": [
         {
-          "mob": "a sly farmhand",
-          "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
-        },
-        {
           "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
-        },
-        {
-          "mob": "a bodyguard",
-          "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 61,
+          "rate": 0.01639344262295082
         },
         {
           "mob": "a poacher pathfinder",
@@ -6558,8 +6378,8 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
-        "Keeper's Bight"
+        "Keeper's Bight",
+        "Sungreet Strand"
       ]
     },
     {
@@ -6575,27 +6395,21 @@
         },
         {
           "mob": "a sly farmhand",
-          "drops": 3,
-          "corpses": 72,
-          "rate": 0.041666666666666664
-        },
-        {
-          "mob": "a henchman",
           "drops": 2,
-          "corpses": 96,
-          "rate": 0.020833333333333332
-        },
-        {
-          "mob": "a hired tracker",
-          "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 52,
+          "rate": 0.038461538461538464
         },
         {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
+        },
+        {
+          "mob": "a henchman",
+          "drops": 1,
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [
@@ -6809,16 +6623,16 @@
           "rate": 0.039285714285714285
         },
         {
-          "mob": "a gruff farmhand",
-          "drops": 2,
-          "corpses": 87,
-          "rate": 0.022988505747126436
-        },
-        {
           "mob": "a bodyguard",
           "drops": 2,
-          "corpses": 106,
-          "rate": 0.018867924528301886
+          "corpses": 84,
+          "rate": 0.023809523809523808
+        },
+        {
+          "mob": "a gruff farmhand",
+          "drops": 1,
+          "corpses": 54,
+          "rate": 0.018518518518518517
         },
         {
           "mob": "a cult initiate",
@@ -6829,14 +6643,14 @@
         {
           "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 61,
+          "rate": 0.01639344262295082
         },
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         },
         {
           "mob": "a poacher pathfinder",
@@ -7277,9 +7091,9 @@
         },
         {
           "mob": "a dismal cur",
-          "drops": 10,
-          "corpses": 38,
-          "rate": 0.2631578947368421
+          "drops": 6,
+          "corpses": 25,
+          "rate": 0.24
         }
       ],
       "prices": [
@@ -7418,9 +7232,9 @@
         },
         {
           "mob": "a henchman",
-          "drops": 22,
-          "corpses": 96,
-          "rate": 0.22916666666666666
+          "drops": 17,
+          "corpses": 77,
+          "rate": 0.22077922077922077
         },
         {
           "mob": "a burly henchman",
@@ -7429,34 +7243,34 @@
           "rate": 0.21428571428571427
         },
         {
-          "mob": "a gruff farmhand",
-          "drops": 16,
-          "corpses": 87,
-          "rate": 0.1839080459770115
-        },
-        {
           "mob": "a bodyguard",
-          "drops": 18,
-          "corpses": 106,
-          "rate": 0.16981132075471697
+          "drops": 17,
+          "corpses": 84,
+          "rate": 0.20238095238095238
         },
         {
           "mob": "a sly farmhand",
-          "drops": 11,
-          "corpses": 72,
-          "rate": 0.1527777777777778
+          "drops": 9,
+          "corpses": 52,
+          "rate": 0.17307692307692307
         },
         {
           "mob": "a hired tracker",
-          "drops": 9,
-          "corpses": 82,
-          "rate": 0.10975609756097561
+          "drops": 8,
+          "corpses": 61,
+          "rate": 0.13114754098360656
+        },
+        {
+          "mob": "a gruff farmhand",
+          "drops": 7,
+          "corpses": 54,
+          "rate": 0.12962962962962962
         },
         {
           "mob": "a corrupt clergyman",
-          "drops": 6,
-          "corpses": 57,
-          "rate": 0.10526315789473684
+          "drops": 3,
+          "corpses": 43,
+          "rate": 0.06976744186046512
         },
         {
           "mob": "a poacher pathfinder",
@@ -7496,6 +7310,24 @@
       "harvested": 0,
       "zones": [
         "Glinting Hollow"
+      ]
+    },
+    {
+      "id": "hill_giant_heart",
+      "gameId": "5650099366c2533b2fbbf815",
+      "name": "Hill Giant Heart",
+      "droppedBy": [
+        {
+          "mob": "a corrupted hill giant",
+          "drops": 4,
+          "corpses": 42,
+          "rate": 0.09523809523809523
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Scarwood"
       ]
     },
     {
@@ -7910,8 +7742,8 @@
         {
           "mob": "a roaming shark",
           "drops": 21,
-          "corpses": 58,
-          "rate": 0.3620689655172414
+          "corpses": 61,
+          "rate": 0.3442622950819672
         }
       ],
       "prices": [
@@ -8132,6 +7964,12 @@
           "drops": 1,
           "corpses": 28,
           "rate": 0.03571428571428571
+        },
+        {
+          "mob": "a corrupted hill giant",
+          "drops": 1,
+          "corpses": 42,
+          "rate": 0.023809523809523808
         }
       ],
       "prices": [
@@ -8152,7 +7990,8 @@
         "Grain Cellar",
         "Shallow Shoals",
         "Night Harbor",
-        "Caves of Irem"
+        "Caves of Irem",
+        "Scarwood"
       ]
     },
     {
@@ -8637,6 +8476,12 @@
           "drops": 1,
           "corpses": 11,
           "rate": 0.09090909090909091
+        },
+        {
+          "mob": "a corrupted hill giant",
+          "drops": 2,
+          "corpses": 42,
+          "rate": 0.047619047619047616
         }
       ],
       "prices": [],
@@ -8649,6 +8494,7 @@
         "Grain Cellar",
         "Caves of Irem",
         "Night Harbor",
+        "Scarwood",
         "Vale of Zintar"
       ]
     },
@@ -8696,20 +8542,20 @@
         {
           "mob": "a henchman",
           "drops": 4,
-          "corpses": 96,
-          "rate": 0.041666666666666664
+          "corpses": 77,
+          "rate": 0.05194805194805195
         },
         {
-          "mob": "a corrupt clergyman",
+          "mob": "a gruff farmhand",
           "drops": 2,
-          "corpses": 57,
-          "rate": 0.03508771929824561
+          "corpses": 54,
+          "rate": 0.037037037037037035
         },
         {
-          "mob": "a bodyguard",
-          "drops": 3,
-          "corpses": 106,
-          "rate": 0.02830188679245283
+          "mob": "a hired tracker",
+          "drops": 2,
+          "corpses": 61,
+          "rate": 0.03278688524590164
         },
         {
           "mob": "a cultist guard",
@@ -8718,16 +8564,10 @@
           "rate": 0.027777777777777776
         },
         {
-          "mob": "a hired tracker",
+          "mob": "a bodyguard",
           "drops": 2,
-          "corpses": 82,
-          "rate": 0.024390243902439025
-        },
-        {
-          "mob": "a gruff farmhand",
-          "drops": 2,
-          "corpses": 87,
-          "rate": 0.022988505747126436
+          "corpses": 84,
+          "rate": 0.023809523809523808
         },
         {
           "mob": "a poacher bruiser",
@@ -8736,16 +8576,16 @@
           "rate": 0.02142857142857143
         },
         {
+          "mob": "a sly farmhand",
+          "drops": 1,
+          "corpses": 52,
+          "rate": 0.019230769230769232
+        },
+        {
           "mob": "a cult initiate",
           "drops": 1,
           "corpses": 55,
           "rate": 0.01818181818181818
-        },
-        {
-          "mob": "a sly farmhand",
-          "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
         },
         {
           "mob": "a poacher pathfinder",
@@ -8833,6 +8673,12 @@
           "rate": 0.15151515151515152
         },
         {
+          "mob": "a corrupted hill giant",
+          "drops": 5,
+          "corpses": 42,
+          "rate": 0.11904761904761904
+        },
+        {
           "mob": "Felix Rathmere",
           "drops": 1,
           "corpses": 9,
@@ -8856,6 +8702,7 @@
       "zones": [
         "Grimtide Sanctum",
         "Glass Flats",
+        "Scarwood",
         "Fallen Pass",
         "Shallow Shoals"
       ]
@@ -8998,9 +8845,9 @@
         },
         {
           "mob": "a dismal cur",
-          "drops": 12,
-          "corpses": 38,
-          "rate": 0.3157894736842105
+          "drops": 10,
+          "corpses": 25,
+          "rate": 0.4
         }
       ],
       "prices": [],
@@ -9029,6 +8876,12 @@
           "rate": 0.06666666666666667
         },
         {
+          "mob": "a roaming shark",
+          "drops": 1,
+          "corpses": 61,
+          "rate": 0.01639344262295082
+        },
+        {
           "mob": "a poacher pathfinder",
           "drops": 1,
           "corpses": 128,
@@ -9039,6 +8892,7 @@
       "harvested": 0,
       "zones": [
         "Grain Cellar",
+        "Shallow Shoals",
         "Keeper's Bight"
       ]
     },
@@ -9048,11 +8902,11 @@
       "name": "Moonveil",
       "droppedBy": [],
       "prices": [],
-      "harvested": 23,
+      "harvested": 25,
       "zones": [
         "Keeper's Bight",
-        "Evershade Weald",
-        "Scarwood"
+        "Scarwood",
+        "Evershade Weald"
       ]
     },
     {
@@ -9117,28 +8971,16 @@
           "rate": 0.02142857142857143
         },
         {
-          "mob": "a corrupt clergyman",
-          "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
-        },
-        {
           "mob": "a sly farmhand",
           "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
+          "corpses": 52,
+          "rate": 0.019230769230769232
         },
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
-        },
-        {
-          "mob": "a bodyguard",
-          "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 77,
+          "rate": 0.012987012987012988
         },
         {
           "mob": "a poacher pathfinder",
@@ -9151,8 +8993,8 @@
       "harvested": 0,
       "zones": [
         "Keeper's Bight",
-        "Sungreet Strand",
         "Glass Flats",
+        "Sungreet Strand",
         "Grimtide Sanctum",
         "Grain Cellar",
         "Fallen Pass"
@@ -9268,16 +9110,16 @@
           "rate": 0.047619047619047616
         },
         {
+          "mob": "a henchman",
+          "drops": 3,
+          "corpses": 77,
+          "rate": 0.03896103896103896
+        },
+        {
           "mob": "a cult initiate",
           "drops": 2,
           "corpses": 55,
           "rate": 0.03636363636363636
-        },
-        {
-          "mob": "a henchman",
-          "drops": 3,
-          "corpses": 96,
-          "rate": 0.03125
         },
         {
           "mob": "a cultist guard",
@@ -9292,28 +9134,22 @@
           "rate": 0.025
         },
         {
+          "mob": "a corrupt clergyman",
+          "drops": 1,
+          "corpses": 43,
+          "rate": 0.023255813953488372
+        },
+        {
           "mob": "a cultist lookout",
           "drops": 1,
           "corpses": 55,
           "rate": 0.01818181818181818
         },
         {
-          "mob": "a corrupt clergyman",
-          "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
-        },
-        {
-          "mob": "a sly farmhand",
-          "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
-        },
-        {
           "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 61,
+          "rate": 0.01639344262295082
         },
         {
           "mob": "a poacher pathfinder",
@@ -9325,7 +9161,7 @@
       "prices": [
         {
           "copper": 3,
-          "count": 1
+          "count": 2
         }
       ],
       "harvested": 0,
@@ -9415,6 +9251,12 @@
           "drops": 1,
           "corpses": 2,
           "rate": 0.5
+        },
+        {
+          "mob": "a corrupted hill giant",
+          "drops": 20,
+          "corpses": 42,
+          "rate": 0.47619047619047616
         },
         {
           "mob": "a cultist lookout",
@@ -9510,6 +9352,7 @@
         "Glass Flats",
         "Fallen Pass",
         "Shallow Shoals",
+        "Scarwood",
         "Night Harbor"
       ]
     },
@@ -9662,7 +9505,7 @@
       "name": "Platinum Ore",
       "droppedBy": [],
       "prices": [],
-      "harvested": 175,
+      "harvested": 183,
       "zones": [
         "Shallow Shoals",
         "Sungreet Strand",
@@ -9719,9 +9562,9 @@
         },
         {
           "mob": "a henchman",
-          "drops": 45,
-          "corpses": 96,
-          "rate": 0.46875
+          "drops": 36,
+          "corpses": 77,
+          "rate": 0.4675324675324675
         },
         {
           "mob": "a Dustrend foot soldier",
@@ -9737,15 +9580,15 @@
         },
         {
           "mob": "a bodyguard",
-          "drops": 44,
-          "corpses": 106,
-          "rate": 0.41509433962264153
+          "drops": 35,
+          "corpses": 84,
+          "rate": 0.4166666666666667
         },
         {
           "mob": "a corrupt clergyman",
-          "drops": 19,
-          "corpses": 57,
-          "rate": 0.3333333333333333
+          "drops": 16,
+          "corpses": 43,
+          "rate": 0.37209302325581395
         },
         {
           "mob": "a Dustrend priest",
@@ -9755,9 +9598,9 @@
         },
         {
           "mob": "a hired tracker",
-          "drops": 23,
-          "corpses": 82,
-          "rate": 0.2804878048780488
+          "drops": 17,
+          "corpses": 61,
+          "rate": 0.2786885245901639
         },
         {
           "mob": "a poacher pathfinder",
@@ -9848,6 +9691,24 @@
           "rate": 0.05555555555555555
         },
         {
+          "mob": "a henchman",
+          "drops": 3,
+          "corpses": 77,
+          "rate": 0.03896103896103896
+        },
+        {
+          "mob": "a sly farmhand",
+          "drops": 2,
+          "corpses": 52,
+          "rate": 0.038461538461538464
+        },
+        {
+          "mob": "a gruff farmhand",
+          "drops": 2,
+          "corpses": 54,
+          "rate": 0.037037037037037035
+        },
+        {
           "mob": "a cultist lookout",
           "drops": 2,
           "corpses": 55,
@@ -9866,28 +9727,10 @@
           "rate": 0.03214285714285714
         },
         {
-          "mob": "a henchman",
-          "drops": 3,
-          "corpses": 96,
-          "rate": 0.03125
-        },
-        {
           "mob": "a Grimtide moondrowner",
           "drops": 1,
           "corpses": 33,
           "rate": 0.030303030303030304
-        },
-        {
-          "mob": "a sly farmhand",
-          "drops": 2,
-          "corpses": 72,
-          "rate": 0.027777777777777776
-        },
-        {
-          "mob": "a gruff farmhand",
-          "drops": 2,
-          "corpses": 87,
-          "rate": 0.022988505747126436
         },
         {
           "mob": "a cult initiate",
@@ -9900,18 +9743,6 @@
           "drops": 2,
           "corpses": 128,
           "rate": 0.015625
-        },
-        {
-          "mob": "a hired tracker",
-          "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
-        },
-        {
-          "mob": "a bodyguard",
-          "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
         }
       ],
       "prices": [
@@ -10183,16 +10014,16 @@
       "name": "Raw Giant Meat",
       "droppedBy": [
         {
-          "mob": "a corrupted hill giant",
-          "drops": 2,
-          "corpses": 2,
-          "rate": 1
-        },
-        {
           "mob": "a hill giant",
           "drops": 7,
           "corpses": 9,
           "rate": 0.7777777777777778
+        },
+        {
+          "mob": "a corrupted hill giant",
+          "drops": 12,
+          "corpses": 42,
+          "rate": 0.2857142857142857
         }
       ],
       "prices": [],
@@ -10316,21 +10147,21 @@
         },
         {
           "mob": "a corrupt clergyman",
-          "drops": 16,
-          "corpses": 57,
-          "rate": 0.2807017543859649
+          "drops": 12,
+          "corpses": 43,
+          "rate": 0.27906976744186046
+        },
+        {
+          "mob": "a hired tracker",
+          "drops": 17,
+          "corpses": 61,
+          "rate": 0.2786885245901639
         },
         {
           "mob": "a poacher bruiser",
           "drops": 77,
           "corpses": 280,
           "rate": 0.275
-        },
-        {
-          "mob": "a hired tracker",
-          "drops": 21,
-          "corpses": 82,
-          "rate": 0.25609756097560976
         },
         {
           "mob": "a seasoned marauder",
@@ -10357,22 +10188,22 @@
           "rate": 0.23636363636363636
         },
         {
+          "mob": "a bodyguard",
+          "drops": 19,
+          "corpses": 84,
+          "rate": 0.2261904761904762
+        },
+        {
           "mob": "a craven cultist",
           "drops": 3,
           "corpses": 14,
           "rate": 0.21428571428571427
         },
         {
-          "mob": "a bodyguard",
-          "drops": 22,
-          "corpses": 106,
-          "rate": 0.20754716981132076
-        },
-        {
-          "mob": "a gruff farmhand",
-          "drops": 18,
-          "corpses": 87,
-          "rate": 0.20689655172413793
+          "mob": "a henchman",
+          "drops": 16,
+          "corpses": 77,
+          "rate": 0.2077922077922078
         },
         {
           "mob": "a Benu Dhai brother",
@@ -10387,10 +10218,10 @@
           "rate": 0.19444444444444445
         },
         {
-          "mob": "a henchman",
-          "drops": 18,
-          "corpses": 96,
-          "rate": 0.1875
+          "mob": "a gruff farmhand",
+          "drops": 9,
+          "corpses": 54,
+          "rate": 0.16666666666666666
         },
         {
           "mob": "a pale lieutenant",
@@ -10436,9 +10267,9 @@
         },
         {
           "mob": "a sly farmhand",
-          "drops": 8,
-          "corpses": 72,
-          "rate": 0.1111111111111111
+          "drops": 7,
+          "corpses": 52,
+          "rate": 0.1346153846153846
         },
         {
           "mob": "a road captain",
@@ -10497,8 +10328,8 @@
       ],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
         "Keeper's Bight",
+        "Sungreet Strand",
         "Glass Flats",
         "Night Harbor",
         "Fallen Pass",
@@ -10560,9 +10391,9 @@
         },
         {
           "mob": "a roaming shark",
-          "drops": 17,
-          "corpses": 58,
-          "rate": 0.29310344827586204
+          "drops": 18,
+          "corpses": 61,
+          "rate": 0.29508196721311475
         }
       ],
       "prices": [],
@@ -10614,9 +10445,9 @@
         },
         {
           "mob": "a dismal cur",
-          "drops": 7,
-          "corpses": 38,
-          "rate": 0.18421052631578946
+          "drops": 5,
+          "corpses": 25,
+          "rate": 0.2
         }
       ],
       "prices": [
@@ -10708,7 +10539,7 @@
           "count": 9
         }
       ],
-      "harvested": 248,
+      "harvested": 255,
       "zones": [
         "Sungreet Strand",
         "Shallow Shoals",
@@ -11407,6 +11238,12 @@
           "rate": 0.1
         },
         {
+          "mob": "a corrupted hill giant",
+          "drops": 2,
+          "corpses": 42,
+          "rate": 0.047619047619047616
+        },
+        {
           "mob": "a cultist guard",
           "drops": 1,
           "corpses": 36,
@@ -11428,6 +11265,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Scarwood",
         "Keeper's Bight",
         "Fallen Pass",
         "Grain Cellar",
@@ -11818,6 +11656,12 @@
           "rate": 0.027777777777777776
         },
         {
+          "mob": "a corrupted hill giant",
+          "drops": 1,
+          "corpses": 42,
+          "rate": 0.023809523809523808
+        },
+        {
           "mob": "a Plagueborn citizen",
           "drops": 1,
           "corpses": 92,
@@ -11837,7 +11681,8 @@
         "Fallen Pass",
         "Keeper's Bight",
         "Grain Cellar",
-        "Night Harbor"
+        "Night Harbor",
+        "Scarwood"
       ]
     },
     {
@@ -11918,6 +11763,12 @@
           "rate": 0.03260869565217391
         },
         {
+          "mob": "a corrupted hill giant",
+          "drops": 1,
+          "corpses": 42,
+          "rate": 0.023809523809523808
+        },
+        {
           "mob": "a poacher bruiser",
           "drops": 6,
           "corpses": 280,
@@ -11956,7 +11807,8 @@
         "Grain Cellar",
         "Caves of Irem",
         "Shallow Shoals",
-        "Night Harbor"
+        "Night Harbor",
+        "Scarwood"
       ]
     },
     {
@@ -12085,6 +11937,12 @@
           "rate": 0.14285714285714285
         },
         {
+          "mob": "a corrupted hill giant",
+          "drops": 1,
+          "corpses": 42,
+          "rate": 0.023809523809523808
+        },
+        {
           "mob": "a poacher bruiser",
           "drops": 1,
           "corpses": 280,
@@ -12096,7 +11954,8 @@
       "zones": [
         "Caves of Irem",
         "Keeper's Bight",
-        "Fallen Pass"
+        "Fallen Pass",
+        "Scarwood"
       ]
     },
     {
@@ -12739,11 +12598,18 @@
           "drops": 1,
           "corpses": 9,
           "rate": 0.1111111111111111
+        },
+        {
+          "mob": "a corrupted hill giant",
+          "drops": 1,
+          "corpses": 42,
+          "rate": 0.023809523809523808
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Scarwood",
         "Grimtide Sanctum"
       ]
     },
@@ -12848,6 +12714,24 @@
       "zones": [
         "Fallen Pass",
         "Grimtide Sanctum"
+      ]
+    },
+    {
+      "id": "rusty_steel_plate_gauntlets",
+      "gameId": "37253d12af7e03e0bf32c4eb",
+      "name": "Rusty Steel Plate Gauntlets",
+      "droppedBy": [
+        {
+          "mob": "a corrupted hill giant",
+          "drops": 1,
+          "corpses": 42,
+          "rate": 0.023809523809523808
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Scarwood"
       ]
     },
     {
@@ -12966,6 +12850,24 @@
       ]
     },
     {
+      "id": "rusty_steel_trident",
+      "gameId": "9a35b7a1f47c78221ba24857",
+      "name": "Rusty Steel Trident",
+      "droppedBy": [
+        {
+          "mob": "a corrupted hill giant",
+          "drops": 1,
+          "corpses": 42,
+          "rate": 0.023809523809523808
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Scarwood"
+      ]
+    },
+    {
       "id": "rusty_steel_war_lance",
       "gameId": "796cf06ab1ded981c5756b4b",
       "name": "Rusty Steel War Lance",
@@ -13024,8 +12926,8 @@
         {
           "mob": "a dismal cur",
           "drops": 5,
-          "corpses": 38,
-          "rate": 0.13157894736842105
+          "corpses": 25,
+          "rate": 0.2
         }
       ],
       "prices": [
@@ -13110,9 +13012,9 @@
         },
         {
           "mob": "a dismal cur",
-          "drops": 17,
-          "corpses": 38,
-          "rate": 0.4473684210526316
+          "drops": 10,
+          "corpses": 25,
+          "rate": 0.4
         }
       ],
       "prices": [
@@ -13154,9 +13056,9 @@
       "droppedBy": [
         {
           "mob": "a roaming shark",
-          "drops": 22,
-          "corpses": 58,
-          "rate": 0.3793103448275862
+          "drops": 24,
+          "corpses": 61,
+          "rate": 0.39344262295081966
         },
         {
           "mob": "a great bight shark",
@@ -13234,27 +13136,27 @@
         },
         {
           "mob": "a gruff farmhand",
-          "drops": 40,
-          "corpses": 87,
-          "rate": 0.45977011494252873
+          "drops": 29,
+          "corpses": 54,
+          "rate": 0.5370370370370371
         },
         {
           "mob": "a sly farmhand",
-          "drops": 30,
-          "corpses": 72,
-          "rate": 0.4166666666666667
+          "drops": 23,
+          "corpses": 52,
+          "rate": 0.4423076923076923
         },
         {
           "mob": "a hired tracker",
-          "drops": 11,
-          "corpses": 82,
-          "rate": 0.13414634146341464
+          "drops": 9,
+          "corpses": 61,
+          "rate": 0.14754098360655737
         },
         {
           "mob": "a corrupt clergyman",
-          "drops": 7,
-          "corpses": 57,
-          "rate": 0.12280701754385964
+          "drops": 4,
+          "corpses": 43,
+          "rate": 0.09302325581395349
         }
       ],
       "prices": [
@@ -13275,16 +13177,16 @@
       "name": "Sleek Shark Skin",
       "droppedBy": [
         {
-          "mob": "a roaming shark",
-          "drops": 29,
-          "corpses": 58,
-          "rate": 0.5
-        },
-        {
           "mob": "Sharkie",
           "drops": 2,
           "corpses": 4,
           "rate": 0.5
+        },
+        {
+          "mob": "a roaming shark",
+          "drops": 30,
+          "corpses": 61,
+          "rate": 0.4918032786885246
         }
       ],
       "prices": [],
@@ -13388,9 +13290,9 @@
         },
         {
           "mob": "a roaming shark",
-          "drops": 24,
-          "corpses": 58,
-          "rate": 0.41379310344827586
+          "drops": 26,
+          "corpses": 61,
+          "rate": 0.4262295081967213
         }
       ],
       "prices": [
@@ -13528,8 +13430,8 @@
         {
           "mob": "a roaming shark",
           "drops": 1,
-          "corpses": 58,
-          "rate": 0.017241379310344827
+          "corpses": 61,
+          "rate": 0.01639344262295082
         }
       ],
       "prices": [],
@@ -13606,6 +13508,12 @@
           "rate": 0.2
         },
         {
+          "mob": "a corrupted hill giant",
+          "drops": 4,
+          "corpses": 42,
+          "rate": 0.09523809523809523
+        },
+        {
           "mob": "a visiting cultist",
           "drops": 1,
           "corpses": 12,
@@ -13622,8 +13530,8 @@
       "harvested": 0,
       "zones": [
         "Grimtide Sanctum",
-        "Glass Flats",
-        "Scarwood"
+        "Scarwood",
+        "Glass Flats"
       ]
     },
     {
@@ -13969,6 +13877,12 @@
       "name": "Tattered Cotton Gorget",
       "droppedBy": [
         {
+          "mob": "a corrupted hill giant",
+          "drops": 1,
+          "corpses": 42,
+          "rate": 0.023809523809523808
+        },
+        {
           "mob": "a poacher pathfinder",
           "drops": 1,
           "corpses": 128,
@@ -13984,7 +13898,8 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Keeper's Bight"
+        "Keeper's Bight",
+        "Scarwood"
       ]
     },
     {
@@ -14145,24 +14060,6 @@
       ]
     },
     {
-      "id": "tattered_hide_belt",
-      "gameId": "954e5561df06ba0e39c14b0f",
-      "name": "Tattered Hide Belt",
-      "droppedBy": [
-        {
-          "mob": "a sly farmhand",
-          "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Sungreet Strand"
-      ]
-    },
-    {
       "id": "tattered_hide_boots",
       "gameId": "12a0d9db275b9f4c3a7a8145",
       "name": "Tattered Hide Boots",
@@ -14188,8 +14085,8 @@
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [],
@@ -14204,16 +14101,16 @@
       "name": "Tattered Hide Cap",
       "droppedBy": [
         {
-          "mob": "a hired tracker",
-          "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
-        },
-        {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
+        },
+        {
+          "mob": "a hired tracker",
+          "drops": 1,
+          "corpses": 61,
+          "rate": 0.01639344262295082
         }
       ],
       "prices": [],
@@ -14230,26 +14127,26 @@
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
+          "corpses": 43,
+          "rate": 0.023255813953488372
         },
         {
           "mob": "a sly farmhand",
           "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
+          "corpses": 52,
+          "rate": 0.019230769230769232
         },
         {
           "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 61,
+          "rate": 0.01639344262295082
         },
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [],
@@ -14266,14 +14163,14 @@
         {
           "mob": "a corrupt clergyman",
           "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
+          "corpses": 43,
+          "rate": 0.023255813953488372
         },
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [],
@@ -14288,16 +14185,10 @@
       "name": "Tattered Hide Gorget",
       "droppedBy": [
         {
-          "mob": "a corrupt clergyman",
-          "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
-        },
-        {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -14316,43 +14207,12 @@
           "drops": 1,
           "corpses": 35,
           "rate": 0.02857142857142857
-        },
-        {
-          "mob": "a gruff farmhand",
-          "drops": 2,
-          "corpses": 87,
-          "rate": 0.022988505747126436
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
         "Vale of Zintar"
-      ]
-    },
-    {
-      "id": "tattered_hide_mask",
-      "gameId": "7e32ab4ce05324f1979d043c",
-      "name": "Tattered Hide Mask",
-      "droppedBy": [
-        {
-          "mob": "a gruff farmhand",
-          "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
-        },
-        {
-          "mob": "a henchman",
-          "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Sungreet Strand"
       ]
     },
     {
@@ -14363,8 +14223,8 @@
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [],
@@ -14654,12 +14514,19 @@
           "drops": 1,
           "corpses": 10,
           "rate": 0.1
+        },
+        {
+          "mob": "a corrupted hill giant",
+          "drops": 1,
+          "corpses": 42,
+          "rate": 0.023809523809523808
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Fallen Pass"
+        "Fallen Pass",
+        "Scarwood"
       ]
     },
     {
@@ -14868,12 +14735,19 @@
           "drops": 1,
           "corpses": 13,
           "rate": 0.07692307692307693
+        },
+        {
+          "mob": "a corrupted hill giant",
+          "drops": 1,
+          "corpses": 42,
+          "rate": 0.023809523809523808
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Grimtide Sanctum"
+        "Grimtide Sanctum",
+        "Scarwood"
       ]
     },
     {
@@ -14913,6 +14787,24 @@
       ]
     },
     {
+      "id": "tattered_padded_leather_mask",
+      "gameId": "ed2ed057b9d230365126b0cd",
+      "name": "Tattered Padded Leather Mask",
+      "droppedBy": [
+        {
+          "mob": "a corrupted hill giant",
+          "drops": 1,
+          "corpses": 42,
+          "rate": 0.023809523809523808
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Scarwood"
+      ]
+    },
+    {
       "id": "tattered_rawhide_cloak",
       "gameId": "fb0a6b915f808f08569451ad",
       "name": "Tattered Rawhide Cloak",
@@ -14938,8 +14830,8 @@
         {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
         }
       ],
       "prices": [],
@@ -14968,8 +14860,8 @@
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -14987,8 +14879,8 @@
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -15005,8 +14897,8 @@
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -15023,32 +14915,14 @@
         {
           "mob": "a bodyguard",
           "drops": 2,
-          "corpses": 106,
-          "rate": 0.018867924528301886
+          "corpses": 84,
+          "rate": 0.023809523809523808
         },
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Sungreet Strand"
-      ]
-    },
-    {
-      "id": "tattered_wool_gorget",
-      "gameId": "4145234441d5b70631d76695",
-      "name": "Tattered Wool Gorget",
-      "droppedBy": [
-        {
-          "mob": "a henchman",
-          "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [],
@@ -15065,8 +14939,8 @@
         {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
         }
       ],
       "prices": [],
@@ -15101,24 +14975,6 @@
       ]
     },
     {
-      "id": "tattered_wool_shirt",
-      "gameId": "1bb0c9f9653723e5c641ffa0",
-      "name": "Tattered Wool Shirt",
-      "droppedBy": [
-        {
-          "mob": "a corrupt clergyman",
-          "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
-        }
-      ],
-      "prices": [],
-      "harvested": 0,
-      "zones": [
-        "Sungreet Strand"
-      ]
-    },
-    {
       "id": "tattered_wool_tunic",
       "gameId": "7045637f1a31e8b52ea2c5e2",
       "name": "Tattered Wool Tunic",
@@ -15126,8 +14982,8 @@
         {
           "mob": "a sly farmhand",
           "drops": 1,
-          "corpses": 72,
-          "rate": 0.013888888888888888
+          "corpses": 52,
+          "rate": 0.019230769230769232
         },
         {
           "mob": "a poacher pathfinder",
@@ -15221,6 +15077,12 @@
           "rate": 0.06060606060606061
         },
         {
+          "mob": "a sly farmhand",
+          "drops": 3,
+          "corpses": 52,
+          "rate": 0.057692307692307696
+        },
+        {
           "mob": "a cultist lookout",
           "drops": 3,
           "corpses": 55,
@@ -15228,15 +15090,9 @@
         },
         {
           "mob": "a bodyguard",
-          "drops": 5,
-          "corpses": 106,
-          "rate": 0.04716981132075472
-        },
-        {
-          "mob": "a sly farmhand",
-          "drops": 3,
-          "corpses": 72,
-          "rate": 0.041666666666666664
+          "drops": 4,
+          "corpses": 84,
+          "rate": 0.047619047619047616
         },
         {
           "mob": "a poacher pathfinder",
@@ -15251,29 +15107,23 @@
           "rate": 0.025
         },
         {
-          "mob": "a corrupt clergyman",
-          "drops": 1,
-          "corpses": 57,
-          "rate": 0.017543859649122806
-        },
-        {
           "mob": "a gruff farmhand",
           "drops": 1,
-          "corpses": 87,
-          "rate": 0.011494252873563218
+          "corpses": 54,
+          "rate": 0.018518518518518517
         },
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
         "Keeper's Bight",
+        "Sungreet Strand",
         "Glass Flats",
         "Grimtide Sanctum",
         "Grain Cellar",
@@ -15330,14 +15180,14 @@
         {
           "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 61,
+          "rate": 0.01639344262295082
         },
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         },
         {
           "mob": "a poacher pathfinder",
@@ -15733,39 +15583,39 @@
         },
         {
           "mob": "a sly farmhand",
-          "drops": 21,
-          "corpses": 72,
-          "rate": 0.2916666666666667
-        },
-        {
-          "mob": "a henchman",
-          "drops": 22,
-          "corpses": 96,
-          "rate": 0.22916666666666666
+          "drops": 16,
+          "corpses": 52,
+          "rate": 0.3076923076923077
         },
         {
           "mob": "a corrupt clergyman",
-          "drops": 13,
-          "corpses": 57,
-          "rate": 0.22807017543859648
+          "drops": 11,
+          "corpses": 43,
+          "rate": 0.2558139534883721
         },
         {
-          "mob": "a bodyguard",
-          "drops": 24,
-          "corpses": 106,
-          "rate": 0.22641509433962265
+          "mob": "a henchman",
+          "drops": 19,
+          "corpses": 77,
+          "rate": 0.24675324675324675
         },
         {
           "mob": "a hired tracker",
+          "drops": 14,
+          "corpses": 61,
+          "rate": 0.22950819672131148
+        },
+        {
+          "mob": "a bodyguard",
           "drops": 18,
-          "corpses": 82,
-          "rate": 0.21951219512195122
+          "corpses": 84,
+          "rate": 0.21428571428571427
         },
         {
           "mob": "a gruff farmhand",
-          "drops": 19,
-          "corpses": 87,
-          "rate": 0.21839080459770116
+          "drops": 11,
+          "corpses": 54,
+          "rate": 0.2037037037037037
         },
         {
           "mob": "a Dustrend foot soldier",
@@ -15838,9 +15688,9 @@
       "droppedBy": [
         {
           "mob": "a hired tracker",
-          "drops": 2,
-          "corpses": 82,
-          "rate": 0.024390243902439025
+          "drops": 1,
+          "corpses": 61,
+          "rate": 0.01639344262295082
         }
       ],
       "prices": [],
@@ -15857,20 +15707,20 @@
         {
           "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 61,
+          "rate": 0.01639344262295082
         },
         {
           "mob": "a henchman",
           "drops": 1,
-          "corpses": 96,
-          "rate": 0.010416666666666666
+          "corpses": 77,
+          "rate": 0.012987012987012988
         },
         {
           "mob": "a bodyguard",
           "drops": 1,
-          "corpses": 106,
-          "rate": 0.009433962264150943
+          "corpses": 84,
+          "rate": 0.011904761904761904
         }
       ],
       "prices": [],
@@ -15887,8 +15737,8 @@
         {
           "mob": "a hired tracker",
           "drops": 1,
-          "corpses": 82,
-          "rate": 0.012195121951219513
+          "corpses": 61,
+          "rate": 0.01639344262295082
         }
       ],
       "prices": [],
@@ -16131,10 +15981,10 @@
     }
   ],
   "harvest": {
-    "Moonveil": 23,
-    "Coal": 1121,
-    "Platinum Ore": 175,
-    "Rigid Stone": 248,
+    "Moonveil": 25,
+    "Coal": 1137,
+    "Platinum Ore": 183,
+    "Rigid Stone": 255,
     "Ruby": 7,
     "Whispering Sage": 58,
     "Copper Ore": 130,
@@ -16147,7 +15997,7 @@
     "Sapphire": 6,
     "Jade": 7,
     "Emerald": 12,
-    "Cat's Eye Agate": 9,
+    "Cat's Eye Agate": 10,
     "Wood": 172,
     "Resin": 335,
     "Limestone": 479,
@@ -16196,62 +16046,62 @@
   "harvestNodes": [
     {
       "name": "Coal",
-      "pulls": 1296,
+      "pulls": 1320,
       "yields": [
         {
           "res": "Coal",
-          "count": 1121,
-          "rate": 0.8649691358024691
+          "count": 1137,
+          "rate": 0.8613636363636363
         },
         {
           "res": "Rigid Stone",
-          "count": 248,
-          "rate": 0.19135802469135801
+          "count": 255,
+          "rate": 0.19318181818181818
         },
         {
           "res": "Platinum Ore",
-          "count": 175,
-          "rate": 0.13503086419753085
+          "count": 183,
+          "rate": 0.13863636363636364
         },
         {
           "res": "Brilliant Crystallized Magic",
           "count": 17,
-          "rate": 0.013117283950617283
+          "rate": 0.012878787878787878
         },
         {
           "res": "Emerald",
           "count": 12,
-          "rate": 0.009259259259259259
+          "rate": 0.00909090909090909
+        },
+        {
+          "res": "Cat's Eye Agate",
+          "count": 10,
+          "rate": 0.007575757575757576
         },
         {
           "res": "Diamond",
           "count": 9,
-          "rate": 0.006944444444444444
+          "rate": 0.006818181818181818
         },
         {
           "res": "Peridot",
           "count": 9,
-          "rate": 0.006944444444444444
-        },
-        {
-          "res": "Cat's Eye Agate",
-          "count": 9,
-          "rate": 0.006944444444444444
+          "rate": 0.006818181818181818
         },
         {
           "res": "Ruby",
           "count": 7,
-          "rate": 0.005401234567901234
+          "rate": 0.005303030303030303
         },
         {
           "res": "Jade",
           "count": 7,
-          "rate": 0.005401234567901234
+          "rate": 0.005303030303030303
         },
         {
           "res": "Sapphire",
           "count": 6,
-          "rate": 0.004629629629629629
+          "rate": 0.004545454545454545
         }
       ],
       "zones": [
@@ -16823,6 +16673,20 @@
       ],
       "zones": [
         "Sungreet Strand"
+      ]
+    },
+    {
+      "name": "Herbs - Scarwood",
+      "pulls": 3,
+      "yields": [
+        {
+          "res": "Moonveil",
+          "count": 3,
+          "rate": 1
+        }
+      ],
+      "zones": [
+        "Scarwood"
       ]
     },
     {
