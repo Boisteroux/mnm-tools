@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:00:38.510Z",
+  "generatedAt": "2026-12-06T20:00:36.039Z",
   "items": {
     "Ancient Painted Urn": {
       "hasPage": true,
@@ -150040,9 +150040,44 @@
       "fromTrade": true
     },
     "Caravan Guard's Pauldrons": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_shoulders_metal_equipment_32362e",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 2.75,
+      "size": "SMALL",
+      "class": "CLR FTR INQ PAL SHD",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": 32,
+      "stats": {
+        "STR": 6,
+        "STA": 5
+      },
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Caves of Irem"
+      ],
+      "from": [
+        "Keeper of the Road"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/a/a8/Game_shoulders_metal_equipment_32362e.png/64px-Game_shoulders_metal_equipment_32362e.png"
     },
     "Dim Spectral Wisp": {
       "hasPage": false,
@@ -151978,9 +152013,47 @@
       "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/2/27/Itemicon0012AA.png/64px-Itemicon0012AA.png"
     },
     "Zarakh's Jointed Spine": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0185AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 11.25,
+      "size": "LARGE",
+      "class": "ELE ENC NEC WIZ",
+      "race": "ALL",
+      "flags": [
+        "MAGIC",
+        "UNIQUE"
+      ],
+      "handed": "Two Handed",
+      "ac": null,
+      "stats": {
+        "STA": 2,
+        "INT": 4
+      },
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {
+        "DR": 2
+      },
+      "instr": {},
+      "container": null,
+      "effect": {
+        "name": "Life Siphon",
+        "trigger": null,
+        "castTime": null,
+        "level": 40,
+        "detail": "Chance On Hit. Level: 40"
+      },
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/3/32/Itemicon0185AA.png/64px-Itemicon0185AA.png"
     },
     "Shorog War Coif": {
       "hasPage": true,
@@ -152476,9 +152549,42 @@
       "fromTrade": true
     },
     "Tormenter's Splashguard": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0012AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.25,
+      "size": "MEDIUM",
+      "class": "ELE ENC INQ NEC SHD SPB WIZ",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": 3,
+      "stats": {
+        "STA": 2,
+        "INT": 1
+      },
+      "hp": null,
+      "mana": 5,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "Blind Midden",
+        "Tormenter Tizzix"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/2/27/Itemicon0012AA.png/64px-Itemicon0012AA.png"
     },
     "Nightshade Rod": {
       "hasPage": false,
@@ -154819,9 +154925,33 @@
       "fromTrade": true
     },
     "Breaker's Broken Handle": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Custom BeatStick",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.1,
+      "size": "SMALL",
+      "class": null,
+      "race": null,
+      "flags": [],
+      "handed": null,
+      "ac": null,
+      "stats": {},
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/5/56/Custom_BeatStick.png/64px-Custom_BeatStick.png"
     },
     "Sageside Scribe's Signet": {
       "hasPage": false,
@@ -156306,9 +156436,36 @@
       "fromTrade": true
     },
     "Riverbend Scoundrel's Mask": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0011AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.25,
+      "size": "SMALL",
+      "class": "ARC BRD BST FTR INQ MNK PAL RNG ROG SHD SPB",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 3,
+      "stats": {
+        "STR": 1,
+        "STA": 2
+      },
+      "hp": null,
+      "mana": 5,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/e/ee/Itemicon0011AA.png/64px-Itemicon0011AA.png"
     },
     "Rebe Of The Veiled Doctrine": {
       "hasPage": false,
@@ -156336,9 +156493,42 @@
       "fromTrade": true
     },
     "Moist Membrane Cloak": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_cloak_cloth_equipment",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.25,
+      "size": "MEDIUM",
+      "class": "ALL",
+      "race": "ALL",
+      "flags": [
+        "MAGIC",
+        "UNIQUE"
+      ],
+      "handed": null,
+      "ac": 9,
+      "stats": {
+        "STA": 8,
+        "WIS": 7
+      },
+      "hp": 25,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "Baron Xio"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/6/64/Game_cloak_cloth_equipment.png/64px-Game_cloak_cloth_equipment.png"
     },
     "Mycelial Veil": {
       "hasPage": false,
@@ -157118,9 +157308,35 @@
       "fromTrade": true
     },
     "Vault Indexer's Effigy": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0235AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 3,
+      "size": "MEDIUM",
+      "class": "ELE ENC NEC WIZ",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": null,
+      "stats": {
+        "INT": 2
+      },
+      "hp": 5,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/5/5a/Itemicon0235AA.png/64px-Itemicon0235AA.png"
     },
     "Flexible": {
       "hasPage": false,
@@ -157444,9 +157660,33 @@
       "fromTrade": true
     },
     "Broken Mirror of the Dashing Detainee": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Custom PocketMirror",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.1,
+      "size": "SMALL",
+      "class": null,
+      "race": null,
+      "flags": [],
+      "handed": null,
+      "ac": null,
+      "stats": {},
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/a/a6/Custom_PocketMirror.png/64px-Custom_PocketMirror.png"
     },
     "Ley Lined A Carcanet": {
       "hasPage": false,
@@ -157907,9 +158147,42 @@
       "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/5/5f/Game_earring_hoop_ba695f.png/64px-Game_earring_hoop_ba695f.png"
     },
     "Rune-Etched Brain Guard": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0031AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 1.25,
+      "size": "SMALL",
+      "class": "ARC BRD BST CLR DRU FTR INQ MNK PAL RNG ROG SHD SHM SPB",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": 11,
+      "stats": {
+        "STR": 4,
+        "AGI": 2
+      },
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "Blind Midden",
+        "Willie the Watcher"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/f/fd/Itemicon0031AA.png/64px-Itemicon0031AA.png"
     },
     "Viper's Vambrace": {
       "hasPage": true,
@@ -159307,9 +159580,39 @@
       "fromTrade": true
     },
     "Dented Ba'Haara Guard Helm": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_helmet_metal_equipment_584246",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 1,
+      "size": "SMALL",
+      "class": "ALL",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 14,
+      "stats": {},
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Night Harbor"
+      ],
+      "from": [
+        "A harbor guard"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/4/4b/Game_helmet_metal_equipment_584246.png/64px-Game_helmet_metal_equipment_584246.png"
     },
     "Staff Of Crystallized Mycelium": {
       "hasPage": false,
@@ -159322,9 +159625,41 @@
       "fromTrade": true
     },
     "Grovemender's Boots": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_sandles_leather_equipment_171a0d",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 1.25,
+      "size": "MEDIUM",
+      "class": "CLR DRU SHM",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 7,
+      "stats": {
+        "WIS": 2
+      },
+      "hp": 10,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Evershade Weald"
+      ],
+      "from": [
+        "A Calafreyan soldier"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/c/c2/Game_sandles_leather_equipment_171a0d.png/64px-Game_sandles_leather_equipment_171a0d.png"
     },
     "Torn Myconid Gills": {
       "hasPage": false,
@@ -159342,9 +159677,37 @@
       "fromTrade": true
     },
     "Premium Magi's Totem": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0239AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 3,
+      "size": "MEDIUM",
+      "class": "ALL",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": null,
+      "stats": {
+        "INT": 9
+      },
+      "hp": null,
+      "mana": 25,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/7/7e/Itemicon0239AA.png/64px-Itemicon0239AA.png"
     },
     "Pestering Seale": {
       "hasPage": false,
@@ -159372,19 +159735,110 @@
       "fromTrade": true
     },
     "Grovetender's Mask": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_mask_bone_equipment_447230",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.25,
+      "size": "SMALL",
+      "class": "CLR DRU SHM",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 2,
+      "stats": {
+        "DEX": 2,
+        "WIS": 1
+      },
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Evershade Weald"
+      ],
+      "from": [
+        "An old elven skeleton"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/d/d6/Game_mask_bone_equipment_447230.png/64px-Game_mask_bone_equipment_447230.png"
     },
     "Grovetender's Gloves": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": null,
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 1,
+      "size": "SMALL",
+      "class": "CLR DRU SHM",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 5,
+      "stats": {
+        "WIS": 1
+      },
+      "hp": null,
+      "mana": 10,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Evershade Weald"
+      ],
+      "from": [
+        "A skeleton"
+      ]
     },
     "Grovetender's Ring": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_earring2_metal_gold_equipment_506224",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.1,
+      "size": "SMALL",
+      "class": "ALL",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 2,
+      "stats": {
+        "DEX": 2,
+        "WIS": 1
+      },
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/1/1e/Game_earring2_metal_gold_equipment_506224.png/64px-Game_earring2_metal_gold_equipment_506224.png"
     },
     "Flawless Pearl": {
       "hasPage": false,
@@ -159457,14 +159911,88 @@
       "fromTrade": true
     },
     "Verdant Bracer": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Custom_WristguardofWailing",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 1,
+      "size": "SMALL",
+      "class": "ARC BRD BST DRU FTR MNK RNG ROG SHM",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": 18,
+      "stats": {
+        "STA": 2,
+        "DEX": 3,
+        "WIS": 8
+      },
+      "hp": 5,
+      "mana": 5,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Rothold"
+      ],
+      "from": [
+        "Barkmother Aelindra"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/2/2b/Custom_WristguardofWailing.png/64px-Custom_WristguardofWailing.png"
     },
     "Serpentscale Belt": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_belt_leather_equipment_4b3e2a",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.25,
+      "size": "SMALL",
+      "class": "ARC BRD BST DRU MNK SPB",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": 10,
+      "stats": {
+        "AGI": 4,
+        "DEX": 5
+      },
+      "hp": 20,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {
+        "PR": 3,
+        "DR": 3
+      },
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Grimtide Sanctum"
+      ],
+      "from": [
+        "Venomfang"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/7/70/Game_belt_leather_equipment_4b3e2a.png/64px-Game_belt_leather_equipment_4b3e2a.png"
     },
     "Temple Cenobite's Buckler": {
       "hasPage": false,
@@ -159472,6 +160000,83 @@
       "fromTrade": true
     },
     "Yard Footman's Band": {
+      "hasPage": true,
+      "wikiOnly": true,
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_earring2_metal_gold_equipment_854434",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.1,
+      "size": "SMALL",
+      "class": "ALL",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 3,
+      "stats": {
+        "STR": 1
+      },
+      "hp": 15,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "A Deepgulp berserker",
+        "Ail'Vorith"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/7/77/Game_earring2_metal_gold_equipment_854434.png/64px-Game_earring2_metal_gold_equipment_854434.png"
+    },
+    "Grovetender's Leggings": {
+      "hasPage": true,
+      "wikiOnly": true,
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_pants_cloth2_equipment_232815",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 2,
+      "size": "MEDIUM",
+      "class": "CLR DRU SHM",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 6,
+      "stats": {
+        "WIS": 2
+      },
+      "hp": 5,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Evershade Weald"
+      ],
+      "from": [
+        "A skeleton"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/e/e6/Game_pants_cloth2_equipment_232815.png/64px-Game_pants_cloth2_equipment_232815.png"
+    },
+    "Wile Bastard Sword": {
+      "hasPage": false,
+      "wikiOnly": true,
+      "fromTrade": true
+    },
+    "Vellumerack Tunic": {
       "hasPage": false,
       "wikiOnly": true,
       "fromTrade": true
