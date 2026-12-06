@@ -1,0 +1,693 @@
+{
+ "v": 1,
+ "id": "local-example",
+ "title": "Example: Crypt Warden — 2-group strat",
+ "encounter": {
+  "id": "custom-crypt-warden",
+  "name": "Crypt Warden (example)",
+  "zone": "",
+  "type": "group",
+  "custom": true,
+  "groups": {
+   "min": 1,
+   "recommended": 2,
+   "max": 3
+  },
+  "requires": [
+   {
+    "class": "inquisitor",
+    "count": 1,
+    "why": "Picks up the Shade"
+   },
+   {
+    "role": "healer",
+    "count": 2,
+    "why": "Heavy raid damage after the breath"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "breath",
+    "name": "Grave Breath",
+    "desc": "Frontal cone. Everyone not tanking moves behind the Warden.",
+    "cooldown": "~40s"
+   },
+   {
+    "id": "shade",
+    "name": "Summon Shade",
+    "desc": "An add spawns at the east door.",
+    "cooldown": "~60s"
+   }
+  ],
+  "arenas": [],
+  "notes": "A made-up fight that shows what a plan can hold. Not a real Monsters & Memories boss."
+ },
+ "arena": {
+  "kind": "shape",
+  "shape": "circle",
+  "points": null,
+  "w": 1000,
+  "h": 1000
+ },
+ "overview": "## Setup\n- **Group 1** (gold) is the main group; its Inquisitor tanks.\n- **Group 2** (teal) holds south-west and takes the Shade.\n\n## Grave Breath\nThe Warden turns and breathes down a **cone**. Melee stays **behind** him; casters spread to the marks.\n\n## Loot\nRoll on the drop after the fight; no reserves.",
+ "roster": {
+  "groups": [
+   {
+    "id": "g1",
+    "name": "Group 1",
+    "short": "G1",
+    "color": "#f59e0b",
+    "slots": [
+     {
+      "id": "p1",
+      "role": "tank",
+      "class": "inquisitor",
+      "name": "Tank A"
+     },
+     {
+      "id": "p2",
+      "role": "healer",
+      "class": "cleric",
+      "name": null
+     },
+     {
+      "id": "p3",
+      "role": "support",
+      "class": "enchanter",
+      "name": null
+     },
+     {
+      "id": "p4",
+      "role": "dps",
+      "class": "wizard",
+      "name": null
+     },
+     {
+      "id": "p5",
+      "role": "dps",
+      "class": "rogue",
+      "name": null
+     },
+     {
+      "id": "p6",
+      "role": "dps",
+      "class": null,
+      "name": null
+     }
+    ]
+   },
+   {
+    "id": "g2",
+    "name": "Group 2",
+    "short": "G2",
+    "color": "#06b6d4",
+    "slots": [
+     {
+      "id": "p7",
+      "role": "tank",
+      "class": "paladin",
+      "name": null
+     },
+     {
+      "id": "p8",
+      "role": "healer",
+      "class": "druid",
+      "name": null
+     },
+     {
+      "id": "p9",
+      "role": "support",
+      "class": "bard",
+      "name": null
+     },
+     {
+      "id": "p10",
+      "role": "dps",
+      "class": "archer",
+      "name": null
+     },
+     {
+      "id": "p11",
+      "role": "dps",
+      "class": null,
+      "name": null
+     },
+     {
+      "id": "p12",
+      "role": "dps",
+      "class": null,
+      "name": null
+     }
+    ]
+   }
+  ]
+ },
+ "objects": [
+  {
+   "id": "p1",
+   "kind": "player"
+  },
+  {
+   "id": "p2",
+   "kind": "player"
+  },
+  {
+   "id": "p3",
+   "kind": "player"
+  },
+  {
+   "id": "p4",
+   "kind": "player"
+  },
+  {
+   "id": "p5",
+   "kind": "player"
+  },
+  {
+   "id": "p6",
+   "kind": "player"
+  },
+  {
+   "id": "p7",
+   "kind": "player"
+  },
+  {
+   "id": "p8",
+   "kind": "player"
+  },
+  {
+   "id": "p9",
+   "kind": "player"
+  },
+  {
+   "id": "p10",
+   "kind": "player"
+  },
+  {
+   "id": "p11",
+   "kind": "player"
+  },
+  {
+   "id": "p12",
+   "kind": "player"
+  },
+  {
+   "id": "g1",
+   "kind": "group"
+  },
+  {
+   "id": "g2",
+   "kind": "group"
+  },
+  {
+   "id": "boss",
+   "kind": "boss",
+   "label": "Crypt Warden"
+  },
+  {
+   "id": "a1",
+   "kind": "add",
+   "label": "Shade"
+  },
+  {
+   "id": "z1",
+   "kind": "zone",
+   "shape": "circle",
+   "color": "#a855f7",
+   "opacity": 0.25,
+   "label": "Aura"
+  },
+  {
+   "id": "z2",
+   "kind": "zone",
+   "shape": "cone",
+   "arc": 70,
+   "color": "#ef4444",
+   "opacity": 0.4,
+   "label": "Grave Breath"
+  },
+  {
+   "id": "r1",
+   "kind": "arrow",
+   "color": "#facc15",
+   "width": 6
+  },
+  {
+   "id": "r2",
+   "kind": "arrow",
+   "color": "#f472b6",
+   "width": 6,
+   "dash": true
+  },
+  {
+   "id": "r3",
+   "kind": "arrow",
+   "color": "#facc15",
+   "width": 6
+  },
+  {
+   "id": "r4",
+   "kind": "arrow",
+   "color": "#facc15",
+   "width": 6
+  },
+  {
+   "id": "m1",
+   "kind": "marker",
+   "icon": "1",
+   "color": "#facc15"
+  },
+  {
+   "id": "m2",
+   "kind": "marker",
+   "icon": "2",
+   "color": "#38bdf8"
+  },
+  {
+   "id": "t1",
+   "kind": "text",
+   "text": "Repeat until dead",
+   "size": 34,
+   "color": "#ffffff"
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "title": "Set up",
+   "trigger": {
+    "type": "start",
+    "value": null
+   },
+   "notes": "Both groups wait at the south entrance. Buffs up.",
+   "duration": 1.5,
+   "state": {
+    "p1": {
+     "x": 555,
+     "y": 820
+    },
+    "p2": {
+     "x": 528,
+     "y": 868
+    },
+    "p3": {
+     "x": 473,
+     "y": 868
+    },
+    "p4": {
+     "x": 445,
+     "y": 820
+    },
+    "p5": {
+     "x": 473,
+     "y": 772
+    },
+    "p6": {
+     "x": 528,
+     "y": 772
+    },
+    "p7": {
+     "x": 355,
+     "y": 800
+    },
+    "p8": {
+     "x": 328,
+     "y": 848
+    },
+    "p9": {
+     "x": 273,
+     "y": 848
+    },
+    "p10": {
+     "x": 245,
+     "y": 800
+    },
+    "p11": {
+     "x": 273,
+     "y": 752
+    },
+    "p12": {
+     "x": 328,
+     "y": 752
+    },
+    "boss": {
+     "x": 500,
+     "y": 430
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "title": "Pull",
+   "trigger": {
+    "type": "manual",
+    "value": null
+   },
+   "notes": "**Tank A** runs in and pulls. Group 2 tank stands by.",
+   "duration": 2,
+   "state": {
+    "p1": {
+     "x": 500,
+     "y": 500
+    },
+    "p2": {
+     "x": 528,
+     "y": 868
+    },
+    "p3": {
+     "x": 473,
+     "y": 868
+    },
+    "p4": {
+     "x": 445,
+     "y": 820
+    },
+    "p5": {
+     "x": 473,
+     "y": 772
+    },
+    "p6": {
+     "x": 528,
+     "y": 772
+    },
+    "p7": {
+     "x": 430,
+     "y": 470
+    },
+    "p8": {
+     "x": 328,
+     "y": 848
+    },
+    "p9": {
+     "x": 273,
+     "y": 848
+    },
+    "p10": {
+     "x": 245,
+     "y": 800
+    },
+    "p11": {
+     "x": 273,
+     "y": 752
+    },
+    "p12": {
+     "x": 328,
+     "y": 752
+    },
+    "boss": {
+     "x": 500,
+     "y": 430
+    },
+    "r1": {
+     "points": [
+      [
+       500,
+       780
+      ],
+      [
+       500,
+       520
+      ]
+     ]
+    },
+    "z1": {
+     "x": 500,
+     "y": 430,
+     "r": 150
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "title": "Shade spawns",
+   "trigger": {
+    "type": "ability",
+    "value": "shade"
+   },
+   "notes": "Group 2 tank picks up the **Shade** at the east door. Everyone else stays on the Warden.",
+   "duration": 2,
+   "state": {
+    "p2": {
+     "x": 540,
+     "y": 560
+    },
+    "p3": {
+     "x": 492,
+     "y": 627
+    },
+    "p4": {
+     "x": 413,
+     "y": 601
+    },
+    "p5": {
+     "x": 413,
+     "y": 519
+    },
+    "p6": {
+     "x": 492,
+     "y": 493
+    },
+    "p8": {
+     "x": 400,
+     "y": 560
+    },
+    "p9": {
+     "x": 352,
+     "y": 627
+    },
+    "p10": {
+     "x": 273,
+     "y": 601
+    },
+    "p11": {
+     "x": 273,
+     "y": 519
+    },
+    "p12": {
+     "x": 352,
+     "y": 493
+    },
+    "p1": {
+     "x": 500,
+     "y": 480
+    },
+    "p7": {
+     "x": 440,
+     "y": 470
+    },
+    "boss": {
+     "x": 500,
+     "y": 410
+    },
+    "z1": {
+     "x": 500,
+     "y": 410,
+     "r": 150
+    },
+    "z2": {
+     "x": 500,
+     "y": 410,
+     "r": 340,
+     "rot": -90
+    },
+    "a1": {
+     "x": 760,
+     "y": 300
+    },
+    "r2": {
+     "points": [
+      [
+       760,
+       300
+      ],
+      [
+       600,
+       420
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "title": "Breath",
+   "trigger": {
+    "type": "ability",
+    "value": "breath"
+   },
+   "section": "Grave Breath",
+   "notes": "",
+   "duration": 1.5,
+   "state": {
+    "p2": {
+     "x": 560,
+     "y": 850
+    },
+    "p3": {
+     "x": 519,
+     "y": 907
+    },
+    "p4": {
+     "x": 451,
+     "y": 885
+    },
+    "p5": {
+     "x": 451,
+     "y": 815
+    },
+    "p6": {
+     "x": 519,
+     "y": 793
+    },
+    "p8": {
+     "x": 280,
+     "y": 700
+    },
+    "p9": {
+     "x": 239,
+     "y": 757
+    },
+    "p10": {
+     "x": 171,
+     "y": 735
+    },
+    "p11": {
+     "x": 171,
+     "y": 665
+    },
+    "p12": {
+     "x": 239,
+     "y": 643
+    },
+    "p1": {
+     "x": 500,
+     "y": 470
+    },
+    "p7": {
+     "x": 440,
+     "y": 460
+    },
+    "boss": {
+     "x": 500,
+     "y": 410
+    },
+    "z2": {
+     "x": 500,
+     "y": 410,
+     "r": 340,
+     "rot": 90
+    },
+    "m1": {
+     "x": 500,
+     "y": 880
+    },
+    "m2": {
+     "x": 220,
+     "y": 700
+    },
+    "r3": {
+     "points": [
+      [
+       470,
+       570
+      ],
+      [
+       500,
+       800
+      ]
+     ]
+    },
+    "r4": {
+     "points": [
+      [
+       330,
+       580
+      ],
+      [
+       230,
+       670
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "title": "Burn",
+   "trigger": {
+    "type": "hp",
+    "value": "30"
+   },
+   "notes": "Stack back up and burn. At 30% the breath comes faster.",
+   "duration": 2,
+   "state": {
+    "p2": {
+     "x": 550,
+     "y": 580
+    },
+    "p3": {
+     "x": 502,
+     "y": 647
+    },
+    "p4": {
+     "x": 423,
+     "y": 621
+    },
+    "p5": {
+     "x": 423,
+     "y": 539
+    },
+    "p6": {
+     "x": 502,
+     "y": 513
+    },
+    "p8": {
+     "x": 410,
+     "y": 560
+    },
+    "p9": {
+     "x": 362,
+     "y": 627
+    },
+    "p10": {
+     "x": 283,
+     "y": 601
+    },
+    "p11": {
+     "x": 283,
+     "y": 519
+    },
+    "p12": {
+     "x": 362,
+     "y": 493
+    },
+    "p1": {
+     "x": 500,
+     "y": 480
+    },
+    "p7": {
+     "x": 440,
+     "y": 470
+    },
+    "boss": {
+     "x": 500,
+     "y": 410
+    },
+    "z1": {
+     "x": 500,
+     "y": 410,
+     "r": 150
+    },
+    "t1": {
+     "x": 500,
+     "y": 150
+    }
+   }
+  }
+ ],
+ "caption": {
+  "x": 0.02,
+  "y": 0.03,
+  "collapsed": false
+ }
+}

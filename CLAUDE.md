@@ -38,6 +38,10 @@ subsystems live in this one repo:
   (`AUC_SERVER` in app.js / `PANELS` in capture-auctions.js + ci-stream-test.js, currently Trem — a list of crops, one per known stream layout);
   `auctions-beta.json` is the per-item beta reference price. Raw beta data is kept in
   `archive/beta-2026/` (not deployed).
+- `mnmdb/mnm-raid/` — the **Raid Planner** (`#/raid`, spec in `docs/mnm-raid-spec.md`).
+  Its own `mnm-raid.js` + `mnm-raid.css`, loaded on demand by `openRaid()` in app.js; keep
+  the editor out of app.js. Phase 1 stores plans in localStorage only. Test with
+  `node scripts/test-mnm-raid.js` while the site is served on :5601 (needs Playwright).
 - `tracker/parse-auctions.js`, `publish-auctions.js`, `capture-auctions.js` — the
   auction pipeline. `tracker/ledger-parser.js` decodes the game's local Ledger logs.
 - `api/src/index.js` — the Worker. `api/wrangler.toml` — its config/bindings.
@@ -56,6 +60,9 @@ subsystems live in this one repo:
   comments explaining *why*; keep that style. No framework, no build tooling.
 - **Data files are generated** — fix the generator in `tracker/`, don't hand-edit the
   JSON in `mnmdb/`.
+  **Exception:** `mnmdb/mnm-raid/encounters.json` and `classes.json` are hand-authored:
+  encounters are entered by hand as fights are released. Plans keep a snapshot of their
+  encounter, so editing an entry never breaks saved plans.
 - **This repo is public.** Don't commit secrets, personal data, or private context.
 
 ## Continuity (returning Claude sessions)

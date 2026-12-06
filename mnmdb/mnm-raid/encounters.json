@@ -1,0 +1,27 @@
+{
+ "_note": "Hand-authored, one entry per fight as they are released (an explicit exception to the generated-data rule; see CLAUDE.md). Plans store a snapshot, so editing an entry never breaks saved plans.",
+ "encounters": [
+  {
+   "id": "bone-construct",
+   "name": "Bone Construct",
+   "zone": "Tomb of the Last Wyrmsbane",
+   "type": "group",
+   "groups": {
+    "min": 1,
+    "recommended": 2,
+    "max": null
+   },
+   "requires": [],
+   "abilities": [],
+   "arenas": [
+    {
+     "id": "main",
+     "label": "Tomb of the Last Wyrmsbane (whole map; crop to the room once known)",
+     "image": "maps/tomb_of_the_last_wyrmsbane.avif",
+     "crop": null
+    }
+   ],
+   "notes": "Abilities and requirements still to be added."
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "_note": "Hand-authored (see CLAUDE.md): roles, classes and quick-fill presets for mnm-raid. Icons are original glyphs drawn for this tool, not game art.",
+ "roles": [
+  {
+   "id": "tank",
+   "label": "Tank",
+   "shape": "shield",
+   "color": "#3b82f6"
+  },
+  {
+   "id": "healer",
+   "label": "Healer",
+   "shape": "cross",
+   "color": "#22c55e"
+  },
+  {
+   "id": "support",
+   "label": "Support/CC",
+   "shape": "star",
+   "color": "#a855f7"
+  },
+  {
+   "id": "dps",
+   "label": "DPS",
+   "shape": "sword",
+   "color": "#ef4444"
+  }
+ ],
+ "classes": [
+  {
+   "id": "archer",
+   "label": "Archer",
+   "roles": [
+    "dps"
+   ],
+   "icon": "icons/archer.svg",
+   "color": "#a3e635"
+  },
+  {
+   "id": "bard",
+   "label": "Bard",
+   "roles": [
+    "support"
+   ],
+   "icon": "icons/bard.svg",
+   "color": "#db2777"
+  },
+  {
+   "id": "beastmaster",
+   "label": "Beastmaster",
+   "roles": [
+    "dps"
+   ],
+   "icon": "icons/beastmaster.svg",
+   "color": "#92400e"
+  },
+  {
+   "id": "cleric",
+   "label": "Cleric",
+   "roles": [
+    "healer"
+   ],
+   "icon": "icons/cleric.svg",
+   "color": "#f8fafc"
+  },
+  {
+   "id": "druid",
+   "label": "Druid",
+   "roles": [
+    "healer"
+   ],
+   "icon": "icons/druid.svg",
+   "color": "#65a30d"
+  },
+  {
+   "id": "elementalist",
+   "label": "Elementalist",
+   "roles": [
+    "dps"
+   ],
+   "icon": "icons/elementalist.svg",
+   "color": "#f97316"
+  },
+  {
+   "id": "enchanter",
+   "label": "Enchanter",
+   "roles": [
+    "support"
+   ],
+   "icon": "icons/enchanter.svg",
+   "color": "#c084fc"
+  },
+  {
+   "id": "fighter",
+   "label": "Fighter",
+   "roles": [
+    "tank"
+   ],
+   "icon": "icons/fighter.svg",
+   "color": "#b45309"
+  },
+  {
+   "id": "inquisitor",
+   "label": "Inquisitor",
+   "roles": [
+    "tank"
+   ],
+   "icon": "icons/inquisitor.svg",
+   "color": "#eab308"
+  },
+  {
+   "id": "monk",
+   "label": "Monk",
+   "roles": [
+    "dps"
+   ],
+   "icon": "icons/monk.svg",
+   "color": "#fbbf24"
+  },
+  {
+   "id": "necromancer",
+   "label": "Necromancer",
+   "roles": [
+    "dps"
+   ],
+   "icon": "icons/necromancer.svg",
+   "color": "#4c1d95"
+  },
+  {
+   "id": "paladin",
+   "label": "Paladin",
+   "roles": [
+    "tank"
+   ],
+   "icon": "icons/paladin.svg",
+   "color": "#fde68a"
+  },
+  {
+   "id": "ranger",
+   "label": "Ranger",
+   "roles": [
+    "dps"
+   ],
+   "icon": "icons/ranger.svg",
+   "color": "#15803d"
+  },
+  {
+   "id": "rogue",
+   "label": "Rogue",
+   "roles": [
+    "dps"
+   ],
+   "icon": "icons/rogue.svg",
+   "color": "#64748b"
+  },
+  {
+   "id": "shadow-knight",
+   "label": "Shadow Knight",
+   "roles": [
+    "tank"
+   ],
+   "icon": "icons/shadow-knight.svg",
+   "color": "#7c3aed"
+  },
+  {
+   "id": "shaman",
+   "label": "Shaman",
+   "roles": [
+    "healer"
+   ],
+   "icon": "icons/shaman.svg",
+   "color": "#0d9488"
+  },
+  {
+   "id": "spellblade",
+   "label": "Spellblade",
+   "roles": [
+    "dps"
+   ],
+   "icon": "icons/spellblade.svg",
+   "color": "#38bdf8"
+  },
+  {
+   "id": "wizard",
+   "label": "Wizard",
+   "roles": [
+    "dps"
+   ],
+   "icon": "icons/wizard.svg",
+   "color": "#2563eb"
+  }
+ ],
+ "presets": [
+  {
+   "id": "standard",
+   "label": "Standard group",
+   "slots": [
+    "tank",
+    "healer",
+    "support",
+    "dps",
+    "dps",
+    "dps"
+   ]
+  },
+  {
+   "id": "heavy-heal",
+   "label": "Heavy healing",
+   "slots": [
+    "tank",
+    "healer",
+    "healer",
+    "support",
+    "dps",
+    "dps"
+   ]
+  },
+  {
+   "id": "dps",
+   "label": "DPS group",
+   "slots": [
+    "dps",
+    "dps",
+    "dps",
+    "dps",
+    "dps",
+    "healer"
+   ]
+  }
+ ]
+}
