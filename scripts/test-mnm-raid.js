@@ -193,6 +193,12 @@ async function playAndMeasure(page) {
   await page.waitForFunction((id) => location.hash.endsWith('/edit') && !location.hash.includes(id), id); await page.waitForSelector('#rp-edit');
   ok(await page.locator('#rp-encname').textContent() === 'Bone Construct' && await page.locator('[data-act="group-add"]').isDisabled(), 'fight switcher starts a Bone Construct plan; + Add group is disabled at its cap');
   ok(await page.locator('.rp-chipadd').count() === 0, 'a full group (6) offers no + slot');
+  // A fight with a template (Nyxx) starts from it, not from a blank plan.
+  await page.click('[data-act="fights"]'); await page.click('[data-newfight="nyxx"]');
+  await page.waitForFunction(() => document.querySelector('#rp-encname') && document.querySelector('#rp-encname').textContent === 'Nyxx'); await page.waitForSelector('.rp-stab');
+  ok(await page.locator('.rp-stab').count() === 9 && !(await page.evaluate(() => location.hash)).includes('nyxx-template'), 'Nyxx starts from its template (9 steps) under a new id');
+  await page.click('[data-act="fights"]'); await page.click('[data-newfight="bone-construct"]');
+  await page.waitForFunction(() => document.querySelector('#rp-encname') && document.querySelector('#rp-encname').textContent === 'Bone Construct'); await page.waitForSelector('#rp-edit');
   const bc = (await page.evaluate(() => location.hash)).split('/')[2];
   await page.goto(BASE + '/#/raid'); await page.waitForSelector('#rp-edit');
   ok(await page.locator('#rp-encname').textContent() === 'Bone Construct' && await page.locator('#rp-exnote').count() === 0, 'returning to #/raid reopens your last plan (' + bc + ')');

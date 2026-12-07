@@ -67,6 +67,8 @@ subsystems live in this one repo:
   encounter, so editing an entry never breaks saved plans. A room image for a fight goes
   in `mnmdb/maps/` and is listed in the encounter's `arenas` with its pixel `width`/`height`
   (zone maps get theirs from `maps.json`).
+  An encounter may name a `template` (`examples/<id>.mnmraid.json`): New plan for that fight
+  then starts from it instead of a blank plan (Nyxx does: edit `scripts/gen-nyxx-template.js` and rerun it rather than hand-editing 30 tokens).
 - **This repo is public.** Don't commit secrets, personal data, or private context.
 
 ## Continuity (returning Claude sessions)
