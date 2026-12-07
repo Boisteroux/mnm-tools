@@ -117,9 +117,23 @@
      "desc": "Nyxx can’t drop below 5% while any ghost is still alive. Kill them all."
     }
    ],
-   "arenas": [],
+   "arenas": [
+    {
+     "id": "platform",
+     "label": "Nyxx’s platform",
+     "image": "maps/nyxx_platform.webp",
+     "width": 916,
+     "height": 784,
+     "crop": [
+      211,
+      83,
+      331,
+      534
+     ]
+    }
+   ],
    "template": "examples/nyxx.mnmraid.json",
-   "notes": "Kill order: Chaplain, Captain, Dala, Mala, Watchman, Nyxx. Arena not mapped yet; positions in the template are schematic."
+   "notes": "Kill order: Chaplain, Captain, Dala, Mala, Watchman, Nyxx. The whole fight is on the stone platform; the reds are kited on the sand west of it."
   }
  ]
 }
