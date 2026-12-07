@@ -13,7 +13,7 @@ const enc = {
     { id: 'manaheal', name: 'Mana heal', shape: 'circle', cooldown: '', desc: 'Nyxx heals himself with his mana. Drain or burn it so he can’t.' },
     { id: 'lock', name: 'Locked at 5%', shape: 'circle', cooldown: '', desc: 'Nyxx can’t drop below 5% while any ghost is still alive. Kill them all.' },
   ],
-  arenas: [{ id: 'platform', label: 'Nyxx’s platform', image: 'maps/nyxx_platform.webp', width: 916, height: 784, crop: [291, 83, 251, 534], scale: 2 }],
+  arenas: [{ id: 'platform', label: 'Nyxx’s platform', image: 'maps/nyxx_platform.webp', width: 1832, height: 1568, crop: [440, 112, 740, 1208], scale: 2 }],
   template: 'examples/nyxx.mnmraid.json',
   notes: 'Everything spawns at the start; kill order Chaplain, Captain, Dala Nar, Malen Kai, Watchman, Nyxx. The whole fight is on the stone platform: raid on the west half, reds kited along the east wall.',
 };
@@ -49,9 +49,14 @@ const objects = [
   { id: 't1', kind: 'text', text: 'Kill order:\nChaplain › Captain › Dala Nar › Malen Kai › Watchman › Nyxx', size: 26, color: '#facc15' },
   { id: 't2', kind: 'text', text: 'Both drakes dead: no new adds', size: 32, color: '#facc15' },
 ];
-// Layout below is written in 1000-unit map coordinates and multiplied by SC at the end (the map is
-// shown SC times bigger so the platform has room); clusters keep tokens 56 apart after scaling.
-const SC = 2, GAP = 56 / SC, X0 = 150; // X0: the sand strip west of the stone, cropped off
+// Layout below is written in layout units ("u", see K below) and converted to map units at the end (the map is
+// shown at scale 2 so the platform has room); clusters keep tokens 56 apart on the map.
+// Layout units ("u") are the first crop's: u = (px2 - 211) * 1.873 on the 2x image, i.e. source pixel
+// x = (u / 1.873 + 211) / 2, y = (u / 1.873 + 83) / 2. The arena is now the 4x redraw
+// (scripts/redraw-nyxx-platform.py) cropped to source px x 110-295, y 28-330 (rim and wall included
+// with a margin) at map scale 2: 2000 units over 302 source px.
+const K = 2000 / 302, toX = (u) => ((u / 1.873 + 211) / 2 - 110) * K, toY = (u) => ((u / 1.873 + 83) / 2 - 28) * K;
+const F = K / (2 * 1.873), GAP = 56 / F; // F: map units per layout unit; clusters stay 56 apart on the map
 // Places ids in rows of 3, GAP apart, centred on (cx, cy).
 function cluster(st, list, cx, cy, cols = 3) {
   list.forEach((id, k) => { const c = k % cols, r = Math.floor(k / cols), rows = Math.ceil(list.length / cols);
@@ -59,7 +64,7 @@ function cluster(st, list, cx, cy, cols = 3) {
   return st;
 }
 // The arena is the stone platform (maps/nyxx_platform.webp, cropped to the stone). Coordinates here
-// are 1000-unit map units before the X0 shift and SC scale: the stone is roughly x 175-575, y 55-955,
+// are layout units (see K): the stone is roughly x 175-575, y 55-955,
 // rounded on its west side, with a rock bulge on the east wall around y 300-450 (wall at x ~520).
 // Everything spawns at the start; the steps are the kill order, not phases. The raid holds the west
 // half: Nyxx middle west, Dala Nar northwest, Malen Kai southwest; the reds are kited up and down
@@ -73,17 +78,17 @@ const REST = (g) => ids(g).slice(1); // a group without its tank
 // Where things are held once pulled: the main tank keeps Nyxx and the adds still waiting their turn
 // together in the middle west; the current target stands just north of Nyxx.
 const HOLD = { boss: [255, 525], tank: [205, 490], target: [255, 455], wait: [[210, 420], [210, 570], [300, 585]] };
-const DALA = [265, 235], MALA = [265, 765];
+const DALA = [285, 250], MALA = [285, 750];
 // Reds kited in one loop up and down the east wall: south along the wall, north a little inside it.
 const kite = (st) => Object.assign(st, {
-  red1: { x: 500, y: 250 }, red2: { x: 470, y: 720 },
-  k1: { points: [[500, 170], [505, 300], [500, 460], [540, 620], [540, 830], [470, 840], [460, 600], [455, 380], [465, 180], [500, 170]] },
-  [P(3, 0)]: { x: 505, y: 320 }, [P(3, 2)]: { x: 455, y: 200 }, [P(3, 1)]: { x: 460, y: 650 }, [P(3, 3)]: { x: 530, y: 800 },
+  red1: { x: 505, y: 250 }, red2: { x: 490, y: 720 },
+  k1: { points: [[500, 170], [510, 300], [520, 460], [565, 620], [565, 830], [495, 840], [485, 600], [475, 380], [470, 180], [500, 170]] },
+  [P(3, 0)]: { x: 512, y: 320 }, [P(3, 2)]: { x: 470, y: 200 }, [P(3, 1)]: { x: 485, y: 650 }, [P(3, 3)]: { x: 560, y: 800 },
 });
 // Drake tanks sit on the outside (northwest / southwest corner) so each frontal points away from the raid.
 const drakes = (st, dala = true, mala = true) => {
-  if (dala) Object.assign(st, { dala: { x: DALA[0], y: DALA[1] }, [P(1, 0)]: { x: 230, y: 180 }, zfn: { x: DALA[0], y: DALA[1], r: 100, rot: -120 } }, cluster({}, REST(1), 330, 300));
-  if (mala) Object.assign(st, { mala: { x: MALA[0], y: MALA[1] }, [P(2, 0)]: { x: 230, y: 820 }, zfs: { x: MALA[0], y: MALA[1], r: 100, rot: 120 } }, cluster({}, REST(2), 330, 700));
+  if (dala) Object.assign(st, { dala: { x: DALA[0], y: DALA[1] }, [P(1, 0)]: { x: 255, y: 200 }, zfn: { x: DALA[0], y: DALA[1], r: 100, rot: -120 } }, cluster({}, REST(1), 345, 310));
+  if (mala) Object.assign(st, { mala: { x: MALA[0], y: MALA[1] }, [P(2, 0)]: { x: 255, y: 800 }, zfs: { x: MALA[0], y: MALA[1], r: 100, rot: 120 } }, cluster({}, REST(2), 345, 690));
   return st;
 };
 const shield = (st) => (st.boss ? Object.assign(st, { zsh: { x: st.boss.x, y: st.boss.y, r: 45 } }) : st);
@@ -128,14 +133,14 @@ step('s9', 'Ghosts at 5%', T('hp', '5'), 'At 5%', '', (() => {
   const st = free(hold({}, null, []));
   // Kiters bring the remaining reds off the wall to die on the raid.
   Object.assign(st, { red1: { x: 400, y: 400 }, red2: { x: 400, y: 640 }, [P(3, 0)]: { x: 440, y: 370 }, [P(3, 2)]: { x: 450, y: 420 }, [P(3, 1)]: { x: 440, y: 670 }, [P(3, 3)]: { x: 450, y: 620 },
-    k1: { points: [[500, 250], [420, 395]] }, k2: { points: [[470, 720], [420, 645]] }, mk: { x: 400, y: 360 } });
+    k1: { points: [[505, 250], [420, 395]] }, k2: { points: [[490, 720], [420, 645]] }, mk: { x: 400, y: 360 } });
   return st;
 })(), 1);
 
-// To map units: positions and zone sizes x SC.
+// To map units: positions through toX/toY, zone sizes x F.
 steps.forEach((st) => Object.values(st.state).forEach((v) => {
-  ['x', 'y', 'r'].forEach((k) => { if (v[k] != null) v[k] = Math.round((v[k] - (k === 'x' ? X0 : 0)) * SC); });
-  if (v.points) v.points = v.points.map((q) => [Math.round((q[0] - X0) * SC), Math.round(q[1] * SC)]);
+  if (v.x != null) v.x = Math.round(toX(v.x)); if (v.y != null) v.y = Math.round(toY(v.y)); if (v.r != null) v.r = Math.round(v.r * F);
+  if (v.points) v.points = v.points.map((q) => [Math.round(toX(q[0])), Math.round(toY(q[1]))]);
 }));
 const overview = [
   '## Setup',
@@ -176,7 +181,7 @@ const overview = [
 ].join('\n');
 
 const plan = { v: 1, id: 'nyxx-template', title: 'Nyxx: kill order and drakes (template)', encounter: enc,
-  arena: { kind: 'image', src: 'maps/nyxx_platform.webp', imgW: 916, imgH: 784, crop: [291, 83, 251, 534], w: 940, h: 2000, scale: 2 }, overview, roster: { groups }, objects, steps,
+  arena: { kind: 'image', src: 'maps/nyxx_platform.webp', imgW: 1832, imgH: 1568, crop: [440, 112, 740, 1208], w: 1225, h: 2000, scale: 2 }, overview, roster: { groups }, objects, steps,
   caption: { x: 0.02, y: 0.03, collapsed: true } };
 fs.writeFileSync(R + 'examples/nyxx.mnmraid.json', JSON.stringify(plan, null, 1) + '\n');
 console.log('ok', steps.length, 'steps');
