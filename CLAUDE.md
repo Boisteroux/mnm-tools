@@ -40,7 +40,9 @@ subsystems live in this one repo:
   `archive/beta-2026/` (not deployed).
 - `mnmdb/mnm-raid/` — the **Raid Planner** (`#/raid`, spec in `docs/mnm-raid-spec.md`).
   Its own `mnm-raid.js` + `mnm-raid.css`, loaded on demand by `openRaid()` in app.js; keep
-  the editor out of app.js. Phase 1 stores plans in localStorage only. Test with
+  the editor out of app.js. Phase 1 stores plans in localStorage only. `#/raid` opens your
+  last plan, or the read-only example (`mnm-raid/examples/gaduuz.mnmraid.json`) on a first visit.
+  Caps (6 per group; 5 groups unless a world boss) are in mnm-raid.js. Test with
   `node scripts/test-mnm-raid.js` while the site is served on :5601 (needs Playwright).
 - `tracker/parse-auctions.js`, `publish-auctions.js`, `capture-auctions.js` — the
   auction pipeline. `tracker/ledger-parser.js` decodes the game's local Ledger logs.

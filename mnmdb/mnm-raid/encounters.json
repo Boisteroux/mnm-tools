@@ -1,6 +1,39 @@
 {
- "_note": "Hand-authored, one entry per fight as they are released (an explicit exception to the generated-data rule; see CLAUDE.md). Plans store a snapshot, so editing an entry never breaks saved plans.",
+ "_note": "Hand-authored, one entry per fight as they are released (an explicit exception to the generated-data rule; see CLAUDE.md). Plans store a snapshot, so editing an entry never breaks saved plans. Caps: every group holds at most 6; any fight that is not a world boss allows at most 5 groups (30 people), lower if groups.max says so (enforced in mnm-raid.js).",
  "encounters": [
+  {
+   "id": "gaduuz",
+   "name": "Gaduuz",
+   "zone": "Glass Flats",
+   "type": "group",
+   "groups": {
+    "min": 1,
+    "recommended": 2,
+    "max": null
+   },
+   "requires": [],
+   "abilities": [],
+   "arenas": [
+    {
+     "id": "path",
+     "label": "Glass Flats: his route north and east of the salt flat",
+     "image": "maps/glass_flats.avif",
+     "crop": [
+      2099,
+      845,
+      1485,
+      1485
+     ]
+    },
+    {
+     "id": "zone",
+     "label": "Glass Flats (whole map)",
+     "image": "maps/glass_flats.avif",
+     "crop": null
+    }
+   ],
+   "notes": "Patrols east from the wizard portal, then south past the salt flat toward Sungreet Strand. Tank and spank: no mechanics to plan around."
+  },
   {
    "id": "bone-construct",
    "name": "Bone Construct",
@@ -8,8 +41,8 @@
    "type": "group",
    "groups": {
     "min": 1,
-    "recommended": 2,
-    "max": null
+    "recommended": 1,
+    "max": 1
    },
    "requires": [],
    "abilities": [],

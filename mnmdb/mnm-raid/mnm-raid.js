@@ -10,7 +10,12 @@ const U = 1000;          // arena units on the longer side, so positions never d
 const HOLD = 1.6;        // seconds playback rests on each step (÷ speed) so captions can be read
 const GRID = 25;
 const UNDO_MAX = 100;    // spec asks ≥50
-const LS_INDEX = 'mnmraid.index', LS_PLAN = 'mnmraid.plan.';
+const LS_INDEX = 'mnmraid.index', LS_PLAN = 'mnmraid.plan.', LS_LAST = 'mnmraid.last';
+const EXAMPLE_ID = 'example'; // the shipped example: never stored; the first change saves a copy
+// Hard caps: a group holds 6; a fight that isn't a world boss takes at most 5 groups (30 people),
+// or fewer when the encounter says so (Bone Construct: 1).
+const GROUP_SIZE = 6, MAX_GROUPS = 5;
+const groupCap = (enc) => { const hard = enc.type === 'world' ? Infinity : MAX_GROUPS, m = enc.groups && enc.groups.max; return m != null && m !== '' ? Math.min(+m, hard) : hard; };
 const GROUP_COLORS = ['#f59e0b', '#06b6d4', '#ec4899', '#84cc16', '#8b5cf6', '#f97316', '#14b8a6', '#e11d48', '#eab308', '#0ea5e9', '#d946ef', '#22c55e'];
 const MARKERS = ['skull', 'star', 'x', '1', '2', '3', '4', '5', '6', '7', '8'];
 const ZONE_SHAPES = [['circle', 'Circle'], ['cone', 'Cone'], ['line', 'Line'], ['rect', 'Rectangle']];
@@ -523,20 +528,33 @@ let ACTIVE = null; // { kind:'edit'|'view', teardown() }
 function teardown() { if (ACTIVE) { ACTIVE.teardown(); ACTIVE = null; } }
 const content = () => $('content');
 const toast = (msg) => { let t = $('rp-toast'); if (!t) { t = document.createElement('div'); t.id = 'rp-toast'; t.className = 'rp-toast'; document.body.appendChild(t); } t.textContent = msg; t.classList.add('on'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('on'), 2600); };
+const roleBall = (r, px) => '<i class="rp-ball" style="--rc:' + r.color + ';--gc:transparent;--sz:' + px + 'px">' + roleIcon(r, Math.round(px * 0.55)) + '</i>';
+const capText = (e) => { const c = groupCap(e); return c === Infinity ? 'World boss · no group limit' : c === 1 ? '1 group (' + GROUP_SIZE + ' people)' : 'Up to ' + c + ' groups (' + c * GROUP_SIZE + ' people)'; };
+// A fight's arena as a small cropped picture (CSS background), so fights are picked by look, not name alone.
+function encThumb(e, px) {
+  const a = (e.arenas || []).find((x) => IMGS[imgFile(x.image || '')]); if (!a) return '<i class="rp-ethumb rp-ethumb-none" style="--tp:' + px + 'px"></i>';
+  const z = IMGS[imgFile(a.image)], c = a.crop && a.crop[2] > 0 ? a.crop : [0, 0, z.width, z.height], k = px / Math.min(c[2], c[3]);
+  return '<i class="rp-ethumb" style="--tp:' + px + 'px;background-image:url(\'maps/' + esc(imgFile(a.image)) + '\');background-size:' + r1(z.width * k) + 'px ' + r1(z.height * k) + 'px;background-position:' + r1(-c[0] * k - (c[2] - Math.min(c[2], c[3])) * k / 2) + 'px ' + r1(-c[1] * k - (c[3] - Math.min(c[2], c[3])) * k / 2) + 'px"></i>';
+}
+const encCard = (e, on, attr) => '<button type="button" class="rp-encc' + (on ? ' on' : '') + '" ' + attr + '>' + encThumb(e, 52) + '<span><b>' + esc(e.name) + '</b><span>' + esc(e.zone) + '</span><span class="rp-capt">' + esc(capText(e)) + '</span></span></button>';
+function createPlan(enc, title, n, preset) {
+  const plan = newPlan(enc, title || enc.name + ' strat', clamp(n, 0, Math.min(40, groupCap(enc))), preset);
+  if (!store.put(plan)) { toast('Could not save: ' + (saveErr && saveErr.message)); return; }
+  location.hash = isPhone() ? '#/raid/' + plan.id : '#/raid/' + plan.id + '/edit';
+}
 
 function renderList() {
   const ix = store.index();
   content().innerHTML = '<div class="rp-page">' +
-    '<div class="crumb"><a href="#/">MnMdb</a> › raid planner</div><h1>Raid Planner</h1>' +
-    '<p class="sub">Draw boss strategies step by step: groups, positions, AoE zones and notes, then play them back. ' +
-    'Plans are saved <b>in this browser</b> for now. Export a plan to back it up or send the file to someone, who can import it.</p>' +
+    '<div class="crumb"><a href="#/">MnMdb</a> › <a href="#/raid">raid planner</a> › my plans</div><h1>My plans</h1>' +
+    '<p class="sub">Plans are saved <b>in this browser</b> for now. Export a plan to back it up or send the file to someone, who can import it.</p>' +
     '<div class="rp-actions"><a class="rp-btn rp-primary" href="#/raid/new">+ New plan</a>' +
     '<label class="rp-btn">Import .mnmraid.json<input type="file" id="rp-import" accept=".json,application/json" hidden></label>' +
-    '<button type="button" class="rp-btn" id="rp-example">Load example plan</button></div>' +
+    '<a class="rp-btn" href="#/raid/' + EXAMPLE_ID + '">Open the example</a></div>' +
     (ix.length ? '<table class="rp-list"><thead><tr><th>Plan</th><th>Encounter</th><th>Groups</th><th>Steps</th><th>Updated</th><th></th></tr></thead><tbody>' +
       ix.map((p) => '<tr><td><a href="#/raid/' + esc(p.id) + '">' + esc(p.title) + '</a></td><td>' + esc(p.enc || '') + '</td><td>' + (p.groups || 0) + '</td><td>' + (p.steps || 0) + '</td><td>' + new Date(p.updated).toLocaleString() + '</td>' +
         '<td class="rp-rowact"><a href="#/raid/' + esc(p.id) + '/edit">Edit</a> <button type="button" data-x="export" data-id="' + esc(p.id) + '">Export</button> <button type="button" data-x="dup" data-id="' + esc(p.id) + '">Copy</button> <button type="button" data-x="del" data-id="' + esc(p.id) + '">Delete</button></td></tr>').join('') +
-      '</tbody></table>' : '<p class="rp-empty">No plans yet. Start a new one, or load the example to see how it works.</p>') +
+      '</tbody></table>' : '<p class="rp-empty">No plans yet. Start a new one, or open the example and change anything to make it yours.</p>') +
     '</div>';
   $('rp-import').addEventListener('change', async (e) => {
     const f = e.target.files[0]; if (!f) return;
@@ -546,62 +564,68 @@ function renderList() {
       if (!store.put(plan)) throw saveErr; toast('Imported as a new plan'); location.hash = '#/raid/' + plan.id;
     } catch (err) { toast('Import failed: ' + err.message); }
   });
-  $('rp-example').addEventListener('click', async () => {
-    try { const plan = normalize(await getJSON(BASE + 'examples/custom-example.mnmraid.json')); plan.id = 'local-' + uid(); store.put(plan); location.hash = '#/raid/' + plan.id; }
-    catch (err) { toast('Could not load the example: ' + err.message); }
-  });
   content().querySelector('.rp-page').addEventListener('click', (e) => {
     const b = e.target.closest('[data-x]'); if (!b) return;
     const p = store.get(b.dataset.id); if (!p) return;
     if (b.dataset.x === 'export') download(p);
     if (b.dataset.x === 'dup') { p.id = 'local-' + uid(); p.title += ' (copy)'; store.put(p); renderList(); }
-    if (b.dataset.x === 'del' && confirm('Delete "' + p.title + '" from this browser? Export it first if you want to keep it.')) { store.del(p.id); renderList(); }
+    if (b.dataset.x === 'del' && confirm('Delete "' + p.title + '" from this browser? Export it first if you want to keep it.')) { store.del(p.id); if (localStorage.getItem(LS_LAST) === p.id) localStorage.removeItem(LS_LAST); renderList(); }
   });
 }
 
 function renderNew() {
   const zones = [...new Set(MAPZ.map((z) => z.name))].sort();
-  let pick = ENC[0] ? ENC[0].id : 'custom';
+  let pick = ENC[0] ? ENC[0].id : 'custom', n = ENC[0] ? ENC[0].groups.recommended || 1 : 1, preset = 'standard', touched = false;
   content().innerHTML = '<div class="rp-page rp-new">' +
     '<div class="crumb"><a href="#/">MnMdb</a> › <a href="#/raid">raid planner</a> › new</div><h1>New plan</h1>' +
-    '<h3>1. Encounter</h3><input type="search" id="rp-encq" placeholder="Search by boss or zone…" autocomplete="off"><div class="rp-enclist" id="rp-enclist"></div>' +
+    '<h3>1. Fight</h3><input type="search" id="rp-encq" placeholder="Search by boss or zone…" autocomplete="off"><div class="rp-enclist" id="rp-enclist"></div>' +
     '<div id="rp-custom" class="rp-custom" hidden>' +
       '<label class="rp-f"><span>Boss / encounter name</span><input id="rp-cname" placeholder="e.g. The Drowned King"></label>' +
       '<label class="rp-f"><span>Zone</span><input id="rp-czone" list="rp-zones" placeholder="Pick a zone (uses its map)"><datalist id="rp-zones">' + zones.map((z) => '<option value="' + esc(z) + '">').join('') + '</datalist></label>' +
-      '<label class="rp-f"><span>Type</span><select id="rp-ctype"><option value="group">Group</option><option value="raid">Raid</option><option value="world">World boss</option></select></label></div>' +
-    '<h3>2. Plan</h3><label class="rp-f"><span>Title</span><input id="rp-ntitle"></label>' +
-    '<div class="rp-row"><label class="rp-f"><span>Groups</span><input id="rp-ngroups" type="number" min="0" max="40" value="2"></label>' +
-    '<label class="rp-f"><span>Fill each group with</span><select id="rp-npreset">' + CL.presets.map((p) => '<option value="' + esc(p.id) + '">' + esc(p.label) + ' (' + p.slots.length + ')</option>').join('') + '<option value="">Empty</option></select></label></div>' +
+      '<div class="rp-seg" id="rp-ctype">' + [['group', 'Group'], ['raid', 'Raid'], ['world', 'World boss']].map(([v, t], i) => '<button type="button" data-ct="' + v + '"' + (i ? '' : ' class="on"') + '>' + t + '</button>').join('') + '</div></div>' +
+    '<h3>2. Groups</h3><div class="rp-stepper"><button type="button" data-n="-1" aria-label="Fewer groups">−</button><b id="rp-ngroups"></b><button type="button" data-n="1" aria-label="More groups">+</button><span class="rp-muted" id="rp-ncap"></span></div>' +
+    '<h3>3. Fill each group with</h3><div class="rp-presets" id="rp-presets"></div>' +
+    '<h3>4. Title</h3><input id="rp-ntitle" class="rp-ntitle">' +
     '<p class="rp-warn" id="rp-nwarn"></p><button type="button" class="rp-btn rp-primary" id="rp-create">Create plan</button></div>';
-  const list = () => {
+  let ctype = 'group';
+  const enc = () => ENC.find((x) => x.id === pick) || { type: ctype, groups: { min: 1, recommended: 1, max: null } };
+  const draw = () => {
     const q = $('rp-encq').value.trim().toLowerCase();
-    const hits = ENC.filter((e) => !q || (e.name + ' ' + e.zone).toLowerCase().includes(q));
-    $('rp-enclist').innerHTML = hits.map((e) => '<button type="button" class="rp-encc' + (pick === e.id ? ' on' : '') + '" data-enc="' + esc(e.id) + '"><b>' + esc(e.name) + '</b><span>' + esc(e.zone) + ' · ' + esc(e.type) + '</span></button>').join('') +
-      '<button type="button" class="rp-encc' + (pick === 'custom' ? ' on' : '') + '" data-enc="custom"><b>Custom encounter…</b><span>Plan a fight that isn’t listed yet</span></button>';
+    $('rp-enclist').innerHTML = ENC.filter((e) => !q || (e.name + ' ' + e.zone).toLowerCase().includes(q)).map((e) => encCard(e, pick === e.id, 'data-enc="' + esc(e.id) + '"')).join('') +
+      '<button type="button" class="rp-encc' + (pick === 'custom' ? ' on' : '') + '" data-enc="custom"><i class="rp-ethumb rp-ethumb-none" style="--tp:52px">+</i><span><b>Custom fight…</b><span>One that isn’t listed yet</span></span></button>';
     $('rp-custom').hidden = pick !== 'custom';
-    const e = ENC.find((x) => x.id === pick);
-    if (e && !$('rp-ntitle').dataset.touched) { $('rp-ntitle').value = e.name + ' strat'; $('rp-ngroups').value = e.groups.recommended || 1; }
-    warn();
+    const e = enc(), cap = Math.min(40, groupCap(e));
+    n = clamp(n, 1, cap);
+    $('rp-ngroups').textContent = n;
+    $('rp-ncap').textContent = capText(e);
+    content().querySelector('[data-n="-1"]').disabled = n <= 1; content().querySelector('[data-n="1"]').disabled = n >= cap;
+    $('rp-presets').innerHTML = CL.presets.map((p) => '<button type="button" class="rp-preset' + (preset === p.id ? ' on' : '') + '" data-p="' + esc(p.id) + '"><span class="rp-mini">' + p.slots.map((r) => roleBall(ROLE[r] || ROLE.dps, 24)).join('') + '</span><b>' + esc(p.label) + '</b></button>').join('') +
+      '<button type="button" class="rp-preset' + (preset === '' ? ' on' : '') + '" data-p=""><span class="rp-mini rp-muted">no slots</span><b>Empty</b></button>';
+    const g = e.groups; $('rp-nwarn').textContent = g && n < (g.min || 0) ? 'Below the minimum of ' + g.min + ' groups for this fight.' : '';
   };
-  const warn = () => {
-    const e = ENC.find((x) => x.id === pick), n = +$('rp-ngroups').value, g = e ? e.groups : null;
-    $('rp-nwarn').textContent = g && n < g.min ? 'Below the minimum of ' + g.min + ' groups for this fight.' : g && g.max != null && n > g.max ? 'Above the maximum of ' + g.max + ' groups.' : '';
+  const pickEnc = (id) => {
+    pick = id; const e = ENC.find((x) => x.id === id);
+    if (e && !touched) { $('rp-ntitle').value = e.name + ' strat'; n = e.groups.recommended || 1; }
+    draw();
   };
-  $('rp-encq').addEventListener('input', list);
-  $('rp-ngroups').addEventListener('input', warn);
-  $('rp-ntitle').addEventListener('input', (e) => (e.target.dataset.touched = 1));
-  $('rp-enclist').addEventListener('click', (e) => { const b = e.target.closest('[data-enc]'); if (b) { pick = b.dataset.enc; list(); } });
-  $('rp-create').addEventListener('click', () => {
-    let enc = ENC.find((x) => x.id === pick);
-    if (!enc) {
-      const name = $('rp-cname').value.trim(); if (!name) return toast('Name the encounter first.');
-      enc = { id: 'custom-' + slug(name), name, zone: $('rp-czone').value.trim(), type: $('rp-ctype').value, custom: true, groups: { min: 1, recommended: 1, max: null }, requires: [], abilities: [], arenas: [], notes: '' };
-    }
-    const plan = newPlan(enc, $('rp-ntitle').value.trim() || enc.name + ' strat', clamp(+$('rp-ngroups').value || 0, 0, 40), $('rp-npreset').value);
-    if (!store.put(plan)) return toast('Could not save: ' + (saveErr && saveErr.message));
-    location.hash = isPhone() ? '#/raid/' + plan.id : '#/raid/' + plan.id + '/edit';
+  $('rp-encq').addEventListener('input', draw);
+  $('rp-ntitle').addEventListener('input', () => (touched = true));
+  content().querySelector('.rp-new').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-enc],[data-n],[data-p],[data-ct]'); if (!b) return;
+    if (b.dataset.enc) return pickEnc(b.dataset.enc);
+    if (b.dataset.n) { n += +b.dataset.n; return draw(); }
+    if (b.dataset.ct) { ctype = b.dataset.ct; content().querySelectorAll('[data-ct]').forEach((x) => x.classList.toggle('on', x === b)); return draw(); }
+    if (b.dataset.p != null) { preset = b.dataset.p; return draw(); }
   });
-  list();
+  $('rp-create').addEventListener('click', () => {
+    let e = ENC.find((x) => x.id === pick);
+    if (!e) {
+      const name = $('rp-cname').value.trim(); if (!name) return toast('Name the encounter first.');
+      e = { id: 'custom-' + slug(name), name, zone: $('rp-czone').value.trim(), type: ctype, custom: true, groups: { min: 1, recommended: 1, max: null }, requires: [], abilities: [], arenas: [], notes: '' };
+    }
+    createPlan(e, $('rp-ntitle').value.trim(), n, preset);
+  });
+  pickEnc(pick);
 }
 
 // ---- Viewer (all devices; the only mode on phones) ----
@@ -615,7 +639,8 @@ function renderViewer(plan, editBlocked) {
   content().innerHTML = '<div class="rp-view" id="rp-viewer">' +
     '<div class="rp-vhead"><div><div class="crumb"><a href="#/">MnMdb</a> › <a href="#/raid">raid planner</a></div><h1>' + esc(plan.title) + '</h1>' +
     '<div class="sub">' + esc(enc.name) + (enc.zone ? ' · ' + encLinks(enc) : '') + ' · ' + plan.roster.groups.length + ' groups · ' + plan.steps.length + ' steps</div></div>' +
-    '<div class="rp-actions">' + (isPhone() ? '' : '<a class="rp-btn" href="#/raid/' + esc(plan.id) + '/edit">Edit</a>') + '<button type="button" class="rp-btn" data-act="export">Export</button></div></div>' +
+    '<div class="rp-actions"><a class="rp-btn" href="#/raid/plans">My plans</a><a class="rp-btn" href="#/raid/new">+ New plan</a>' + (isPhone() ? '' : '<a class="rp-btn" href="#/raid/' + esc(plan.id) + '/edit">Edit</a>') + '<button type="button" class="rp-btn" data-act="export">Export</button></div></div>' +
+    (plan.id === EXAMPLE_ID ? '<p class="rp-note">This is the example plan. ' + (isPhone() ? 'Plans are made on a desktop browser.' : 'Edit it and your first change saves your own copy.') + '</p>' : '') +
     (editBlocked ? '<p class="rp-note">Editing needs a desktop browser. Here is the plan in view mode.</p>' : '') +
     '<div class="rp-vmain"><div class="rp-stagewrap" id="rp-stage">' + overlayMarkup() + '</div>' +
     '<aside class="rp-vside"><div class="rp-hl" id="rp-hl"><span class="rp-muted">Highlight:</span>' + chips.map(([v, t]) => '<button type="button" data-hl="' + esc(v) + '" class="' + (v ? '' : 'on') + '">' + esc(t) + '</button>').join('') + '</div>' +
@@ -692,9 +717,11 @@ function renderEditor(plan) {
   const P0 = () => E.plan, cur = () => E.plan.steps[E.step];
   const tabBtns = (attr, list) => list.map(([k, t]) => '<button type="button" ' + attr + '="' + k + '">' + t + '</button>').join('');
   content().innerHTML = '<div class="rp-ed" id="rp-edit">' +
-    '<header class="rp-top"><a href="#/raid" class="rp-back" title="All plans">‹</a><b class="rp-brand">Raid Planner</b><span class="rp-enc" id="rp-enc"></span><span class="rp-spacer"></span>' +
-      '<label class="rp-titlef">Plan <input class="rp-title-in" data-b="plan.title" value="' + esc(plan.title) + '" aria-label="Plan title"></label>' +
-      '<span class="rp-muted" id="rp-saved"></span><a class="rp-btn" href="#/raid/' + esc(plan.id) + '">View</a><button type="button" class="rp-btn rp-primary" data-act="export">Export</button></header>' +
+    '<header class="rp-top"><a href="#/raid/plans" class="rp-btn" title="All your plans">My plans</a><a href="#/raid/new" class="rp-btn">+ New plan</a>' +
+      '<div class="rp-fightw"><button type="button" class="rp-fight" data-act="fights" title="Plan a different fight (starts a new plan)"><span id="rp-encthumb"></span><b id="rp-encname"></b><span>▾</span></button><div class="rp-fights" id="rp-fights" hidden></div></div>' +
+      '<span class="rp-enc" id="rp-enc"></span>' + (plan.id === EXAMPLE_ID ? '<span class="rp-exnote" id="rp-exnote" title="Your first change saves it as your own plan; the example stays as it is">Example · edits save a copy</span>' : '') + '<span class="rp-spacer"></span>' +
+      '<label class="rp-titlef"><input class="rp-title-in" data-b="plan.title" value="' + esc(plan.title) + '" aria-label="Plan title"></label>' +
+      '<span class="rp-muted" id="rp-saved"></span><a class="rp-btn" id="rp-viewlink" href="#/raid/' + esc(plan.id) + '">View</a><button type="button" class="rp-btn rp-primary" data-act="export">Export</button></header>' +
     '<aside class="rp-left"><div class="rp-ptabs">' + tabBtns('data-ltab', [['roster', 'Roster'], ['enc', 'Encounter'], ['marks', 'Markers']]) + '</div><div class="rp-lbody" id="rp-left"></div></aside>' +
     '<main class="rp-mid"><div class="rp-stepbar"><div class="rp-steptabs" id="rp-steps"></div><button type="button" class="rp-stepplus" data-act="step-dup" title="Add a step (copies this one)">+</button>' +
         '<span class="rp-spacer"></span><button type="button" class="rp-icon" data-act="undo" title="Undo (Ctrl+Z)">↶</button><button type="button" class="rp-icon" data-act="redo" title="Redo (Ctrl+Shift+Z)">↷</button></div>' +
@@ -714,11 +741,20 @@ function renderEditor(plan) {
   const snap = () => JSON.stringify(E.plan);
   let saveT = 0;
   const saveSoon = () => { $('rp-saved').textContent = 'Saving…'; clearTimeout(saveT); saveT = setTimeout(saveNow, 300); };
-  const saveNow = () => { clearTimeout(saveT); saveT = 0; $('rp-saved').textContent = store.put(E.plan) ? 'Saved in this browser' : '⚠ Not saved: ' + (saveErr && saveErr.name === 'QuotaExceededError' ? 'browser storage is full. Export the plan.' : saveErr && saveErr.message); };
+  // The example becomes your own plan on its first save; the shipped file is never touched.
+  function forkExample() {
+    if (E.plan.id !== EXAMPLE_ID) return;
+    E.plan.id = 'local-' + uid();
+    history.replaceState(null, '', '#/raid/' + E.plan.id + '/edit'); // no hashchange, so the editor (and its undo) stays
+    localStorage.setItem(LS_LAST, E.plan.id);
+    $('rp-viewlink').href = '#/raid/' + E.plan.id; if ($('rp-exnote')) $('rp-exnote').remove();
+    toast('Saved as your own plan. The example is unchanged.');
+  }
+  const saveNow = () => { clearTimeout(saveT); saveT = 0; forkExample(); $('rp-saved').textContent = store.put(E.plan) ? 'Saved in this browser' : '⚠ Not saved: ' + (saveErr && saveErr.name === 'QuotaExceededError' ? 'browser storage is full. Export the plan.' : saveErr && saveErr.message); };
   function commit(before) { if (before != null && before !== snap()) { E.undo.push(before); if (E.undo.length > UNDO_MAX) E.undo.shift(); E.redo = []; } saveSoon(); }
   function mutate(fn, quiet) { const b = snap(); fn(); commit(b); if (!quiet) refresh(); }
   function restore(json) {
-    E.plan = normalize(JSON.parse(json));
+    const id = E.plan.id; E.plan = normalize(JSON.parse(json)); E.plan.id = id; // undo past the fork keeps the copy's id
     E.step = clamp(E.step, 0, E.plan.steps.length - 1); P.p = E.step;
     const ids = new Set(E.plan.objects.map((o) => o.id));
     E.sel.forEach((id) => { if (!ids.has(id)) E.sel.delete(id); });
@@ -967,20 +1003,27 @@ function renderEditor(plan) {
   const num = (b, val, extra) => inp(b, val == null ? '' : r1(val), 'type="number" ' + (extra || ''));
   const sel = (b, opts, val, extra) => '<select data-b="' + b + '" ' + (extra || '') + '>' + opts.map(([v, t]) => '<option value="' + esc(v) + '"' + (String(v) === String(val == null ? '' : val) ? ' selected' : '') + '>' + esc(t) + '</option>').join('') + '</select>';
   const ta = (b, val, extra) => '<textarea data-b="' + b + '" ' + (extra || '') + '>' + esc(val) + '</textarea>';
-  const roleOpts = () => CL.roles.map((r) => [r.id, r.label]);
-  const classOpts = () => [['', '— any class —']].concat(CL.classes.map((k) => [k.id, k.abbr + ' · ' + k.label]));
+  // Icon pickers instead of dropdowns: roles as their discs; classes as code discs, the ones that
+  // can play the slot's role first (picking another switches the role to fit).
+  const rolePicker = (s, id) => '<h5>Role</h5><div class="rp-pick">' + CL.roles.map((r) => '<button type="button" class="rp-pk' + (r.id === s.role ? ' on' : '') + '" data-set="role" data-v="' + r.id + '" data-id="' + esc(id) + '" title="' + esc(r.label) + '">' + roleBall(r, 32) + '<span>' + esc(r.label) + '</span></button>').join('') + '</div>';
+  function classPicker(s, id) {
+    const fits = CL.classes.filter((k) => k.roles.includes(s.role)), rest = CL.classes.filter((k) => !k.roles.includes(s.role));
+    const btn = (k, ok) => { const r = ROLE[ok ? s.role : k.roles[0]]; return '<button type="button" class="rp-pk' + (k.id === s.class ? ' on' : '') + (ok ? '' : ' off') + '" data-set="class" data-v="' + k.id + '" data-id="' + esc(id) + '" title="' + esc(k.label + ' · ' + k.roles.map((x) => ROLE[x].label).join(' or ')) + '"><i class="rp-ball" style="--rc:' + r.color + ';--gc:transparent;--sz:32px">' + esc(k.abbr) + '</i><span>' + esc(k.label) + '</span></button>'; };
+    return '<h5>Class</h5><div class="rp-pick">' + '<button type="button" class="rp-pk' + (s.class ? '' : ' on') + '" data-set="class" data-v="" data-id="' + esc(id) + '" title="Any class that can play the role">' + roleBall(ROLE[s.role] || ROLE.dps, 32) + '<span>Any</span></button>' +
+      fits.map((k) => btn(k, true)).join('') + '</div>' + (rest.length ? '<details class="rp-more"><summary>Other classes (switches the role)</summary><div class="rp-pick">' + rest.map((k) => btn(k, false)).join('') + '</div></details>' : '');
+  }
   const chipCls = (id, placed) => (placed ? ' placed' : '') + (E.sel.has(id) ? ' on' : '') + (E.pending === id ? ' armed' : '');
 
   function leftRoster() {
-    const pl = E.plan, eg = pl.encounter.groups, n = pl.roster.groups.length, st = cur().state;
-    const warn = n < (eg.min || 0) ? 'Below the minimum of ' + eg.min + ' groups for this fight.' : eg.max != null && n > eg.max ? 'Above the maximum of ' + eg.max + ' groups.' : '';
+    const pl = E.plan, eg = pl.encounter.groups, n = pl.roster.groups.length, st = cur().state, cap = groupCap(pl.encounter);
+    const warn = n < (eg.min || 0) ? 'Below the minimum of ' + eg.min + ' groups for this fight.' : n > cap ? 'Over the limit: this fight allows ' + capText(pl.encounter).toLowerCase() + '.' : '';
     const reqs = pl.encounter.requires.map((r) => {
       const have = pl.roster.groups.reduce((a, g) => a + g.slots.filter((s) => (r.class ? s.class === r.class : s.role === r.role)).length, 0), need = +r.count || 1;
       const what = r.class ? (CLS[r.class] ? CLS[r.class].label : r.class) : ROLE[r.role] ? ROLE[r.role].label : r.role;
       return '<li class="' + (have >= need ? 'ok' : 'bad') + '">' + (have >= need ? '✓' : '✗') + ' Needs ' + need + ' ' + esc(what) + (have >= need ? '' : ' (have ' + have + ')') + (r.why ? ' <span class="rp-muted">· ' + esc(r.why) + '</span>' : '') + '</li>';
     }).join('');
     const left = unplaced().length;
-    return '<p class="rp-muted rp-tip">Drag onto the arena, or click then click the arena. Click a group’s name to edit it.</p>' +
+    return '<p class="rp-muted rp-tip">Drag onto the arena, or click then click the arena. Click a group’s name to edit it. ' + esc(capText(pl.encounter)) + '.</p>' +
       (warn ? '<p class="rp-warn">' + warn + '</p>' : '') + (reqs ? '<ul class="rp-reqs">' + reqs + '</ul>' : '') +
       pl.roster.groups.map((g) => {
         const asTok = !!st[g.id], placedN = g.slots.filter((s) => st[s.id]).length;
@@ -989,9 +1032,9 @@ function renderEditor(plan) {
           '<button type="button" class="rp-lgname" data-pick="' + esc(g.id) + '" title="Edit this group">' + esc(g.name) + '</button>' +
           '<span class="rp-muted">' + (asTok ? 'one token' : placedN + '/' + g.slots.length + ' placed') + '</span></div>' +
           '<div class="rp-chips">' + g.slots.map((s) => '<button type="button" class="rp-chip3' + chipCls(s.id, asTok || st[s.id]) + '" data-tray="' + esc(s.id) + '" title="' + esc(slotLabel(s)) + '">' + ballHTML(s, g, 30) + '<span>' + esc(s.class && CLS[s.class] ? CLS[s.class].label : (ROLE[s.role] || ROLE.dps).label) + '</span></button>').join('') +
-          '<button type="button" class="rp-chip3 rp-chipadd" data-act="slot-add" data-g="' + esc(g.id) + '" title="Add a slot to ' + esc(g.name) + '">+</button></div></section>';
+          (g.slots.length < GROUP_SIZE ? '<button type="button" class="rp-chip3 rp-chipadd" data-act="slot-add" data-g="' + esc(g.id) + '" title="Add a slot to ' + esc(g.name) + '">+</button>' : '') + '</div></section>';
       }).join('') +
-      '<div class="rp-btns"><button type="button" data-act="group-add">+ Add group</button>' + (left ? '<button type="button" data-act="place-all">Place the ' + left + ' not placed</button>' : '') + '</div>' +
+      '<div class="rp-btns"><button type="button" data-act="group-add"' + (n >= cap ? ' disabled title="This fight allows ' + esc(capText(pl.encounter).toLowerCase()) + '"' : '') + '>+ Add group</button>' + (left ? '<button type="button" data-act="place-all">Place the ' + left + ' not placed</button>' : '') + '</div>' +
       '<h5>Roles</h5><div class="rp-legend">' + CL.roles.map((r) => '<span title="' + esc(r.label) + '"><i class="rp-ball" style="--rc:' + r.color + ';--gc:transparent;--sz:28px">' + roleIcon(r, 16) + '</i>' + esc(r.label) + '</span>').join('') + '</div>';
   }
   function leftEnc() {
@@ -1052,15 +1095,17 @@ function renderEditor(plan) {
     if (o.kind === 'player') {
       const e = X.slot.get(id);
       h = '<div class="rp-selh">' + ballHTML(e.s, e.g, 34) + '<div><h4>' + esc(slotLabel(e.s)) + '</h4><span class="rp-muted">' + esc(e.g.name) + ' · ' + esc((ROLE[e.s.role] || ROLE.dps).label) + '</span></div></div>' +
-        '<div class="rp-row">' + fld('Role', sel('slot.role', roleOpts(), e.s.role, A)) + fld('Class', sel('slot.class', classOpts(), e.s.class || '', A)) + '</div>' + where +
+        rolePicker(e.s, id) + classPicker(e.s, id) + where +
         '<div class="rp-btns"><button type="button" data-act="as-group" data-g="' + esc(e.g.id) + '">Show ' + esc(e.g.name) + ' as one token here</button><button type="button" data-act="slot-del" data-id="' + esc(id) + '" class="rp-danger">Remove slot</button></div>';
       return h + (s ? '<div class="rp-btns"><button type="button" data-act="del-step">Remove from this step</button><button type="button" data-act="del-all">Remove from all steps</button></div>' : '');
     }
     if (o.kind === 'group') {
       const g = X.group.get(id), asTok = !!st[id];
       return '<h4>' + esc(g.name) + ' <span class="rp-muted">· ' + g.slots.length + ' slots</span></h4>' + fld('Name', inp('g.name', g.name, A)) +
-        '<div class="rp-row">' + fld('Short label', inp('g.short', g.short, A + ' maxlength="6"')) + fld('Colour', inp('g.color', g.color, A + ' type="color"')) + '</div>' +
-        '<div class="rp-btns"><select data-act-sel="preset" data-g="' + esc(id) + '"><option value="">Quick fill…</option>' + CL.presets.map((p) => '<option value="' + esc(p.id) + '">' + esc(p.label) + '</option>').join('') + '</select><button type="button" data-act="slot-add" data-g="' + esc(id) + '">+ Slot</button></div>' +
+        '<div class="rp-row">' + fld('Short label', inp('g.short', g.short, A + ' maxlength="6"'), 'rp-narrow2') + '</div>' +
+        '<h5>Colour</h5><div class="rp-swatches">' + GROUP_COLORS.map((c) => '<button type="button" data-gcolor="' + c + '" data-id="' + esc(id) + '" style="background:' + c + '"' + (c === g.color ? ' class="on"' : '') + ' aria-label="Colour ' + c + '"></button>').join('') + '</div>' +
+        '<h5>Fill with <span class="rp-muted">· keeps placed tokens</span></h5><div class="rp-presets rp-presets-sm">' + CL.presets.map((p) => '<button type="button" class="rp-preset" data-act="preset" data-p="' + esc(p.id) + '" data-g="' + esc(id) + '"><span class="rp-mini">' + p.slots.map((r) => roleBall(ROLE[r] || ROLE.dps, 18)).join('') + '</span><b>' + esc(p.label) + '</b></button>').join('') + '</div>' +
+        (g.slots.length < GROUP_SIZE ? '<div class="rp-btns"><button type="button" data-act="slot-add" data-g="' + esc(id) + '">+ Slot (' + g.slots.length + '/' + GROUP_SIZE + ')</button></div>' : '<p class="rp-muted">Full: ' + GROUP_SIZE + ' of ' + GROUP_SIZE + '.</p>') +
         '<h5>On the arena</h5><div class="rp-btns"><button type="button" data-act="' + (asTok ? 'as-players' : 'as-group') + '" data-g="' + esc(id) + '">' + (asTok ? 'Show players in this step' : 'One token in this step') + '</button>' +
         '<button type="button" data-act="all-group" data-g="' + esc(id) + '">One token in all steps</button><button type="button" data-act="all-players" data-g="' + esc(id) + '">Players in all steps</button>' +
         '<button type="button" data-act="sel-group" data-g="' + esc(id) + '">Select its tokens</button></div>' +
@@ -1131,8 +1176,17 @@ function renderEditor(plan) {
         return '<button type="button" class="rp-asgr" data-pick="' + esc(s.id) + '">' + ballHTML(s, g, 24) + '<span>' + esc(slotLabel(s)) + '</span><em>' + (on.length === pl.steps.length ? 'all steps' : on.length ? 'step ' + on.join(', ') : 'not placed') + '</em></button>';
       }).join('')).join('') || '<p class="rp-muted">No groups yet.</p>');
   }
-  function drawEnc() { $('rp-enc').innerHTML = esc(E.plan.encounter.name) + (E.plan.encounter.zone ? ' · ' + encLinks(E.plan.encounter) : ''); }
-  function refresh() { drawArena(); drawLeft(); drawSteps(); drawTabs(); drawPanel(); drawLayers(); drawAssign(); drawTools(); drawEnc(); syncPlaybar(P, E.plan.steps.length); }
+  function drawEnc() {
+    const e = E.plan.encounter;
+    $('rp-encname').textContent = e.name; $('rp-encthumb').innerHTML = encThumb(ENC.find((x) => x.id === e.id) || e, 24);
+    $('rp-enc').innerHTML = e.zone ? encLinks(e) : '';
+  }
+  function drawFights() {
+    const el = $('rp-fights'); el.hidden = !E.fightsOpen; if (el.hidden) return;
+    el.innerHTML = '<p class="rp-muted">Start a new plan for:</p>' + ENC.map((e) => encCard(e, e.id === E.plan.encounter.id, 'data-newfight="' + esc(e.id) + '"')).join('') +
+      '<a class="rp-btn" href="#/raid/new">Custom fight or more options…</a>';
+  }
+  function refresh() { drawArena(); drawLeft(); drawSteps(); drawTabs(); drawPanel(); drawLayers(); drawAssign(); drawTools(); drawEnc(); drawFights(); syncPlaybar(P, E.plan.steps.length); }
 
   // -- panel bindings: data-b="<key>" (+ data-id / data-i) → setter. 'panel' = redraw the panel after --
   const encGroups = (k, v) => { E.plan.encounter.groups[k] = v === '' || v == null ? (k === 'max' ? null : 0) : Math.max(0, Math.round(+v || 0)); return 'roster'; };
@@ -1199,7 +1253,6 @@ function renderEditor(plan) {
   root.addEventListener('change', (e) => {
     const el = e.target;
     if (el.id === 'rp-snap') { E.snap = el.checked; return drawArena(); }
-    if (el.dataset.actSel === 'preset') { if (el.value) mutate(() => fillPreset(E.plan, grp(el.dataset.g), el.value)); return; }
     if (!el.dataset.b) return;
     const before = E.before != null ? E.before : snap();
     const r = el.tagName === 'SELECT' || el.type === 'checkbox' ? applyBind(el) : undefined;
@@ -1219,7 +1272,11 @@ function renderEditor(plan) {
 
   // -- buttons --
   root.addEventListener('click', (e) => {
-    const t = e.target.closest('[data-tool],[data-ltab],[data-rtab],[data-act],[data-step],[data-tray],[data-pick]'); if (!t) return;
+    if (E.fightsOpen && !e.target.closest('.rp-fightw')) { E.fightsOpen = false; drawFights(); }
+    const t = e.target.closest('[data-tool],[data-ltab],[data-rtab],[data-act],[data-step],[data-tray],[data-pick],[data-newfight],[data-set],[data-gcolor]'); if (!t) return;
+    if (t.dataset.newfight) { const en = ENC.find((x) => x.id === t.dataset.newfight); return createPlan(en, en.name + ' strat', en.groups.recommended || 1, 'standard'); }
+    if (t.dataset.set) return mutate(() => B['slot.' + t.dataset.set](t.dataset.v, t.dataset.id)); // icon pickers: role / class
+    if (t.dataset.gcolor) return mutate(() => { grp(t.dataset.id).color = t.dataset.gcolor; });
     if (t.dataset.tool) return setTool(t.dataset.tool);
     if (t.dataset.ltab) { E.ltab = t.dataset.ltab; drawTabs(); return drawLeft(); }
     if (t.dataset.rtab) { E.rtab = t.dataset.rtab; drawTabs(); return drawPanel(); }
@@ -1235,6 +1292,8 @@ function renderEditor(plan) {
       case 'undo': return undo();
       case 'redo': return redo();
       case 'export': saveNow(); return download(pl);
+      case 'fights': E.fightsOpen = !E.fightsOpen; return drawFights();
+      case 'preset': return mutate(() => fillPreset(pl, g, t.dataset.p));
       case 'notes': E.showCap = !E.showCap; drawTabs(); return drawArena();
       case 'assign': E.showAssign = !E.showAssign; drawTabs(); return drawAssign();
       case 'layers': E.layersOpen = !E.layersOpen; return drawLayers();
@@ -1256,9 +1315,9 @@ function renderEditor(plan) {
       case 'as-players': return mutate(() => { setGroupMode(E.step, g, false); E.sel = new Set(g.slots.map((s) => s.id).filter((id) => cur().state[id])); });
       case 'all-group': return mutate(() => pl.steps.forEach((s, i) => setGroupMode(i, g, true)));
       case 'all-players': return mutate(() => pl.steps.forEach((s, i) => setGroupMode(i, g, false)));
-      case 'slot-add': return mutate(() => { const s = addSlot(pl, g, 'dps'); E.sel = new Set([s.id]); E.rtab = 'props'; });
+      case 'slot-add': if (g.slots.length >= GROUP_SIZE) return toast('A group holds ' + GROUP_SIZE + '.'); return mutate(() => { const s = addSlot(pl, g, 'dps'); E.sel = new Set([s.id]); E.rtab = 'props'; });
       case 'slot-del': { const e = index(pl).slot.get(t.dataset.id); return mutate(() => { removeSlot(pl, e.g, e.s.id); E.sel.delete(e.s.id); }); }
-      case 'group-add': return mutate(() => { const ng = addGroup(pl, 'standard'); E.sel = new Set([ng.id]); E.rtab = 'props'; });
+      case 'group-add': if (pl.roster.groups.length >= groupCap(pl.encounter)) return toast('This fight allows ' + capText(pl.encounter).toLowerCase() + '.'); return mutate(() => { const ng = addGroup(pl, 'standard'); E.sel = new Set([ng.id]); E.rtab = 'props'; });
       case 'group-del': if (!confirm('Remove ' + g.name + ' and its players from every step?')) return; return mutate(() => { removeGroup(pl, g); E.sel.clear(); });
       case 'ab-add': return mutate(() => pl.encounter.abilities.push({ id: nextAb(), name: 'New ability', desc: '', cooldown: '', shape: 'circle' }));
       case 'ab-del': return mutate(() => pl.encounter.abilities.splice(+t.dataset.i, 1));
@@ -1325,6 +1384,7 @@ function renderEditor(plan) {
     if (mod && k.toLowerCase() === 'y') { e.preventDefault(); return redo(); }
     if (mod && k.toLowerCase() === 'd') { e.preventDefault(); return mutate(dupSel); }
     if (mod) return;
+    if (k === 'Escape' && E.fightsOpen) { E.fightsOpen = false; return drawFights(); }
     if (k === 'Escape') { if (E.poly) { E.poly = null; drawTools(); return drawUI(); } if (E.crop) { endCrop(); return refresh(); } E.pending = null; E.sel.clear(); setTool('select'); return refresh(); }
     if (k === 'Enter' && E.poly) return finishPoly();
     if ((k === 'Delete' || k === 'Backspace') && E.sel.size) { e.preventDefault(); return mutate(() => delSel(false)); }
@@ -1344,28 +1404,41 @@ function renderEditor(plan) {
   document.addEventListener('keydown', key); document.addEventListener('keyup', keyUp); window.addEventListener('beforeunload', flush);
   ACTIVE = { kind: 'edit', teardown: () => { P.stop(); flush(); document.removeEventListener('keydown', key); document.removeEventListener('keyup', keyUp); window.removeEventListener('beforeunload', flush); } };
   root.addEventListener('dblclick', (e) => { if (E.poly && e.target.closest('svg')) finishPoly(); });
-  $('rp-saved').textContent = 'Saved in this browser';
+  $('rp-saved').textContent = plan.id === EXAMPLE_ID ? 'Example (not saved)' : 'Saved in this browser';
   refresh();
 }
 
 // ---- Router entry (called by app.js) ----
 
+async function openExample(mode) {
+  let plan;
+  try { plan = normalize(await getJSON(BASE + 'examples/gaduuz.mnmraid.json')); } catch (e) { content().innerHTML = '<p class="loading">Couldn’t load the example: ' + esc(e.message) + '</p>'; return; }
+  plan.id = EXAMPLE_ID;
+  openPlan(plan, mode);
+}
+function openPlan(plan, mode) {
+  if (plan.id !== EXAMPLE_ID) localStorage.setItem(LS_LAST, plan.id);
+  document.title = plan.title + ' · Raid Planner · MnMdb';
+  if (mode === 'edit' && !isPhone()) return renderEditor(plan);
+  return renderViewer(plan, mode === 'edit' && plan.id !== EXAMPLE_ID);
+}
 async function route(h) {
   teardown();
   try { await boot(); } catch (e) { content().innerHTML = '<p class="loading">Couldn’t load the raid planner data: ' + esc(e.message) + '</p>'; return; }
   const parts = h.split('/');
   document.title = 'Raid Planner · MnMdb';
-  if (!parts[1]) return renderList();
+  // Landing: your last plan, or the example on a first visit (desktop opens straight into the editor).
+  if (!parts[1]) { const last = store.get(localStorage.getItem(LS_LAST) || ''); return last ? openPlan(last, isPhone() ? '' : 'edit') : openExample('edit'); }
+  if (parts[1] === 'plans') return renderList();
   if (parts[1] === 'new') return renderNew();
+  if (parts[1] === EXAMPLE_ID) return openExample(parts[2]);
   const plan = store.get(parts[1]);
   if (!plan) {
     content().innerHTML = '<div class="rp-page"><div class="crumb"><a href="#/">MnMdb</a> › <a href="#/raid">raid planner</a></div><h1>Plan not found</h1>' +
-      '<p>This plan isn’t saved in this browser. Plans live in the browser that made them until accounts arrive; ask its owner to export it and import the file.</p></div>';
+      '<p>This plan isn’t saved in this browser. Plans live in the browser that made them until accounts arrive; ask its owner to export it and import the file.</p><p><a href="#/raid/plans">My plans</a> · <a href="#/raid/new">New plan</a></p></div>';
     return;
   }
-  document.title = plan.title + ' · Raid Planner · MnMdb';
-  if (parts[2] === 'edit' && !isPhone()) return renderEditor(plan);
-  return renderViewer(plan, parts[2] === 'edit');
+  return openPlan(plan, parts[2]);
 }
 window.addEventListener('hashchange', () => { if (!/^#\/raid(\/|$)/.test(location.hash)) teardown(); });
 window.MnmRaid = { route, _test: { normalize, md, section, frameAt, mix } };
