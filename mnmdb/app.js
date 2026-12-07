@@ -4661,12 +4661,29 @@ function paintBis() {
   itemHoverInit();
 }
 
+// Raid Planner (mnm-raid/): its own script + stylesheet, fetched only when a #/raid route
+// opens, so the ~1.5k-line editor never weighs on the rest of the site.
+let raidLoading = null;
+function openRaid(h) {
+  if (window.MnmRaid) return window.MnmRaid.route(h);
+  $('content').innerHTML = '<p class="loading">Loading raid planner…</p>';
+  raidLoading = raidLoading || new Promise((res, rej) => {
+    const v = '?v=' + Date.now(); // same cache-bust as styles.css: Pages caches hard
+    const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'mnm-raid/mnm-raid.css' + v; document.head.appendChild(l);
+    const s = document.createElement('script'); s.src = 'mnm-raid/mnm-raid.js' + v; s.onload = res; s.onerror = rej; document.head.appendChild(s);
+  });
+  raidLoading.then(() => {
+    if (decodeURIComponent(location.hash.replace(/^#\/?/, '')) === h) window.MnmRaid.route(h); // still on this route?
+  }, () => { raidLoading = null; $('content').innerHTML = '<p class="loading">Couldn’t load the raid planner.</p>'; });
+}
+
 function route() {
   const q = $('search').value.trim();
   // The auctions page shows two side-by-side markets — give it a wider content
   // column so PvP/PvE don't get squeezed (they stack on narrow screens via CSS).
   const hashPath = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
   document.body.classList.toggle('page-wide', !q && (hashPath === 'auctions' || hashPath.startsWith('auctions/') || hashPath.startsWith('auctions?') || hashPath === 'market' || hashPath.startsWith('market/')));
+  document.body.classList.toggle('page-raid', !q && (hashPath === 'raid' || hashPath.startsWith('raid/')));
   if (q) return renderSearch(q);
   const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
   if (h === 'items' || h === 'mobs' || h === 'gathering') return renderBrowse(h);
@@ -4683,6 +4700,7 @@ function route() {
   if (h === 'atlas') return renderAtlasWorld();
   if (h === 'advanced' || h === 'bis') return renderAdvanced();
   if (h === 'moderate') return renderModerate();
+  if (h === 'raid' || h.startsWith('raid/')) return openRaid(h);
   if (h === 'quests') return renderQuests();
   if (h.startsWith('quests/')) return renderQuestList(h.slice(7));
   if (h.startsWith('vendor/')) return renderVendor(h.slice(7));

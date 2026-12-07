@@ -1,0 +1,220 @@
+{
+ "_note": "Hand-authored (see CLAUDE.md): roles, classes and quick-fill presets for mnm-raid. Tokens show the 3-letter class code (same codes as the item pages) on a role-coloured disc with a role badge; role glyphs are drawn in mnm-raid.js.",
+ "roles": [
+  {
+   "id": "tank",
+   "label": "Tank",
+   "shape": "shield",
+   "color": "#3b82f6"
+  },
+  {
+   "id": "healer",
+   "label": "Healer",
+   "shape": "cross",
+   "color": "#22c55e"
+  },
+  {
+   "id": "support",
+   "label": "Crowd control",
+   "shape": "eye",
+   "color": "#a855f7"
+  },
+  {
+   "id": "dps",
+   "label": "Melee DPS",
+   "shape": "sword",
+   "color": "#ef4444"
+  },
+  {
+   "id": "ranged",
+   "label": "Ranged DPS",
+   "shape": "bow",
+   "color": "#ef4444"
+  }
+ ],
+ "classes": [
+  {
+   "id": "archer",
+   "label": "Archer",
+   "abbr": "ARC",
+   "roles": [
+    "ranged"
+   ]
+  },
+  {
+   "id": "bard",
+   "label": "Bard",
+   "abbr": "BRD",
+   "roles": [
+    "support"
+   ]
+  },
+  {
+   "id": "beastmaster",
+   "label": "Beastmaster",
+   "abbr": "BST",
+   "roles": [
+    "dps"
+   ]
+  },
+  {
+   "id": "cleric",
+   "label": "Cleric",
+   "abbr": "CLR",
+   "roles": [
+    "healer"
+   ]
+  },
+  {
+   "id": "druid",
+   "label": "Druid",
+   "abbr": "DRU",
+   "roles": [
+    "healer"
+   ]
+  },
+  {
+   "id": "elementalist",
+   "label": "Elementalist",
+   "abbr": "ELE",
+   "roles": [
+    "ranged"
+   ]
+  },
+  {
+   "id": "enchanter",
+   "label": "Enchanter",
+   "abbr": "ENC",
+   "roles": [
+    "support"
+   ]
+  },
+  {
+   "id": "fighter",
+   "label": "Fighter",
+   "abbr": "FTR",
+   "roles": [
+    "tank"
+   ]
+  },
+  {
+   "id": "inquisitor",
+   "label": "Inquisitor",
+   "abbr": "INQ",
+   "roles": [
+    "tank"
+   ]
+  },
+  {
+   "id": "monk",
+   "label": "Monk",
+   "abbr": "MNK",
+   "roles": [
+    "dps"
+   ]
+  },
+  {
+   "id": "necromancer",
+   "label": "Necromancer",
+   "abbr": "NEC",
+   "roles": [
+    "ranged"
+   ]
+  },
+  {
+   "id": "paladin",
+   "label": "Paladin",
+   "abbr": "PAL",
+   "roles": [
+    "tank"
+   ]
+  },
+  {
+   "id": "ranger",
+   "label": "Ranger",
+   "abbr": "RNG",
+   "roles": [
+    "dps",
+    "ranged"
+   ]
+  },
+  {
+   "id": "rogue",
+   "label": "Rogue",
+   "abbr": "ROG",
+   "roles": [
+    "dps"
+   ]
+  },
+  {
+   "id": "shadow-knight",
+   "label": "Shadow Knight",
+   "abbr": "SHD",
+   "roles": [
+    "tank"
+   ]
+  },
+  {
+   "id": "shaman",
+   "label": "Shaman",
+   "abbr": "SHM",
+   "roles": [
+    "healer"
+   ]
+  },
+  {
+   "id": "spellblade",
+   "label": "Spellblade",
+   "abbr": "SPB",
+   "roles": [
+    "dps"
+   ]
+  },
+  {
+   "id": "wizard",
+   "label": "Wizard",
+   "abbr": "WIZ",
+   "roles": [
+    "ranged"
+   ]
+  }
+ ],
+ "presets": [
+  {
+   "id": "standard",
+   "label": "Standard group",
+   "slots": [
+    "tank",
+    "healer",
+    "support",
+    "dps",
+    "ranged",
+    "ranged"
+   ]
+  },
+  {
+   "id": "heavy-heal",
+   "label": "Heavy healing",
+   "slots": [
+    "tank",
+    "healer",
+    "healer",
+    "support",
+    "dps",
+    "ranged"
+   ]
+  },
+  {
+   "id": "dps",
+   "label": "DPS group",
+   "slots": [
+    "dps",
+    "dps",
+    "ranged",
+    "ranged",
+    "ranged",
+    "healer"
+   ]
+  }
+ ]
+}

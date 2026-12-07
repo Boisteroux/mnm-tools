@@ -1,0 +1,564 @@
+{
+ "v": 1,
+ "id": "example",
+ "title": "Gaduuz: tank and spank (example)",
+ "encounter": {
+  "id": "gaduuz",
+  "name": "Gaduuz",
+  "zone": "Glass Flats",
+  "type": "group",
+  "groups": {
+   "min": 1,
+   "recommended": 2,
+   "max": null
+  },
+  "requires": [],
+  "abilities": [],
+  "arenas": [
+   {
+    "id": "path",
+    "label": "Glass Flats: his route north and east of the salt flat",
+    "image": "maps/glass_flats.avif",
+    "crop": [
+     2099,
+     845,
+     1485,
+     1485
+    ]
+   },
+   {
+    "id": "zone",
+    "label": "Glass Flats (whole map)",
+    "image": "maps/glass_flats.avif",
+    "crop": null
+   }
+  ],
+  "notes": "Patrols east from the wizard portal, then south past the salt flat toward Sungreet Strand. Tank and spank: no mechanics to plan around."
+ },
+ "arena": {
+  "kind": "image",
+  "src": "maps/glass_flats.avif",
+  "imgW": 4096,
+  "imgH": 2458,
+  "crop": [
+   2099,
+   845,
+   1485,
+   1485
+  ],
+  "w": 1000,
+  "h": 1000
+ },
+ "overview": "## Setup\nGaduuz walks a fixed route: east from the wizard portal, past the salt flat, then south toward Sungreet Strand. Wait on the road south of the flat, out of his way.\n\n## Pull\nThe **Group 1 tank** runs up and pulls him off the route. Nobody else moves until he is turned.\n\n## Fight\nA plain *tank and spank*. Tanks hold him facing north; melee behind him, casters and healers back on the road.\n- Tanks swap if the first one runs low\n- Group 2 tank stays ready to pick him up",
+ "roster": {
+  "groups": [
+   {
+    "id": "g1",
+    "name": "Group 1",
+    "short": "G1",
+    "color": "#f59e0b",
+    "slots": [
+     {
+      "id": "p1",
+      "role": "tank",
+      "class": "paladin",
+      "name": null
+     },
+     {
+      "id": "p2",
+      "role": "healer",
+      "class": "cleric",
+      "name": null
+     },
+     {
+      "id": "p3",
+      "role": "support",
+      "class": "enchanter",
+      "name": null
+     },
+     {
+      "id": "p4",
+      "role": "dps",
+      "class": "monk",
+      "name": null
+     },
+     {
+      "id": "p5",
+      "role": "ranged",
+      "class": "wizard",
+      "name": null
+     },
+     {
+      "id": "p6",
+      "role": "ranged",
+      "class": "archer",
+      "name": null
+     }
+    ]
+   },
+   {
+    "id": "g2",
+    "name": "Group 2",
+    "short": "G2",
+    "color": "#06b6d4",
+    "slots": [
+     {
+      "id": "p7",
+      "role": "tank",
+      "class": "shadow-knight",
+      "name": null
+     },
+     {
+      "id": "p8",
+      "role": "healer",
+      "class": "shaman",
+      "name": null
+     },
+     {
+      "id": "p9",
+      "role": "support",
+      "class": "bard",
+      "name": null
+     },
+     {
+      "id": "p10",
+      "role": "dps",
+      "class": "rogue",
+      "name": null
+     },
+     {
+      "id": "p11",
+      "role": "ranged",
+      "class": "necromancer",
+      "name": null
+     },
+     {
+      "id": "p12",
+      "role": "ranged",
+      "class": "elementalist",
+      "name": null
+     }
+    ]
+   }
+  ]
+ },
+ "objects": [
+  {
+   "id": "boss",
+   "kind": "boss",
+   "label": "Gaduuz"
+  },
+  {
+   "id": "g1",
+   "kind": "group"
+  },
+  {
+   "id": "g2",
+   "kind": "group"
+  },
+  {
+   "id": "p1",
+   "kind": "player"
+  },
+  {
+   "id": "p2",
+   "kind": "player"
+  },
+  {
+   "id": "p3",
+   "kind": "player"
+  },
+  {
+   "id": "p4",
+   "kind": "player"
+  },
+  {
+   "id": "p5",
+   "kind": "player"
+  },
+  {
+   "id": "p6",
+   "kind": "player"
+  },
+  {
+   "id": "p7",
+   "kind": "player"
+  },
+  {
+   "id": "p8",
+   "kind": "player"
+  },
+  {
+   "id": "p9",
+   "kind": "player"
+  },
+  {
+   "id": "p10",
+   "kind": "player"
+  },
+  {
+   "id": "p11",
+   "kind": "player"
+  },
+  {
+   "id": "p12",
+   "kind": "player"
+  },
+  {
+   "id": "r1",
+   "kind": "arrow",
+   "color": "#facc15",
+   "width": 5,
+   "dash": true
+  },
+  {
+   "id": "t1",
+   "kind": "text",
+   "text": "His patrol route",
+   "size": 26,
+   "color": "#facc15"
+  },
+  {
+   "id": "r2",
+   "kind": "arrow",
+   "color": "#3b82f6",
+   "width": 6
+  },
+  {
+   "id": "r3",
+   "kind": "arrow",
+   "color": "#3b82f6",
+   "width": 6
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1",
+   "title": "Patrol",
+   "trigger": {
+    "type": "start",
+    "value": null
+   },
+   "section": "Setup",
+   "notes": "",
+   "duration": 1.5,
+   "state": {
+    "p1": {
+     "x": 300,
+     "y": 900
+    },
+    "p2": {
+     "x": 366,
+     "y": 900
+    },
+    "p3": {
+     "x": 432,
+     "y": 900
+    },
+    "p4": {
+     "x": 498,
+     "y": 900
+    },
+    "p5": {
+     "x": 564,
+     "y": 900
+    },
+    "p6": {
+     "x": 630,
+     "y": 900
+    },
+    "p7": {
+     "x": 333,
+     "y": 960
+    },
+    "p8": {
+     "x": 399,
+     "y": 960
+    },
+    "p9": {
+     "x": 465,
+     "y": 960
+    },
+    "p10": {
+     "x": 531,
+     "y": 960
+    },
+    "p11": {
+     "x": 597,
+     "y": 960
+    },
+    "p12": {
+     "x": 663,
+     "y": 960
+    },
+    "boss": {
+     "x": 600,
+     "y": 238
+    },
+    "r1": {
+     "points": [
+      [
+       50,
+       313
+      ],
+      [
+       375,
+       288
+      ],
+      [
+       600,
+       238
+      ],
+      [
+       625,
+       413
+      ],
+      [
+       800,
+       488
+      ],
+      [
+       925,
+       650
+      ],
+      [
+       925,
+       875
+      ],
+      [
+       900,
+       1000
+      ]
+     ]
+    },
+    "t1": {
+     "x": 735,
+     "y": 590
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "title": "Pull",
+   "trigger": {
+    "type": "manual",
+    "value": null
+   },
+   "section": "Pull",
+   "notes": "",
+   "duration": 1.5,
+   "state": {
+    "p2": {
+     "x": 366,
+     "y": 900
+    },
+    "p3": {
+     "x": 432,
+     "y": 900
+    },
+    "p4": {
+     "x": 498,
+     "y": 900
+    },
+    "p5": {
+     "x": 564,
+     "y": 900
+    },
+    "p6": {
+     "x": 630,
+     "y": 900
+    },
+    "p7": {
+     "x": 333,
+     "y": 960
+    },
+    "p8": {
+     "x": 399,
+     "y": 960
+    },
+    "p9": {
+     "x": 465,
+     "y": 960
+    },
+    "p10": {
+     "x": 531,
+     "y": 960
+    },
+    "p11": {
+     "x": 597,
+     "y": 960
+    },
+    "p12": {
+     "x": 663,
+     "y": 960
+    },
+    "p1": {
+     "x": 650,
+     "y": 480
+    },
+    "boss": {
+     "x": 625,
+     "y": 413
+    },
+    "r2": {
+     "points": [
+      [
+       300,
+       870
+      ],
+      [
+       620,
+       505
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "title": "Tank and spank",
+   "trigger": {
+    "type": "manual",
+    "value": null
+   },
+   "section": "Fight",
+   "notes": "",
+   "duration": 2,
+   "state": {
+    "boss": {
+     "x": 870,
+     "y": 780
+    },
+    "p1": {
+     "x": 835,
+     "y": 712
+    },
+    "p7": {
+     "x": 905,
+     "y": 712
+    },
+    "p4": {
+     "x": 830,
+     "y": 852
+    },
+    "p10": {
+     "x": 910,
+     "y": 852
+    },
+    "p3": {
+     "x": 600,
+     "y": 900
+    },
+    "p9": {
+     "x": 670,
+     "y": 900
+    },
+    "p5": {
+     "x": 740,
+     "y": 900
+    },
+    "p2": {
+     "x": 530,
+     "y": 960
+    },
+    "p8": {
+     "x": 600,
+     "y": 960
+    },
+    "p6": {
+     "x": 670,
+     "y": 960
+    },
+    "p11": {
+     "x": 740,
+     "y": 960
+    },
+    "p12": {
+     "x": 810,
+     "y": 960
+    },
+    "r3": {
+     "points": [
+      [
+       670,
+       470
+      ],
+      [
+       830,
+       680
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "title": "Burn",
+   "trigger": {
+    "type": "hp",
+    "value": "20"
+   },
+   "notes": "Everything on cooldown. Healers watch the tank; nothing else changes.",
+   "duration": 1,
+   "state": {
+    "boss": {
+     "x": 870,
+     "y": 780
+    },
+    "p1": {
+     "x": 835,
+     "y": 712
+    },
+    "p7": {
+     "x": 905,
+     "y": 712
+    },
+    "p4": {
+     "x": 830,
+     "y": 852
+    },
+    "p10": {
+     "x": 910,
+     "y": 852
+    },
+    "p3": {
+     "x": 600,
+     "y": 900
+    },
+    "p9": {
+     "x": 670,
+     "y": 900
+    },
+    "p5": {
+     "x": 740,
+     "y": 900
+    },
+    "p2": {
+     "x": 530,
+     "y": 960
+    },
+    "p8": {
+     "x": 600,
+     "y": 960
+    },
+    "p6": {
+     "x": 670,
+     "y": 960
+    },
+    "p11": {
+     "x": 740,
+     "y": 960
+    },
+    "p12": {
+     "x": 810,
+     "y": 960
+    }
+   }
+  }
+ ],
+ "caption": {
+  "x": 0.02,
+  "y": 0.03,
+  "collapsed": true
+ }
+}
