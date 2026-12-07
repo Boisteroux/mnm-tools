@@ -13,9 +13,9 @@ const enc = {
     { id: 'manaheal', name: 'Mana heal', shape: 'circle', cooldown: '', desc: 'Nyxx heals himself with his mana. Drain or burn it so he can’t.' },
     { id: 'lock', name: 'Locked at 5%', shape: 'circle', cooldown: '', desc: 'Nyxx can’t drop below 5% while any ghost is still alive. Kill them all.' },
   ],
-  arenas: [{ id: 'platform', label: 'Nyxx’s platform', image: 'maps/nyxx_platform.webp', width: 916, height: 784, crop: [211, 83, 331, 534], scale: 2 }],
+  arenas: [{ id: 'platform', label: 'Nyxx’s platform', image: 'maps/nyxx_platform.webp', width: 916, height: 784, crop: [291, 83, 251, 534], scale: 2 }],
   template: 'examples/nyxx.mnmraid.json',
-  notes: 'Kill order: Chaplain, Captain, Dala, Mala, Watchman, Nyxx. The whole fight is on the stone platform; the reds are kited on its west side.',
+  notes: 'Kill order: Chaplain, Captain, Dala, Mala, Watchman, Nyxx. The whole fight is on the stone platform, kiting included.',
 };
 const i = encs.encounters.findIndex((e) => e.id === 'nyxx'); encs.encounters[i] = enc;
 fs.writeFileSync(R + 'encounters.json', JSON.stringify(encs, null, 1) + '\n');
@@ -46,24 +46,23 @@ const objects = [
   { id: 'r1', kind: 'arrow', color: '#3b82f6', width: 6 }, { id: 'r2', kind: 'arrow', color: '#3b82f6', width: 6 },
   { id: 'r3', kind: 'arrow', color: '#facc15', width: 6 },
   { id: 'mk', kind: 'marker', icon: 'skull', color: '#facc15' },
-  { id: 't1', kind: 'text', text: 'Kill order: Chaplain › Captain › Dala › Mala › Watchman › Nyxx', size: 42, color: '#facc15' },
-  { id: 't2', kind: 'text', text: 'Both drakes dead: no new adds', size: 48, color: '#facc15' },
+  { id: 't1', kind: 'text', text: 'Kill order:\nChaplain › Captain › Dala › Mala › Watchman › Nyxx', size: 28, color: '#facc15' },
+  { id: 't2', kind: 'text', text: 'Both drakes dead: no new adds', size: 32, color: '#facc15' },
 ];
 // Layout below is written in 1000-unit map coordinates and multiplied by SC at the end (the map is
 // shown SC times bigger so the platform has room); clusters keep tokens 56 apart after scaling.
-const SC = 2, GAP = 56 / SC;
+const SC = 2, GAP = 56 / SC, X0 = 150; // X0: the sand strip west of the stone, cropped off
 // Places ids in rows of 3, GAP apart, centred on (cx, cy).
 function cluster(st, list, cx, cy, cols = 3) {
   list.forEach((id, k) => { const c = k % cols, r = Math.floor(k / cols), rows = Math.ceil(list.length / cols);
     st[id] = { x: Math.round(cx + (c - (Math.min(cols, list.length) - 1) / 2) * GAP), y: Math.round(cy + (r - (rows - 1) / 2) * GAP) }; });
   return st;
 }
-// The arena is the stone platform (maps/nyxx_platform.webp, cropped with a strip of sand to the
-// west): 620 x 1000 units, the stone roughly x 175-575, y 55-955, rounded on its west side.
+// The arena is the stone platform (maps/nyxx_platform.webp, cropped to the stone): 620 x 1000 units, the stone roughly x 175-575, y 55-955, rounded on its west side.
 // It is narrow for 30 people, so every spot below was checked by eye; move anchors, not tokens.
 const NPC = { boss: [480, 500], dala: [380, 190], mala: [380, 810], chap: [350, 420], capt: [440, 680], watch: [480, 330] };
 const npc = (st, which) => { which.forEach((k) => (st[k] = { x: NPC[k][0], y: NPC[k][1] })); return st; };
-const camp = (st, gs) => { gs.forEach((g) => cluster(st, ids(g), 90, 160 + g * 140)); return st; }; // on the sand
+const camp = (st, gs) => { gs.forEach((g) => cluster(st, ids(g), 250, 380 + g * 60)); return st; }; // west half of the platform
 const KS = [260, 560]; // the kill spot, on the west half of the platform
 const MEL = [P(0, 4), P(4, 0), P(4, 1), P(4, 2), P(4, 3)];
 const BACK = [P(0, 1), P(0, 2), P(0, 3), P(0, 5), P(4, 4), P(4, 5), P(3, 4), P(3, 5)];
@@ -92,11 +91,11 @@ const steps = [];
 const step = (id, title, trigger, section, notes, state, duration = 1.5) => steps.push({ id, title, trigger, section, notes, duration, state });
 const T = (type, value = null) => ({ type, value });
 
-step('s1', 'Setup', T('start'), 'Setup', '', shield(npc(camp({ t1: { x: 310, y: 978 } }, [0, 1, 2, 3, 4]), ['boss', 'dala', 'mala', 'chap', 'capt', 'watch'])));
+step('s1', 'Setup', T('start'), 'Setup', '', shield(npc(camp({ t1: { x: 385, y: 965 } }, [0, 1, 2, 3, 4]), ['boss', 'dala', 'mala', 'chap', 'capt', 'watch'])));
 step('s2', 'Pull', T('manual'), 'Pull', '', (() => {
   const st = shield(npc(camp({}, [0, 3, 4]), ['boss', 'chap', 'capt', 'watch', 'dala', 'mala']));
-  Object.assign(st, { [P(1, 0)]: { x: 380, y: 120 }, [P(2, 0)]: { x: 380, y: 880 }, [P(0, 0)]: { x: 250, y: 420 },
-    r1: { points: [[130, 290], [355, 135]] }, r2: { points: [[130, 450], [355, 860]] }, r3: { points: [[130, 160], [240, 395]] } });
+  Object.assign(st, { [P(1, 0)]: { x: 380, y: 120 }, [P(2, 0)]: { x: 380, y: 880 }, [P(0, 0)]: { x: 305, y: 420 },
+    r1: { points: [[280, 430], [365, 140]] }, r2: { points: [[280, 510], [365, 860]] }, r3: { points: [[275, 372], [298, 410]] } });
   cluster(st, REST(1), 320, 225); cluster(st, REST(2), 320, 790);
   return st;
 })());
@@ -112,7 +111,7 @@ step('s5', 'Dala', T('manual'), 'Dala', '', kite(onDrake(drakes(shield(npc({}, [
 step('s6', 'Mala', T('manual'), 'Mala', '', kite(onDrake(drakes(shield(npc({}, ['boss', 'watch'])), false, true), 1)));
 const ALLBACK = [...BACK, ...REST(1), ...REST(2)].filter((id) => !MEL.includes(id) && id !== P(1, 4) && id !== P(2, 4));
 step('s7', 'Watchman', T('manual'), 'Watchman', '', (() => {
-  const st = kite(npc({ t2: { x: 310, y: 978 } }, ['boss']));
+  const st = kite(npc({ t2: { x: 385, y: 978 } }, ['boss']));
   st.watch = { x: 480, y: 330 }; st[P(0, 0)] = { x: 500, y: 262 }; st.mk = { x: 425, y: 300 };
   cluster(st, [...MEL, P(1, 4), P(2, 4)], 380, 445, 4);
   cluster(st, ALLBACK, 280, 620, 4);
@@ -136,8 +135,8 @@ step('s9', 'Ghosts at 5%', T('hp', '5'), 'At 5%', '', (() => {
 
 // To map units: positions and zone sizes x SC.
 steps.forEach((st) => Object.values(st.state).forEach((v) => {
-  ['x', 'y', 'r'].forEach((k) => { if (v[k] != null) v[k] = Math.round(v[k] * SC); });
-  if (v.points) v.points = v.points.map((q) => [Math.round(q[0] * SC), Math.round(q[1] * SC)]);
+  ['x', 'y', 'r'].forEach((k) => { if (v[k] != null) v[k] = Math.round((v[k] - (k === 'x' ? X0 : 0)) * SC); });
+  if (v.points) v.points = v.points.map((q) => [Math.round((q[0] - X0) * SC), Math.round(q[1] * SC)]);
 }));
 const overview = [
   '## Setup',
@@ -178,7 +177,7 @@ const overview = [
 ].join('\n');
 
 const plan = { v: 1, id: 'nyxx-template', title: 'Nyxx: kill order and drakes (template)', encounter: enc,
-  arena: { kind: 'image', src: 'maps/nyxx_platform.webp', imgW: 916, imgH: 784, crop: [211, 83, 331, 534], w: 1240, h: 2000, scale: 2 }, overview, roster: { groups }, objects, steps,
+  arena: { kind: 'image', src: 'maps/nyxx_platform.webp', imgW: 916, imgH: 784, crop: [291, 83, 251, 534], w: 940, h: 2000, scale: 2 }, overview, roster: { groups }, objects, steps,
   caption: { x: 0.02, y: 0.03, collapsed: true } };
 fs.writeFileSync(R + 'examples/nyxx.mnmraid.json', JSON.stringify(plan, null, 1) + '\n');
 console.log('ok', steps.length, 'steps');
