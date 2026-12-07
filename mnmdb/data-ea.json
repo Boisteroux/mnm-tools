@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T02:00:16.229Z",
+  "generatedAt": "2026-12-07T08:00:07.484Z",
   "source": "mnm-tools",
   "ledgerFiles": 60,
-  "events": 12163,
+  "events": 12540,
   "era": "early-access",
   "servers": [
     "estaire",
@@ -11,7 +11,7 @@
   "contributors": [
     {
       "character": "Boisterous",
-      "events": 12163
+      "events": 12540
     }
   ],
   "contributorCount": 1,
@@ -2081,6 +2081,69 @@
       "coin": 3259,
       "corpses": 9
     },
+    "a slime covered skeleton": {
+      "kills": 94,
+      "drops": {
+        "Bone Chips": 48,
+        "Filigreed Medallion": 39,
+        "Torch": 1,
+        "Rusty Steel Chain Tunic": 1,
+        "Linen Scraps": 20,
+        "Rusty Steel Plate Helm": 1,
+        "Rusty Steel Shortsword": 2,
+        "Tattered Padded Leather Cap": 1,
+        "Ancient Bone Marrow": 8,
+        "Tattered Linen Gorget": 1,
+        "Padded Leather Scraps": 9,
+        "Rusty Steel Chain Waistguard": 2,
+        "Steel Scraps": 3,
+        "Rusty Steel Spear": 1,
+        "Rusty Steel Chain Gorget": 2,
+        "Rusty Steel Plate Arming Doublet": 1,
+        "Tattered Padded Leather Cloak": 1,
+        "Cracked Elderwood Staff": 1,
+        "Rusty Steel Longsword": 1,
+        "Rusty Steel Long Spear": 1,
+        "Rusty Steel Plate Girdle": 1,
+        "Rusty Steel Maul": 1,
+        "Spirit World Ch. 21": 1,
+        "Tattered Linen Boots": 1,
+        "Rusty Steel Scimitar": 1,
+        "Rusty Steel Chain Leggings": 1,
+        "Rusty Steel Great Scythe": 1
+      },
+      "zones": {
+        "Sungreet Strand": 274
+      },
+      "coin": 25316,
+      "corpses": 72
+    },
+    "a slime covered snake": {
+      "kills": 0,
+      "drops": {
+        "Valuable Snake Vertebra": 24,
+        "Raw Snake Steak": 11,
+        "Primeval Blood": 1
+      },
+      "zones": {
+        "Sungreet Strand": 45
+      },
+      "coin": 0,
+      "corpses": 28
+    },
+    "a slime covered scarab": {
+      "kills": 0,
+      "drops": {
+        "Valuable Beetle Mandible": 8,
+        "Impressive Beetle Antenna": 3,
+        "Valuable Beetle Thorax": 3
+      },
+      "zones": {
+        "Sungreet Strand": 17
+      },
+      "coin": 0,
+      "corpses": 14
+    },
     "Poacher Garrus": {
       "kills": 3,
       "drops": {
@@ -2367,6 +2430,18 @@
       "coin": 114,
       "corpses": 1
     },
+    "a slime covered bat": {
+      "kills": 0,
+      "drops": {
+        "Firm Bat Membrane": 11,
+        "Raw Bat Steak": 3
+      },
+      "zones": {
+        "Sungreet Strand": 14
+      },
+      "coin": 0,
+      "corpses": 12
+    },
     "a fallen sentinel": {
       "kills": 2,
       "drops": {},
@@ -2405,6 +2480,24 @@
       "harvested": 1,
       "zones": [
         "Evershade Weald"
+      ]
+    },
+    {
+      "id": "ancient_bone_marrow",
+      "gameId": "606c2a266f639fb7dc7962c1",
+      "name": "Ancient Bone Marrow",
+      "droppedBy": [
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 8,
+          "corpses": 72,
+          "rate": 0.1111111111111111
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
       ]
     },
     {
@@ -2690,6 +2783,12 @@
           "rate": 1
         },
         {
+          "mob": "a slime covered skeleton",
+          "drops": 48,
+          "corpses": 72,
+          "rate": 0.6666666666666666
+        },
+        {
           "mob": "a skeletal captive",
           "drops": 3,
           "corpses": 5,
@@ -2729,6 +2828,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Sungreet Strand",
         "Fallen Pass",
         "Grain Cellar",
         "Caves of Irem",
@@ -4291,6 +4391,12 @@
           "drops": 1,
           "corpses": 15,
           "rate": 0.06666666666666667
+        },
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
         }
       ],
       "prices": [
@@ -4301,7 +4407,8 @@
       ],
       "harvested": 0,
       "zones": [
-        "Grimtide Sanctum"
+        "Grimtide Sanctum",
+        "Sungreet Strand"
       ]
     },
     {
@@ -4827,6 +4934,12 @@
           "rate": 0.6060606060606061
         },
         {
+          "mob": "a slime covered skeleton",
+          "drops": 39,
+          "corpses": 72,
+          "rate": 0.5416666666666666
+        },
+        {
           "mob": "a Grimtide fangbearer",
           "drops": 8,
           "corpses": 15,
@@ -4872,6 +4985,7 @@
       "harvested": 0,
       "zones": [
         "Grimtide Sanctum",
+        "Sungreet Strand",
         "Glass Flats",
         "Scarwood"
       ]
@@ -4886,6 +5000,24 @@
       "zones": [
         "Sungreet Strand",
         "Keeper's Bight"
+      ]
+    },
+    {
+      "id": "firm_bat_membrane",
+      "gameId": "93bc25fd31f50fc686214361",
+      "name": "Firm Bat Membrane",
+      "droppedBy": [
+        {
+          "mob": "a slime covered bat",
+          "drops": 11,
+          "corpses": 12,
+          "rate": 0.9166666666666666
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
       ]
     },
     {
@@ -6221,6 +6353,24 @@
       ]
     },
     {
+      "id": "impressive_beetle_antenna",
+      "gameId": "4b653123bc8617161ccb9bb7",
+      "name": "Impressive Beetle Antenna",
+      "droppedBy": [
+        {
+          "mob": "a slime covered scarab",
+          "drops": 3,
+          "corpses": 14,
+          "rate": 0.21428571428571427
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
+      ]
+    },
+    {
       "id": "intact_basilisk_vertebra",
       "gameId": "3abcc5cefdb7213a311aedaa",
       "name": "Intact Basilisk Vertebra",
@@ -7156,6 +7306,12 @@
           "rate": 0.2909090909090909
         },
         {
+          "mob": "a slime covered skeleton",
+          "drops": 20,
+          "corpses": 72,
+          "rate": 0.2777777777777778
+        },
+        {
           "mob": "a visiting cultist",
           "drops": 3,
           "corpses": 12,
@@ -7203,6 +7359,7 @@
       "zones": [
         "Grimtide Sanctum",
         "Glass Flats",
+        "Sungreet Strand",
         "Scarwood",
         "Fallen Pass",
         "Shallow Shoals"
@@ -7881,6 +8038,12 @@
           "rate": 0.16666666666666666
         },
         {
+          "mob": "a slime covered skeleton",
+          "drops": 9,
+          "corpses": 72,
+          "rate": 0.125
+        },
+        {
           "mob": "a cult initiate",
           "drops": 6,
           "corpses": 55,
@@ -7902,6 +8065,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Sungreet Strand",
         "Glass Flats",
         "Grimtide Sanctum",
         "Scarwood",
@@ -8210,6 +8374,24 @@
       ]
     },
     {
+      "id": "primeval_blood",
+      "gameId": "ca3b1076da0b23feb858c9d0",
+      "name": "Primeval Blood",
+      "droppedBy": [
+        {
+          "mob": "a slime covered snake",
+          "drops": 1,
+          "corpses": 28,
+          "rate": 0.03571428571428571
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
+      ]
+    },
+    {
       "id": "pristine_drake_fang",
       "gameId": "372483eb919b44f0168bbfa6",
       "name": "Pristine Drake Fang",
@@ -8352,6 +8534,24 @@
       "harvested": 0,
       "zones": [
         "Shallow Shoals"
+      ]
+    },
+    {
+      "id": "raw_bat_steak",
+      "gameId": "b20b497e6e3c38358efdd7a4",
+      "name": "Raw Bat Steak",
+      "droppedBy": [
+        {
+          "mob": "a slime covered bat",
+          "drops": 3,
+          "corpses": 12,
+          "rate": 0.25
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
       ]
     },
     {
@@ -8735,6 +8935,24 @@
       "zones": [
         "Shallow Shoals",
         "Keeper's Bight"
+      ]
+    },
+    {
+      "id": "raw_snake_steak",
+      "gameId": "06cf05e1fd2c25cf07c72e31",
+      "name": "Raw Snake Steak",
+      "droppedBy": [
+        {
+          "mob": "a slime covered snake",
+          "drops": 11,
+          "corpses": 28,
+          "rate": 0.39285714285714285
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
       ]
     },
     {
@@ -10764,6 +10982,42 @@
       ]
     },
     {
+      "id": "rusty_steel_chain_gorget",
+      "gameId": "64e795426ff51b46ef564a98",
+      "name": "Rusty Steel Chain Gorget",
+      "droppedBy": [
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 2,
+          "corpses": 72,
+          "rate": 0.027777777777777776
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
+      ]
+    },
+    {
+      "id": "rusty_steel_chain_leggings",
+      "gameId": "23845229e19b482008ef213d",
+      "name": "Rusty Steel Chain Leggings",
+      "droppedBy": [
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
+      ]
+    },
+    {
       "id": "rusty_steel_chain_mask",
       "gameId": "d45b11b640f058f008bca501",
       "name": "Rusty Steel Chain Mask",
@@ -10779,6 +11033,42 @@
       "harvested": 0,
       "zones": [
         "Grimtide Sanctum"
+      ]
+    },
+    {
+      "id": "rusty_steel_chain_tunic",
+      "gameId": "d9e989d6a015ebf9102fc00f",
+      "name": "Rusty Steel Chain Tunic",
+      "droppedBy": [
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
+      ]
+    },
+    {
+      "id": "rusty_steel_chain_waistguard",
+      "gameId": "d84aa3a9fb1613cdf3985d33",
+      "name": "Rusty Steel Chain Waistguard",
+      "droppedBy": [
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 2,
+          "corpses": 72,
+          "rate": 0.027777777777777776
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
       ]
     },
     {
@@ -10802,6 +11092,24 @@
       "harvested": 0,
       "zones": [
         "Grimtide Sanctum"
+      ]
+    },
+    {
+      "id": "rusty_steel_great_scythe",
+      "gameId": "ae8cfcb77f4f11cf483d8d96",
+      "name": "Rusty Steel Great Scythe",
+      "droppedBy": [
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
       ]
     },
     {
@@ -10868,13 +11176,38 @@
           "drops": 1,
           "corpses": 65,
           "rate": 0.015384615384615385
+        },
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
         "Scarwood",
-        "Grimtide Sanctum"
+        "Grimtide Sanctum",
+        "Sungreet Strand"
+      ]
+    },
+    {
+      "id": "rusty_steel_longsword",
+      "gameId": "73c1ebba315a26e1a1b3e589",
+      "name": "Rusty Steel Longsword",
+      "droppedBy": [
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
       ]
     },
     {
@@ -10923,13 +11256,38 @@
           "drops": 1,
           "corpses": 15,
           "rate": 0.06666666666666667
+        },
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Sungreet Strand",
         "Grimtide Sanctum",
         "Glass Flats"
+      ]
+    },
+    {
+      "id": "rusty_steel_plate_arming_doublet",
+      "gameId": "2b08b04a5bf37b4777641675",
+      "name": "Rusty Steel Plate Arming Doublet",
+      "droppedBy": [
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
       ]
     },
     {
@@ -11008,12 +11366,37 @@
           "drops": 2,
           "corpses": 55,
           "rate": 0.03636363636363636
+        },
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Glass Flats"
+        "Glass Flats",
+        "Sungreet Strand"
+      ]
+    },
+    {
+      "id": "rusty_steel_plate_helm",
+      "gameId": "e63ec5b77d717545c934d104",
+      "name": "Rusty Steel Plate Helm",
+      "droppedBy": [
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
       ]
     },
     {
@@ -11032,6 +11415,24 @@
       "harvested": 0,
       "zones": [
         "Grimtide Sanctum"
+      ]
+    },
+    {
+      "id": "rusty_steel_scimitar",
+      "gameId": "379e33bea01a2d3f20e8c534",
+      "name": "Rusty Steel Scimitar",
+      "droppedBy": [
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
       ]
     },
     {
@@ -11069,11 +11470,18 @@
           "drops": 2,
           "corpses": 55,
           "rate": 0.03636363636363636
+        },
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 2,
+          "corpses": 72,
+          "rate": 0.027777777777777776
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Sungreet Strand",
         "Glass Flats"
       ]
     },
@@ -11087,12 +11495,19 @@
           "drops": 1,
           "corpses": 15,
           "rate": 0.06666666666666667
+        },
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Grimtide Sanctum"
+        "Grimtide Sanctum",
+        "Sungreet Strand"
       ]
     },
     {
@@ -11639,6 +12054,24 @@
       ]
     },
     {
+      "id": "spirit_world_ch_21",
+      "gameId": "32e493a29e881a42d96a05de",
+      "name": "Spirit World Ch. 21",
+      "droppedBy": [
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
+      ]
+    },
+    {
       "id": "steel_scraps",
       "gameId": "fb157e9594c194dec432dc7c",
       "name": "Steel Scraps",
@@ -11668,6 +12101,12 @@
           "rate": 0.07692307692307693
         },
         {
+          "mob": "a slime covered skeleton",
+          "drops": 3,
+          "corpses": 72,
+          "rate": 0.041666666666666664
+        },
+        {
           "mob": "a cult initiate",
           "drops": 2,
           "corpses": 55,
@@ -11679,7 +12118,8 @@
       "zones": [
         "Grimtide Sanctum",
         "Scarwood",
-        "Glass Flats"
+        "Glass Flats",
+        "Sungreet Strand"
       ]
     },
     {
@@ -12658,6 +13098,12 @@
           "drops": 1,
           "corpses": 6,
           "rate": 0.16666666666666666
+        },
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
         }
       ],
       "prices": [
@@ -12668,7 +13114,8 @@
       ],
       "harvested": 0,
       "zones": [
-        "Grimtide Sanctum"
+        "Grimtide Sanctum",
+        "Sungreet Strand"
       ]
     },
     {
@@ -12687,6 +13134,24 @@
       "harvested": 0,
       "zones": [
         "Fallen Pass"
+      ]
+    },
+    {
+      "id": "tattered_linen_gorget",
+      "gameId": "3333dbf540bda9606e726d26",
+      "name": "Tattered Linen Gorget",
+      "droppedBy": [
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
       ]
     },
     {
@@ -12778,12 +13243,37 @@
           "drops": 1,
           "corpses": 12,
           "rate": 0.08333333333333333
+        },
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Sungreet Strand",
         "Glass Flats"
+      ]
+    },
+    {
+      "id": "tattered_padded_leather_cloak",
+      "gameId": "fa8c5afe164858606982cf57",
+      "name": "Tattered Padded Leather Cloak",
+      "droppedBy": [
+        {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
       ]
     },
     {
@@ -13061,6 +13551,12 @@
           "rate": 0.025
         },
         {
+          "mob": "a slime covered skeleton",
+          "drops": 1,
+          "corpses": 72,
+          "rate": 0.013888888888888888
+        },
+        {
           "mob": "a poacher pathfinder",
           "drops": 1,
           "corpses": 128,
@@ -13179,6 +13675,60 @@
       "harvested": 0,
       "zones": [
         "Evershade Weald"
+      ]
+    },
+    {
+      "id": "valuable_beetle_mandible",
+      "gameId": "1c48abbfec415173076ab7d1",
+      "name": "Valuable Beetle Mandible",
+      "droppedBy": [
+        {
+          "mob": "a slime covered scarab",
+          "drops": 8,
+          "corpses": 14,
+          "rate": 0.5714285714285714
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
+      ]
+    },
+    {
+      "id": "valuable_beetle_thorax",
+      "gameId": "76c65409e2ab9d15ceac5b03",
+      "name": "Valuable Beetle Thorax",
+      "droppedBy": [
+        {
+          "mob": "a slime covered scarab",
+          "drops": 3,
+          "corpses": 14,
+          "rate": 0.21428571428571427
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
+      ]
+    },
+    {
+      "id": "valuable_snake_vertebra",
+      "gameId": "347c9d87aa50ee43639c076c",
+      "name": "Valuable Snake Vertebra",
+      "droppedBy": [
+        {
+          "mob": "a slime covered snake",
+          "drops": 24,
+          "corpses": 28,
+          "rate": 0.8571428571428571
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Sungreet Strand"
       ]
     },
     {
