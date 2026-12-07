@@ -46,7 +46,7 @@ let UIDN = 0;
 
 // ---- Data: classes.json + encounters.json (hand-authored), maps.json for arena images ----
 
-let CL = null, ENC = [], MAPZ = [], IMGS = {}; // IMGS: image file → { width, height } (zone maps + encounter room images)
+let CL = null, ENC = [], DEF_ENC = '', MAPZ = [], IMGS = {}; // IMGS: image file → { width, height } (zone maps + encounter room images)
 const ROLE = {}, CLS = {};
 const ROLE_SHAPES = {
   shield: '<path fill="currentColor" d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/>',
@@ -67,7 +67,7 @@ async function getJSON(u) { const r = await fetch(u, { cache: 'no-cache' }); if 
 async function boot() {
   if (CL) return;
   const [c, e, m] = await Promise.all([getJSON(BASE + 'classes.json'), getJSON(BASE + 'encounters.json'), getJSON('maps.json').catch(() => ({ zones: [] }))]);
-  ENC = e.encounters || [];
+  ENC = e.encounters || []; DEF_ENC = e.default || '';
   MAPZ = (m.zones || []).filter((z) => z.image && !z.comingSoon && z.width && z.height);
   c.roles.forEach((r) => (ROLE[r.id] = r));
   c.classes.forEach((k) => (CLS[k.id] = k));
@@ -581,7 +581,8 @@ function renderList() {
 
 function renderNew() {
   const zones = [...new Set(MAPZ.map((z) => z.name))].sort();
-  let pick = ENC[0] ? ENC[0].id : 'custom', n = ENC[0] ? ENC[0].groups.recommended || 1 : 1, preset = 'standard', touched = false;
+  const def = ENC.find((x) => x.id === DEF_ENC) || ENC[0];
+  let pick = def ? def.id : 'custom', n = def ? def.groups.recommended || 1 : 1, preset = 'standard', touched = false;
   content().innerHTML = '<div class="rp-page rp-new">' +
     '<div class="crumb"><a href="#/">MnMdb</a> › <a href="#/raid">raid planner</a> › new</div><h1>New plan</h1>' +
     '<h3>1. Fight</h3><input type="search" id="rp-encq" placeholder="Search by boss or zone…" autocomplete="off"><div class="rp-enclist" id="rp-enclist"></div>' +
@@ -1417,9 +1418,11 @@ function renderEditor(plan) {
 
 // ---- Router entry (called by app.js) ----
 
+// The example is the default fight's template (encounters.json "default"), else Gaduuz.
+const exampleFile = () => { const e = ENC.find((x) => x.id === DEF_ENC); return e && /^examples\/[\w.-]+\.json$/.test(e.template || '') ? e.template : 'examples/gaduuz.mnmraid.json'; };
 async function openExample(mode) {
   let plan;
-  try { plan = normalize(await getJSON(BASE + 'examples/gaduuz.mnmraid.json')); } catch (e) { content().innerHTML = '<p class="loading">Couldn’t load the example: ' + esc(e.message) + '</p>'; return; }
+  try { plan = normalize(await getJSON(BASE + exampleFile())); } catch (e) { content().innerHTML = '<p class="loading">Couldn’t load the example: ' + esc(e.message) + '</p>'; return; }
   plan.id = EXAMPLE_ID;
   openPlan(plan, mode);
 }

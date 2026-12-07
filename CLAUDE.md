@@ -41,7 +41,9 @@ subsystems live in this one repo:
 - `mnmdb/mnm-raid/` — the **Raid Planner** (`#/raid`, spec in `docs/mnm-raid-spec.md`).
   Its own `mnm-raid.js` + `mnm-raid.css`, loaded on demand by `openRaid()` in app.js; keep
   the editor out of app.js. Phase 1 stores plans in localStorage only. `#/raid` opens your
-  last plan, or the read-only example (`mnm-raid/examples/gaduuz.mnmraid.json`) on a first visit.
+  last plan, or on a first visit the read-only example: the template of the `default` fight in
+  `encounters.json` (Nyxx for now; Gaduuz if it has none). The planner has its own theme
+  (`localStorage['theme.raid']`, dark by default), separate from the site's (`theme`, light).
   Caps (6 per group; 5 groups unless a world boss) are in mnm-raid.js. Test with
   `node scripts/test-mnm-raid.js` while the site is served on :5601 (needs Playwright).
 - `tracker/parse-auctions.js`, `publish-auctions.js`, `capture-auctions.js` — the
