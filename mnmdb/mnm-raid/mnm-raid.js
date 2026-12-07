@@ -16,10 +16,13 @@ const MARKERS = ['skull', 'star', 'x', '1', '2', '3', '4', '5', '6', '7', '8'];
 const ZONE_SHAPES = [['circle', 'Circle'], ['cone', 'Cone'], ['line', 'Line'], ['rect', 'Rectangle']];
 const TRIGGERS = [['start', 'Start'], ['time', 'Time'], ['hp', 'Boss HP %'], ['ability', 'After ability'], ['manual', 'On call']];
 const KIND_Z = { zone: 0, arrow: 1, marker: 2, add: 3, boss: 4, group: 5, player: 6, text: 7 };
-const TOOLS = [ // [id, glyph, title, key]
-  ['select', '↖', 'Select / move (V)', 'v'], ['player', '●', 'Place next unplaced player (P)', 'p'],
-  ['boss', '♛', 'Boss (B)', 'b'], ['add', '☠', 'Add (A)', 'a'], ['zone', '◯', 'Zone: circle, cone, line, rect (Z)', 'z'],
-  ['arrow', '➚', 'Arrow: drag to draw (R)', 'r'], ['text', 'T', 'Text (T)', 't'], ['marker', '✱', 'Marker (M)', 'm']];
+// Floating toolbar over the arena. Zone tools are one 'zone' tool with a shape; roster, NPCs and
+// markers come from the left palette instead (drag or click-then-click).
+const TOOLS = [ // [id, glyph, title, key, zone shape]
+  ['select', '↖', 'Select and move (V)', 'v'], ['arrow', '➚', 'Arrow: drag from start to end (R)', 'r'],
+  ['circle', '◯', 'Circle zone (C)', 'c', 'circle'], ['cone', '◸', 'Cone zone (O)', 'o', 'cone'], ['line', '━', 'Line zone (L)', 'l', 'line'],
+  ['rect', '▭', 'Rectangle zone (B)', 'b', 'rect'], ['text', 'T', 'Text (T)', 't']];
+const MARKER_GLYPH = { skull: '☠', star: '★', x: '✕' };
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -38,28 +41,24 @@ let UIDN = 0;
 
 // ---- Data: classes.json + encounters.json (hand-authored), maps.json for arena images ----
 
-let CL = null, ENC = [], MAPZ = [];
+let CL = null, ENC = [], MAPZ = [], IMGS = {}; // IMGS: image file → { width, height } (zone maps + encounter room images)
 const ROLE = {}, CLS = {};
 const ROLE_SHAPES = {
   shield: '<path fill="currentColor" d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/>',
   cross: '<path fill="currentColor" d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/>',
-  star: '<path fill="currentColor" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7.1L12 17.3 5.8 21l1.6-7.1L2 9.2l7.1-.6z"/>',
-  sword: '<path fill="currentColor" d="M19 2h3v3L10 17l-3-3z"/><path fill="currentColor" d="M5 13l6 6-1.5 1.5-2-2L4 22l-2-2 3.5-3.5-2-2z"/>',
+  eye: '<path fill="none" stroke="currentColor" stroke-width="2.5" d="M2 14s4-6 10-6 10 6 10 6-4 6-10 6S2 14 2 14z"/><circle fill="currentColor" cx="12" cy="14" r="3"/><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" d="M12 2v3M6 4l1.5 2.5M18 4l-1.5 2.5"/>',
+  sword: '<path fill="currentColor" d="M18.5 2H22v3.5L11.5 16 8 12.5z"/><path fill="currentColor" d="M4.2 11.4l8.4 8.4-2 2-8.4-8.4z"/><path fill="currentColor" d="M8.4 17.6l-4.6 4.6-2-2 4.6-4.6z"/>',
+  bow: '<path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M3.5 9.5Q18 5.5 14.5 20.5"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3.5 9.5L14.5 20.5"/><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M4.5 19.5L18 6"/><path fill="currentColor" d="M21.5 2.5l-1.4 7.1-5.7-5.7z"/>',
 };
+const STAR = '<path fill="currentColor" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7.1L12 17.3 5.8 21l1.6-7.1L2 9.2l7.1-.6z"/>';
+const roleIcon = (r, px) => '<svg viewBox="0 0 24 24" width="' + px + '" height="' + px + '" aria-hidden="true">' + (ROLE_SHAPES[r.shape] || '') + '</svg>';
 const EXTRA_DEFS =
   '<symbol id="rp-m-skull" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a8 8 0 0 0-8 8v4l2 1.5V20h12v-4.5l2-1.5v-4a8 8 0 0 0-8-8z"/><circle cx="9" cy="11" r="2" fill="#000"/><circle cx="15" cy="11" r="2" fill="#000"/></symbol>' +
-  '<symbol id="rp-m-star" viewBox="0 0 24 24">' + ROLE_SHAPES.star + '</symbol>' +
+  '<symbol id="rp-m-star" viewBox="0 0 24 24">' + STAR + '</symbol>' +
   '<symbol id="rp-m-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></symbol>' +
   '<symbol id="rp-boss" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6l4 5 5-7 5 7 4-5-2 13H5z"/></symbol>';
 
 async function getJSON(u) { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u + ' → ' + r.status); return r.json(); }
-// An icon file becomes a <symbol> in one shared sprite, so every token <use>s it (tinted by `color`).
-function symbolFrom(id, text) {
-  const svg = new DOMParser().parseFromString(text, 'image/svg+xml').documentElement;
-  if (!svg || svg.nodeName !== 'svg') return '';
-  const attrs = [...svg.attributes].filter((a) => !/^(xmlns|width|height)/.test(a.name)).map((a) => a.name + '="' + esc(a.value) + '"').join(' ');
-  return '<symbol id="' + id + '" ' + attrs + '>' + svg.innerHTML + '</symbol>';
-}
 async function boot() {
   if (CL) return;
   const [c, e, m] = await Promise.all([getJSON(BASE + 'classes.json'), getJSON(BASE + 'encounters.json'), getJSON('maps.json').catch(() => ({ zones: [] }))]);
@@ -67,10 +66,11 @@ async function boot() {
   MAPZ = (m.zones || []).filter((z) => z.image && !z.comingSoon && z.width && z.height);
   c.roles.forEach((r) => (ROLE[r.id] = r));
   c.classes.forEach((k) => (CLS[k.id] = k));
-  const syms = await Promise.all(c.classes.map(async (k) => { try { return symbolFrom('rp-i-' + k.id, await (await fetch(BASE + k.icon)).text()); } catch { return ''; } }));
+  MAPZ.forEach((z) => (IMGS[z.image] = { width: z.width, height: z.height, name: 'Map: ' + z.name }));
+  ENC.forEach((en) => (en.arenas || []).forEach((a) => { const f = String(a.image || '').split('/').pop(); if (f && a.width && a.height) IMGS[f] = { width: a.width, height: a.height, name: a.label || en.name }; }));
   const sprite = document.createElement('div');
   sprite.innerHTML = '<svg id="rp-sprite" xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>' +
-    syms.join('') + Object.entries(ROLE_SHAPES).map(([k, d]) => '<symbol id="rp-r-' + k + '" viewBox="0 0 24 24">' + d + '</symbol>').join('') + EXTRA_DEFS + '</defs></svg>';
+    Object.entries(ROLE_SHAPES).map(([k, d]) => '<symbol id="rp-r-' + k + '" viewBox="0 0 24 24">' + d + '</symbol>').join('') + EXTRA_DEFS + '</defs></svg>';
   document.body.appendChild(sprite.firstChild);
   CL = c;
 }
@@ -101,12 +101,13 @@ function nextId(plan, prefix) {
   let i = 1; while (used.has(prefix + i)) i++;
   return prefix + i;
 }
-function mapByImage(src) { const f = String(src).split('/').pop(); return MAPZ.find((z) => z.image === f); }
+const imgFile = (src) => String(src).split('/').pop();
+function mapByImage(src) { return IMGS[imgFile(src)]; }
 function imageArena(src, crop) {
   const z = mapByImage(src); if (!z) return shapeArena('circle');
   const c = crop && crop.length === 4 && crop[2] > 0 && crop[3] > 0 ? crop.map((n) => Math.round(+n)) : [0, 0, z.width, z.height];
   const k = U / Math.max(c[2], c[3]);
-  return { kind: 'image', src: 'maps/' + z.image, imgW: z.width, imgH: z.height, crop: c, w: Math.round(c[2] * k), h: Math.round(c[3] * k) };
+  return { kind: 'image', src: 'maps/' + imgFile(src), imgW: z.width, imgH: z.height, crop: c, w: Math.round(c[2] * k), h: Math.round(c[3] * k) };
 }
 function shapeArena(shape, points) { return { kind: 'shape', shape, points: points || null, w: U, h: U }; }
 function arenaFor(enc) {
@@ -176,7 +177,11 @@ function normalize(o) {
     g.id = String(g.id); g.name = String(g.name || 'Group ' + (i + 1)); g.short = String(g.short || 'G' + (i + 1)).slice(0, 6);
     g.color = safeColor(g.color, GROUP_COLORS[i % GROUP_COLORS.length]);
     g.slots = (Array.isArray(g.slots) ? g.slots : []).filter((s) => s && s.id);
-    g.slots.forEach((s) => { s.id = String(s.id); if (!ROLE[s.role] && CL) s.role = 'dps'; if (s.class && CL && !CLS[s.class]) s.class = null; s.name = s.name ? String(s.name).slice(0, 40) : null; });
+    g.slots.forEach((s) => {
+      s.id = String(s.id); if (!ROLE[s.role] && CL) s.role = 'dps'; if (s.class && CL && !CLS[s.class]) s.class = null;
+      if (s.class && CL && !CLS[s.class].roles.includes(s.role)) s.role = CLS[s.class].roles[0]; // e.g. older plans: Wizard was 'dps', now 'ranged'
+      s.name = s.name ? String(s.name).slice(0, 40) : null; // kept for a later phase; never shown (plans name classes/roles, not people)
+    });
   });
   o.objects = (Array.isArray(o.objects) ? o.objects : []).filter((x) => x && x.id && KIND_Z[x.kind] != null);
   o.objects.forEach((x) => { x.id = String(x.id); if (x.color) x.color = safeColor(x.color); });
@@ -332,9 +337,10 @@ function objMarkup(X, o, s, a, opt) {
   switch (o.kind) {
     case 'player': {
       const e = X.slot.get(o.id); if (!e) return '';
+      // Role-coloured disc, group-coloured ring, 3-letter class code (role glyph when the slot is any class), role badge.
       const role = ROLE[e.s.role] || ROLE.dps, k = e.s.class && CLS[e.s.class];
-      const badge = k ? '<g transform="translate(14 -14)"><circle r="8" fill="' + role.color + '" stroke="#0b0d10" stroke-width="2"/>' + useIcon('rp-r-' + role.shape, 10) + '</g>' : '';
-      return wrap('<circle r="20" fill="' + role.color + '" stroke="' + e.g.color + '" stroke-width="5"/>' + (k ? useIcon('rp-i-' + k.id, 22) : useIcon('rp-r-' + role.shape, 20)) + badge + label(e.s.name || (k ? k.label : ''), 37), at);
+      const badge = k ? '<g transform="translate(18 -18)"><circle r="11" fill="' + role.color + '" stroke="#0b0d10" stroke-width="2.5"/>' + useIcon('rp-r-' + role.shape, 14) + '</g>' : '';
+      return wrap('<circle r="24" fill="' + role.color + '" stroke="' + e.g.color + '" stroke-width="5"/>' + (k ? '<text class="rp-code" y="1">' + esc(k.abbr) + '</text>' : useIcon('rp-r-' + role.shape, 26)) + badge, at);
     }
     case 'group': {
       const g = X.group.get(o.id); if (!g) return '';
@@ -670,28 +676,37 @@ function renderViewer(plan, editBlocked) {
 }
 
 // ---- Editor (desktop) ----
+// Layout follows raidplan-style tools: palette on the left (drag things onto the arena), step tabs
+// and a floating toolbar over the arena, properties on the right with a layers list under it.
+
+// A roster slot as an HTML disc (palette chips, assignments): same look as the arena token.
+function ballHTML(s, g, px) {
+  const role = ROLE[s.role] || ROLE.dps, k = s.class && CLS[s.class];
+  return '<span class="rp-ball" style="--rc:' + role.color + ';--gc:' + g.color + ';--sz:' + px + 'px">' + (k ? esc(k.abbr) : roleIcon(role, Math.round(px * 0.55))) +
+    (k ? '<i class="rp-badge">' + roleIcon(role, Math.max(8, Math.round(px * 0.32))) + '</i>' : '') + '</span>';
+}
+const slotLabel = (s) => (s.class && CLS[s.class] ? CLS[s.class].label : 'Any ' + (ROLE[s.role] || ROLE.dps).label);
 
 function renderEditor(plan) {
-  const E = { plan, step: 0, sel: new Set(), tool: 'select', zoneShape: 'circle', marker: 'skull', snap: false, tab: 'step', undo: [], redo: [], drag: null, before: null, pending: null, poly: null, crop: null, space: false, showCap: false };
+  const E = { plan, step: 0, sel: new Set(), tool: 'select', snap: false, ltab: 'roster', rtab: 'props', undo: [], redo: [], drag: null, before: null, pending: null, poly: null, crop: null, space: false, showCap: true, showAssign: false, layersOpen: true, encOpen: false };
   const P0 = () => E.plan, cur = () => E.plan.steps[E.step];
+  const tabBtns = (attr, list) => list.map(([k, t]) => '<button type="button" ' + attr + '="' + k + '">' + t + '</button>').join('');
   content().innerHTML = '<div class="rp-ed" id="rp-edit">' +
-    '<div class="rp-top"><a href="#/raid" class="rp-back" title="All plans">‹</a>' +
-      '<input class="rp-title-in" data-b="plan.title" value="' + esc(plan.title) + '" aria-label="Plan title">' +
-      '<span class="rp-enc" id="rp-enc"></span><span class="rp-spacer"></span><span class="rp-muted" id="rp-saved"></span>' +
-      '<button type="button" data-act="undo" title="Undo (Ctrl+Z)">↶</button><button type="button" data-act="redo" title="Redo (Ctrl+Shift+Z)">↷</button>' +
-      '<label class="rp-chk"><input type="checkbox" id="rp-snap"> Snap</label>' +
-      '<label class="rp-chk" title="Show the step caption while editing"><input type="checkbox" id="rp-showcap"> Caption</label>' +
-      '<a class="rp-btn" href="#/raid/' + esc(plan.id) + '">View</a><button type="button" class="rp-btn" data-act="export">Export</button></div>' +
-    '<div class="rp-tools" id="rp-tools">' + TOOLS.map(([id, g, t]) => '<button type="button" data-tool="' + id + '" title="' + esc(t) + '">' + g + '</button>').join('') + '</div>' +
-    '<div class="rp-stagewrap" id="rp-stage">' + overlayMarkup() + '<div class="rp-topt" id="rp-topt"></div><div class="rp-hint" id="rp-hint" hidden></div></div>' +
-    '<aside class="rp-side"><div class="rp-tray" id="rp-tray"></div><div class="rp-tabs" id="rp-tabs">' +
-      [['step', 'Step'], ['sel', 'Selection'], ['roster', 'Roster'], ['enc', 'Encounter'], ['ov', 'Overview']].map(([k, t]) => '<button type="button" data-tab="' + k + '">' + t + '</button>').join('') +
-      '</div><div class="rp-panel" id="rp-panel"></div></aside>' +
-    '<div class="rp-bottom"><div id="rp-pbar"></div><div class="rp-strip" id="rp-steps"></div></div></div>';
+    '<header class="rp-top"><a href="#/raid" class="rp-back" title="All plans">‹</a><b class="rp-brand">Raid Planner</b><span class="rp-enc" id="rp-enc"></span><span class="rp-spacer"></span>' +
+      '<label class="rp-titlef">Plan <input class="rp-title-in" data-b="plan.title" value="' + esc(plan.title) + '" aria-label="Plan title"></label>' +
+      '<span class="rp-muted" id="rp-saved"></span><a class="rp-btn" href="#/raid/' + esc(plan.id) + '">View</a><button type="button" class="rp-btn rp-primary" data-act="export">Export</button></header>' +
+    '<aside class="rp-left"><div class="rp-ptabs">' + tabBtns('data-ltab', [['roster', 'Roster'], ['enc', 'Encounter'], ['marks', 'Markers']]) + '</div><div class="rp-lbody" id="rp-left"></div></aside>' +
+    '<main class="rp-mid"><div class="rp-stepbar"><div class="rp-steptabs" id="rp-steps"></div><button type="button" class="rp-stepplus" data-act="step-dup" title="Add a step (copies this one)">+</button>' +
+        '<span class="rp-spacer"></span><button type="button" class="rp-icon" data-act="undo" title="Undo (Ctrl+Z)">↶</button><button type="button" class="rp-icon" data-act="redo" title="Redo (Ctrl+Shift+Z)">↷</button></div>' +
+      '<div class="rp-toolrow"><span class="rp-spacer"></span><div class="rp-toolbar" id="rp-tools">' + TOOLS.map(([id, g, t]) => '<button type="button" data-tool="' + id + '" title="' + esc(t) + '" aria-label="' + esc(t) + '">' + g + '</button>').join('') + '</div>' +
+        '<span class="rp-spacer rp-ovbtns"><button type="button" data-act="assign">Assignments</button><button type="button" data-act="notes" title="Show the step notes over the arena">Notes</button></span></div>' +
+      '<div class="rp-stagewrap" id="rp-stage">' + overlayMarkup() + '<div class="rp-assign" id="rp-assign" hidden></div><div class="rp-hint" id="rp-hint" hidden></div></div>' +
+      '<div id="rp-pbar"></div></main>' +
+    '<aside class="rp-right"><div class="rp-ptabs">' + tabBtns('data-rtab', [['props', 'Properties'], ['bg', 'Background'], ['ov', 'Overview']]) + '</div><div class="rp-panel" id="rp-panel"></div><div class="rp-layers" id="rp-layers"></div></aside></div>';
   const root = $('rp-edit'), host = $('rp-stage');
-  const P = E.P = makePlayer(P0, () => { if (!document.body.contains(host)) return P.stop(); drawArena(); syncPlaybar(P, P0().steps.length); if (!P.playing && P.cur() !== E.step && Number.isInteger(P.p)) { E.step = P.p; drawSteps(); drawPanel(); } });
+  const P = E.P = makePlayer(P0, () => { if (!document.body.contains(host)) return P.stop(); drawArena(); syncPlaybar(P, P0().steps.length); if (!P.playing && P.cur() !== E.step && Number.isInteger(P.p)) { E.step = P.p; drawSteps(); drawPanel(); drawLeft(); drawLayers(); } });
   $('rp-pbar').innerHTML = playbarMarkup(P);
-  wirePlaybar(P, 0, () => { E.step = P.cur(); drawSteps(); if (E.tab === 'step') drawPanel(); });
+  wirePlaybar(P, 0, () => { E.step = P.cur(); drawSteps(); drawLeft(); drawLayers(); if (!E.sel.size) drawPanel(); });
   const S = E.stage = makeStage(host, P0, { down, move, up, cancel: () => { E.drag = null; }, panKey: () => E.space });
   wireCaption(host, plan, () => mutate(() => {}, true));
 
@@ -705,7 +720,8 @@ function renderEditor(plan) {
   function restore(json) {
     E.plan = normalize(JSON.parse(json));
     E.step = clamp(E.step, 0, E.plan.steps.length - 1); P.p = E.step;
-    E.sel.forEach((id) => { if (!E.plan.objects.some((o) => o.id === id)) E.sel.delete(id); });
+    const ids = new Set(E.plan.objects.map((o) => o.id));
+    E.sel.forEach((id) => { if (!ids.has(id)) E.sel.delete(id); });
     S.setArena(true); refresh(); saveSoon();
   }
   const undo = () => { if (!E.undo.length) return toast('Nothing to undo'); E.redo.push(snap()); restore(E.undo.pop()); };
@@ -715,45 +731,51 @@ function renderEditor(plan) {
   const sn = (v) => (E.snap ? Math.round(v / GRID) * GRID : r1(v));
   const ptS = (e) => { const p = S.pt(e); return { x: sn(p.x), y: sn(p.y) }; };
   const objOf = (id) => E.plan.objects.find((o) => o.id === id);
-  const posOf = (s) => (s.points ? s.points[0] : s);
+  const toolShape = (t) => (TOOLS.find((x) => x[0] === t) || [])[4];
   function zoneDefaults(shape) { return shape === 'cone' ? { r: 220, rot: -90 } : shape === 'line' ? { r: 320, w: 50, rot: 0 } : shape === 'rect' ? { w: 220, h: 140, rot: 0 } : { r: 90 }; }
-  function createAt(kind, pt) {
+  function createAt(kind, pt, opt) {
+    opt = opt || {};
     const pl = E.plan, st = cur().state;
-    const prefix = { boss: 'b', add: 'a', zone: 'z', text: 't', marker: 'm', arrow: 'r' }[kind], id = nextId(pl, prefix);
-    const o = { id, kind };
+    const prefix = { boss: 'b', add: 'a', zone: 'z', text: 't', marker: 'm', arrow: 'r' }[kind]; if (!prefix) return null;
+    const id = nextId(pl, prefix), o = { id, kind };
     if (kind === 'boss') o.label = pl.encounter.name;
     if (kind === 'add') o.label = 'Add';
-    if (kind === 'zone') Object.assign(o, { shape: E.zoneShape, color: '#ef4444', opacity: 0.35, label: '' }, E.zoneShape === 'cone' ? { arc: 60 } : {});
+    const shape = ZONE_SHAPES.some((z) => z[0] === opt.shape) ? opt.shape : 'circle';
+    if (kind === 'zone') Object.assign(o, { shape, color: '#ef4444', opacity: 0.35, label: opt.label || '' }, shape === 'cone' ? { arc: 60 } : {});
     if (kind === 'text') Object.assign(o, { text: 'Text', size: 28, color: '#ffffff' });
-    if (kind === 'marker') Object.assign(o, { icon: E.marker, color: '#facc15' });
+    if (kind === 'marker') Object.assign(o, { icon: MARKERS.includes(opt.icon) ? opt.icon : 'skull', color: '#facc15' });
     if (kind === 'arrow') Object.assign(o, { color: '#facc15', width: 6 });
     pl.objects.push(o);
-    st[id] = kind === 'arrow' ? { points: [[pt.x, pt.y], [pt.x, pt.y]] } : kind === 'zone' ? Object.assign({ x: pt.x, y: pt.y }, zoneDefaults(E.zoneShape)) : { x: pt.x, y: pt.y };
+    st[id] = kind === 'arrow' ? { points: [[pt.x, pt.y], [pt.x, pt.y]] } : kind === 'zone' ? Object.assign({ x: pt.x, y: pt.y }, zoneDefaults(shape)) : { x: pt.x, y: pt.y };
     return id;
   }
-  // Tray = roster entries with no position in this step. A group shown as one token hides its players.
+  // Roster entries with no position in this step. A group shown as one token hides its players.
   function unplaced() {
     const st = cur().state, out = [];
-    E.plan.roster.groups.forEach((g) => {
-      if (st[g.id]) return;
-      const anyPlaced = g.slots.some((s) => st[s.id]);
-      g.slots.forEach((s) => { if (!st[s.id]) out.push({ id: s.id, g, s }); });
-      if (!anyPlaced) out.push({ id: g.id, g, group: true });
-    });
+    E.plan.roster.groups.forEach((g) => { if (!st[g.id]) g.slots.forEach((s) => { if (!st[s.id]) out.push({ id: s.id, g, s }); }); });
     return out;
   }
+  // Palette ids: a slot/group/NPC id moves that thing here; 'new:<kind>', 'mk:<icon>' and 'ab:<index>' create one.
   function place(id, pt) {
-    const st = cur().state, e = index(E.plan).slot.get(id);
+    const st = cur().state, X = index(E.plan);
+    if (id.startsWith('new:')) return createAt(id.slice(4), pt);
+    if (id.startsWith('mk:')) return createAt('marker', pt, { icon: id.slice(3) });
+    if (id.startsWith('ab:')) { const a = E.plan.encounter.abilities[+id.slice(3)]; return a ? createAt('zone', pt, { shape: a.shape, label: a.name }) : null; }
+    if (!objOf(id)) return null;
+    const e = X.slot.get(id), g = X.group.get(id);
     if (e && st[e.g.id]) delete st[e.g.id]; // placing a player expands the group token
+    if (g) g.slots.forEach((s) => delete st[s.id]); // the group token stands in for its players
     st[id] = { x: pt.x, y: pt.y };
+    return id;
   }
+  const isNew = (id) => /^(new|mk|ab):/.test(id);
   function placeAll() {
     const A = E.plan.arena, st = cur().state;
     E.plan.roster.groups.forEach((g, gi) => {
       if (st[g.id]) return;
       const todo = g.slots.filter((s) => !st[s.id]);
-      const y = A.h * 0.88 - gi * 70, x0 = A.w / 2 - ((todo.length - 1) * 70) / 2;
-      todo.forEach((s, i) => { st[s.id] = { x: sn(x0 + i * 70), y: sn(Math.max(40, y)) }; });
+      const y = A.h * 0.88 - gi * 76, x0 = A.w / 2 - ((todo.length - 1) * 76) / 2;
+      todo.forEach((s, i) => { st[s.id] = { x: sn(x0 + i * 76), y: sn(Math.max(40, y)) }; });
     });
   }
   // Large raids: a group as one token. Collapsing puts it at its players' centre; expanding fans them out round it.
@@ -800,7 +822,7 @@ function renderEditor(plan) {
     const pt = ptS(e), raw = S.pt(e), t = e.target, h = t.closest('[data-h]'), oEl = t.closest('.rp-o');
     if (E.crop) { E.drag = { kind: 'crop', a: raw }; E.crop.rect = [raw.x, raw.y, 0, 0]; return drawCrop(); }
     if (E.poly) { E.poly.push([pt.x, pt.y]); return drawUI(); }
-    if (E.pending) { const id = E.pending; E.pending = null; mutate(() => { place(id, pt); E.sel = new Set([id]); }); return; }
+    if (E.pending) { const id = E.pending; E.pending = null; mutate(() => { const n = place(id, pt); E.sel = new Set(n ? [n] : []); E.rtab = 'props'; }); return; }
     if (h) { E.drag = { kind: 'handle', id: h.dataset.id, h: h.dataset.h, i: +h.dataset.i || 0, before: snap() }; return; }
     if (E.tool === 'select') {
       if (oEl) {
@@ -810,24 +832,19 @@ function renderEditor(plan) {
         const st = cur().state, orig = {};
         E.sel.forEach((k) => { if (st[k]) orig[k] = clone(st[k]); });
         E.drag = { kind: 'move', start: raw, orig, before: snap() };
-        if (E.tab === 'step') E.tab = 'sel';
-        drawPanel(); drawTabs();
       } else {
         if (!e.shiftKey) E.sel.clear();
-        E.drag = { kind: 'box', a: raw, b: raw }; drawPanel();
+        E.drag = { kind: 'box', a: raw, b: raw };
       }
+      E.rtab = 'props'; drawTabs(); drawPanel(); drawLeft(); drawLayers();
       return drawArena();
     }
-    if (E.tool === 'player') {
-      const u = unplaced()[0]; if (!u) { toast('Everyone is placed in this step.'); return; }
-      return mutate(() => { place(u.id, pt); E.sel = new Set([u.id]); });
-    }
-    const before = snap(), id = createAt(E.tool, pt);
-    E.sel = new Set([id]);
+    const before = snap(), shape = toolShape(E.tool), id = shape ? createAt('zone', pt, { shape }) : createAt(E.tool, pt);
+    E.sel = new Set([id]); E.rtab = 'props';
     if (E.tool === 'arrow') { E.drag = { kind: 'handle', id, h: 'pt', i: 1, before, created: true }; drawArena(); return; }
     commit(before);
     if (!e.shiftKey) setTool('select');
-    E.tab = 'sel'; refresh();
+    refresh();
   }
   function move(e) {
     const d = E.drag; if (!d) return;
@@ -862,19 +879,18 @@ function renderEditor(plan) {
       if (x1 - x0 > 4 || y1 - y0 > 4) {
         const st = cur().state, inBox = (p) => p[0] >= x0 && p[0] <= x1 && p[1] >= y0 && p[1] <= y1;
         for (const id in st) { const s = st[id]; if (s.points ? s.points.some(inBox) : inBox([s.x, s.y])) E.sel.add(id); }
-        if (E.sel.size) E.tab = 'sel';
       }
       return refresh();
     }
-    if (d.kind === 'handle' && d.created) { const s = cur().state[d.id], p = s.points; if (Math.hypot(p[1][0] - p[0][0], p[1][1] - p[0][1]) < 8) { p[1] = [p[0][0] + 120, p[0][1]]; } setTool('select'); E.tab = 'sel'; }
+    if (d.kind === 'handle' && d.created) { const s = cur().state[d.id], p = s.points; if (Math.hypot(p[1][0] - p[0][0], p[1][1] - p[0][1]) < 8) { p[1] = [p[0][0] + 120, p[0][1]]; } setTool('select'); }
     commit(d.before); refresh();
   }
 
-  // -- drawing --
+  // -- drawing: arena --
   function selRing(s, o) {
     if (s.points) return '<polyline points="' + s.points.map((p) => r1(p[0]) + ',' + r1(p[1])).join(' ') + '" class="rp-selr" fill="none"/>';
-    const r = o.kind === 'zone' ? (o.shape === 'circle' ? (+s.r || 0) + 6 : 0) : o.kind === 'boss' ? (+o.size || 38) + 8 : o.kind === 'group' ? 40 : o.kind === 'text' ? 0 : 28;
-    return r ? '<circle cx="' + r1(s.x) + '" cy="' + r1(s.y) + '" r="' + r1(r) + '" class="rp-selr" fill="none"/>' : '<circle cx="' + r1(s.x) + '" cy="' + r1(s.y) + '" r="6" class="rp-selr" fill="none"/>';
+    const r = o.kind === 'zone' ? (o.shape === 'circle' ? (+s.r || 0) + 6 : 0) : o.kind === 'boss' ? (+o.size || 38) + 8 : o.kind === 'group' ? 40 : o.kind === 'text' ? 0 : 32;
+    return '<circle cx="' + r1(s.x) + '" cy="' + r1(s.y) + '" r="' + r1(r || 6) + '" class="rp-selr" fill="none"/>';
   }
   function handles(id, o, s, hr) {
     const H = (x, y, h, i) => '<circle class="rp-h" data-id="' + esc(id) + '" data-h="' + h + '"' + (i != null ? ' data-i="' + i + '"' : '') + ' cx="' + r1(x) + '" cy="' + r1(y) + '" r="' + r1(hr) + '"/>';
@@ -916,74 +932,141 @@ function renderEditor(plan) {
     const r = c.rect;
     S.ui.innerHTML = r ? '<path fill="rgba(0,0,0,.55)" fill-rule="evenodd" d="M0 0H' + A.imgW + 'V' + A.imgH + 'H0Z M' + r1(r[0]) + ' ' + r1(r[1]) + 'h' + r1(r[2]) + 'v' + r1(r[3]) + 'h' + r1(-r[2]) + 'Z"/><rect class="rp-box" x="' + r1(r[0]) + '" y="' + r1(r[1]) + '" width="' + r1(r[2]) + '" height="' + r1(r[3]) + '"/>' : '';
   }
+  function pendingName(id) {
+    if (id.startsWith('new:')) return { boss: 'a new boss', add: 'a new add', text: 'a text label' }[id.slice(4)] || 'it';
+    if (id.startsWith('mk:')) return 'the marker';
+    if (id.startsWith('ab:')) { const a = E.plan.encounter.abilities[+id.slice(3)]; return a ? esc(a.name) : 'it'; }
+    const X = index(E.plan), e = X.slot.get(id), g = X.group.get(id), o = objOf(id);
+    return esc(e ? slotLabel(e.s) + ' (' + e.g.short + ')' : g ? g.name : (o && o.label) || 'it');
+  }
   function drawTools() {
     root.querySelectorAll('[data-tool]').forEach((b) => b.classList.toggle('on', b.dataset.tool === E.tool));
-    const topt = $('rp-topt');
-    topt.innerHTML = E.tool === 'zone' ? ZONE_SHAPES.map(([k, t]) => '<button type="button" data-zshape="' + k + '" class="' + (E.zoneShape === k ? 'on' : '') + '">' + t + '</button>').join('') + '<span class="rp-muted">Click the arena to place · Shift keeps the tool</span>'
-      : E.tool === 'marker' ? MARKERS.map((k) => '<button type="button" data-mk="' + k + '" class="' + (E.marker === k ? 'on' : '') + '">' + (k === 'skull' ? '☠' : k === 'star' ? '★' : k === 'x' ? '✕' : k) + '</button>').join('')
-      : E.tool === 'arrow' ? '<span class="rp-muted">Drag from start to end</span>'
-      : E.tool === 'player' ? '<span class="rp-muted">Each click places the next unplaced player</span>' : '';
-    topt.hidden = !topt.innerHTML;
     const hint = $('rp-hint');
-    hint.hidden = !(E.poly || E.crop || E.pending);
     hint.innerHTML = E.poly ? 'Click to add corners · <b>Enter</b> or <button type="button" data-act="poly-done">Finish</button> · Esc cancels'
       : E.crop ? 'Drag a rectangle round the room · <button type="button" data-act="crop-done">Apply</button> <button type="button" data-act="crop-cancel">Cancel</button>'
-      : E.pending ? 'Click the arena to place it · Esc cancels' : '';
+      : E.pending ? 'Click the arena to place ' + pendingName(E.pending) + ' · Esc cancels'
+      : E.tool === 'arrow' ? 'Drag from where the arrow starts to where it ends'
+      : E.tool !== 'select' ? 'Click the arena to place it · hold Shift to keep the tool' : '';
+    hint.hidden = !hint.innerHTML;
     host.classList.toggle('rp-placing', E.tool !== 'select' || !!E.pending || !!E.poly);
   }
   function setTool(t) { E.tool = t; E.pending = null; drawTools(); }
-  function drawTray() {
-    const u = unplaced();
-    $('rp-tray').innerHTML = '<div class="rp-trayh"><b>Unplaced in this step</b> <span class="rp-muted">' + u.filter((x) => !x.group).length + '</span>' +
-      (u.some((x) => !x.group) ? '<button type="button" data-act="place-all">Place all</button>' : '') + '</div><div class="rp-trayl">' +
-      (u.length ? u.map((x) => {
-        const role = x.s && (ROLE[x.s.role] || ROLE.dps), k = x.s && x.s.class && CLS[x.s.class];
-        return '<button type="button" class="rp-trayi" data-tray="' + esc(x.id) + '" style="--gc:' + x.g.color + ';--rc:' + (role ? role.color : x.g.color) + '" title="Drag onto the arena, or click then click the arena">' +
-          (x.group ? '<i class="rp-tg">' + esc(x.g.short) + '</i>' + esc(x.g.name) + ' token' : '<i class="rp-tp"></i>' + esc(x.s.name || (k ? k.label : role.label))) + '</button>';
-      }).join('') : '<span class="rp-muted">Everyone is placed.</span>') + '</div>';
-  }
+
+  // -- drawing: step tabs, palette, panels, layers, assignments --
   function drawSteps() {
-    $('rp-steps').innerHTML = stepCards(E.plan, E.step, true) +
-      '<div class="rp-stepadd"><button type="button" data-act="step-dup" title="Copy this step as the next one (the usual way to add a step)">+ Duplicate</button><button type="button" data-act="step-blank">+ Blank</button></div>';
+    $('rp-steps').innerHTML = E.plan.steps.map((s, i) => '<button type="button" class="rp-stab' + (i === E.step ? ' on' : '') + '" data-step="' + i + '" draggable="true" title="' + esc(trigText(E.plan, s.trigger)) + ' · drag to reorder"><b>' + (i + 1) + '</b> ' + esc(s.title) + '</button>').join('');
   }
-  function drawTabs() { root.querySelectorAll('[data-tab]').forEach((b) => b.classList.toggle('on', b.dataset.tab === E.tab)); }
+  function drawTabs() {
+    root.querySelectorAll('[data-ltab]').forEach((b) => b.classList.toggle('on', b.dataset.ltab === E.ltab));
+    root.querySelectorAll('[data-rtab]').forEach((b) => b.classList.toggle('on', b.dataset.rtab === E.rtab));
+    root.querySelector('[data-act="notes"]').classList.toggle('on', E.showCap);
+    root.querySelector('[data-act="assign"]').classList.toggle('on', E.showAssign);
+  }
   const fld = (label, inner, cls) => '<label class="rp-f' + (cls ? ' ' + cls : '') + '"><span>' + label + '</span>' + inner + '</label>';
   const inp = (b, val, extra) => '<input data-b="' + b + '" value="' + esc(val == null ? '' : val) + '" ' + (extra || '') + '>';
   const num = (b, val, extra) => inp(b, val == null ? '' : r1(val), 'type="number" ' + (extra || ''));
   const sel = (b, opts, val, extra) => '<select data-b="' + b + '" ' + (extra || '') + '>' + opts.map(([v, t]) => '<option value="' + esc(v) + '"' + (String(v) === String(val == null ? '' : val) ? ' selected' : '') + '>' + esc(t) + '</option>').join('') + '</select>';
   const ta = (b, val, extra) => '<textarea data-b="' + b + '" ' + (extra || '') + '>' + esc(val) + '</textarea>';
   const roleOpts = () => CL.roles.map((r) => [r.id, r.label]);
-  const classOpts = () => [['', '— any —']].concat(CL.classes.map((k) => [k.id, k.label + ' (' + k.roles.map((r) => ROLE[r].label).join('/') + ')']));
+  const classOpts = () => [['', '— any class —']].concat(CL.classes.map((k) => [k.id, k.abbr + ' · ' + k.label]));
+  const chipCls = (id, placed) => (placed ? ' placed' : '') + (E.sel.has(id) ? ' on' : '') + (E.pending === id ? ' armed' : '');
+
+  function leftRoster() {
+    const pl = E.plan, eg = pl.encounter.groups, n = pl.roster.groups.length, st = cur().state;
+    const warn = n < (eg.min || 0) ? 'Below the minimum of ' + eg.min + ' groups for this fight.' : eg.max != null && n > eg.max ? 'Above the maximum of ' + eg.max + ' groups.' : '';
+    const reqs = pl.encounter.requires.map((r) => {
+      const have = pl.roster.groups.reduce((a, g) => a + g.slots.filter((s) => (r.class ? s.class === r.class : s.role === r.role)).length, 0), need = +r.count || 1;
+      const what = r.class ? (CLS[r.class] ? CLS[r.class].label : r.class) : ROLE[r.role] ? ROLE[r.role].label : r.role;
+      return '<li class="' + (have >= need ? 'ok' : 'bad') + '">' + (have >= need ? '✓' : '✗') + ' Needs ' + need + ' ' + esc(what) + (have >= need ? '' : ' (have ' + have + ')') + (r.why ? ' <span class="rp-muted">· ' + esc(r.why) + '</span>' : '') + '</li>';
+    }).join('');
+    const left = unplaced().length;
+    return '<p class="rp-muted rp-tip">Drag onto the arena, or click then click the arena. Click a group’s name to edit it.</p>' +
+      (warn ? '<p class="rp-warn">' + warn + '</p>' : '') + (reqs ? '<ul class="rp-reqs">' + reqs + '</ul>' : '') +
+      pl.roster.groups.map((g) => {
+        const asTok = !!st[g.id], placedN = g.slots.filter((s) => st[s.id]).length;
+        return '<section class="rp-lgrp" style="--gc:' + g.color + '"><div class="rp-lgh">' +
+          '<button type="button" class="rp-gball' + chipCls(g.id, asTok) + '" data-tray="' + esc(g.id) + '" title="Drag to show ' + esc(g.name) + ' as one token">' + esc(g.short) + '</button>' +
+          '<button type="button" class="rp-lgname" data-pick="' + esc(g.id) + '" title="Edit this group">' + esc(g.name) + '</button>' +
+          '<span class="rp-muted">' + (asTok ? 'one token' : placedN + '/' + g.slots.length + ' placed') + '</span></div>' +
+          '<div class="rp-chips">' + g.slots.map((s) => '<button type="button" class="rp-chip3' + chipCls(s.id, asTok || st[s.id]) + '" data-tray="' + esc(s.id) + '" title="' + esc(slotLabel(s)) + '">' + ballHTML(s, g, 30) + '<span>' + esc(s.class && CLS[s.class] ? CLS[s.class].label : (ROLE[s.role] || ROLE.dps).label) + '</span></button>').join('') +
+          '<button type="button" class="rp-chip3 rp-chipadd" data-act="slot-add" data-g="' + esc(g.id) + '" title="Add a slot to ' + esc(g.name) + '">+</button></div></section>';
+      }).join('') +
+      '<div class="rp-btns"><button type="button" data-act="group-add">+ Add group</button>' + (left ? '<button type="button" data-act="place-all">Place the ' + left + ' not placed</button>' : '') + '</div>' +
+      '<h5>Roles</h5><div class="rp-legend">' + CL.roles.map((r) => '<span title="' + esc(r.label) + '"><i class="rp-ball" style="--rc:' + r.color + ';--gc:transparent;--sz:28px">' + roleIcon(r, 16) + '</i>' + esc(r.label) + '</span>').join('') + '</div>';
+  }
+  function leftEnc() {
+    const pl = E.plan, e = pl.encounter, st = cur().state, npcs = pl.objects.filter((o) => o.kind === 'boss' || o.kind === 'add');
+    const abShape = (a) => (ZONE_SHAPES.find((z) => z[0] === a.shape) || ZONE_SHAPES[0])[1].toLowerCase();
+    return '<h5>NPCs</h5><div class="rp-npcs">' + npcs.map((o) => '<button type="button" class="rp-npc' + chipCls(o.id, st[o.id]) + '" data-tray="' + esc(o.id) + '"><i class="rp-nb rp-nb-' + o.kind + '">' + (o.kind === 'boss' ? 'BOSS' : 'ADD') + '</i>' + esc(o.label || (o.kind === 'boss' ? 'Boss' : 'Add')) + '</button>').join('') +
+        '<button type="button" class="rp-npc' + chipCls('new:boss') + '" data-tray="new:boss">+ Boss</button><button type="button" class="rp-npc' + chipCls('new:add') + '" data-tray="new:add">+ Add</button></div>' +
+      '<h5>Abilities <span class="rp-muted">· drop one to draw its area</span></h5>' +
+      (e.abilities.length ? e.abilities.map((a, i) => '<button type="button" class="rp-abc rp-ab-' + (a.shape || 'circle') + chipCls('ab:' + i) + '" data-tray="ab:' + i + '"><span><b>' + esc(a.name || 'Unnamed') + '</b><em>' + esc(a.cooldown || '') + '</em></span>' + (a.desc ? '<small>' + esc(a.desc) + '</small>' : '') + '<small class="rp-muted">' + abShape(a) + '</small></button>').join('')
+        : '<p class="rp-muted">No abilities yet. Add them under “Edit encounter”.</p>') +
+      '<details class="rp-encedit"' + (E.encOpen ? ' open' : '') + '><summary>Edit encounter</summary>' + encForm() + '</details>';
+  }
+  function leftMarks() {
+    return '<h5>Markers</h5><div class="rp-marks">' + MARKERS.map((k) => '<button type="button" class="rp-mk' + chipCls('mk:' + k) + '" data-tray="mk:' + k + '" title="Marker ' + k + '">' + (MARKER_GLYPH[k] || k) + '</button>').join('') + '</div>' +
+      '<h5>Text</h5><button type="button" class="rp-npc' + chipCls('new:text') + '" data-tray="new:text"><i class="rp-nb">T</i>Text label</button>' +
+      '<p class="rp-muted">Arrows and AoE zones are in the toolbar above the arena. Markers and text belong to the step you place them in; copy a step to keep them.</p>';
+  }
+  function drawLeft() {
+    const el = $('rp-left'), top = el.scrollTop;
+    el.innerHTML = { roster: leftRoster, enc: leftEnc, marks: leftMarks }[E.ltab]();
+    el.scrollTop = top;
+  }
+  function encForm() {
+    const e = E.plan.encounter;
+    const reqOpts = CL.roles.map((r) => ['role:' + r.id, 'Role: ' + r.label]).concat(CL.classes.map((k) => ['class:' + k.id, k.label]));
+    return '<p class="rp-muted">This plan keeps its own copy of the encounter, so edits here only change this plan.</p>' +
+      fld('Name', inp('enc.name', e.name)) + fld('Zone', inp('enc.zone', e.zone)) +
+      fld('Type', sel('enc.type', [['group', 'Group'], ['raid', 'Raid'], ['world', 'World boss']], e.type)) + '<div class="rp-row">' + fld('Min groups', num('enc.min', e.groups.min, 'min="0"')) + fld('Rec.', num('enc.rec', e.groups.recommended, 'min="0"')) + fld('Max', inp('enc.max', e.groups.max == null ? '' : e.groups.max, 'type="number" min="0" placeholder="∞"')) + '</div>' +
+      '<h5>Abilities</h5>' + e.abilities.map((a, i) => '<div class="rp-abrow"><div class="rp-row">' + fld('Name', inp('ab.name', a.name, 'data-i="' + i + '"')) + fld('Cooldown', inp('ab.cd', a.cooldown, 'data-i="' + i + '" placeholder="~45s"'), 'rp-narrow') + '<button type="button" data-act="ab-del" data-i="' + i + '" title="Remove">×</button></div>' +
+        '<div class="rp-row">' + fld('Area', sel('ab.shape', ZONE_SHAPES, a.shape || 'circle', 'data-i="' + i + '"'), 'rp-narrow2') + fld('What it does / what to do', inp('ab.desc', a.desc, 'data-i="' + i + '"')) + '</div></div>').join('') +
+      '<div class="rp-btns"><button type="button" data-act="ab-add">+ Ability</button></div>' +
+      '<h5>Requirements</h5>' + e.requires.map((r, i) => '<div class="rp-row">' + fld('Needs', sel('rq.what', reqOpts, r.class ? 'class:' + r.class : 'role:' + r.role, 'data-i="' + i + '"')) + fld('Count', num('rq.count', r.count || 1, 'data-i="' + i + '" min="1"'), 'rp-narrow') + '<button type="button" data-act="rq-del" data-i="' + i + '" title="Remove">×</button></div>' + fld('Why', inp('rq.why', r.why, 'data-i="' + i + '"'))).join('') +
+      '<div class="rp-btns"><button type="button" data-act="rq-add">+ Requirement</button></div>' +
+      fld('Notes', ta('enc.notes', e.notes || '', 'rows="3"'));
+  }
   function panelStep() {
     const s = cur(), pl = E.plan, t = s.trigger, abs = pl.encounter.abilities, hs = headings(pl.overview);
     const tval = t.type === 'time' ? fld('At (m:ss)', inp('st.tval', t.value, 'placeholder="1:30"'))
       : t.type === 'hp' ? fld('Boss HP %', inp('st.tval', t.value, 'type="number" min="0" max="100"'))
       : t.type === 'ability' ? (abs.length ? fld('Ability', sel('st.tval', abs.map((a) => [a.id, a.name]), t.value)) : '<p class="rp-muted">This encounter has no abilities yet. Add them in the Encounter tab.</p>') : '';
-    return '<h4>Step ' + (E.step + 1) + ' of ' + pl.steps.length + '</h4>' + fld('Title', inp('st.title', s.title)) +
+    return '<h4>Step ' + (E.step + 1) + ' <span class="rp-muted">of ' + pl.steps.length + '</span></h4>' + fld('Title', inp('st.title', s.title)) +
       '<div class="rp-row">' + fld('Trigger', sel('st.ttype', TRIGGERS, t.type)) + tval + '</div>' +
       fld('Animate in (seconds)', num('st.dur', s.duration, 'min="0" max="30" step="0.25"')) +
       fld('Caption shows', sel('st.section', [['', 'This step’s notes']].concat(hs.map((h) => [h, 'Overview: ' + h])), s.section || '')) +
       (s.section ? '<div class="rp-prev md">' + md(section(pl.overview, s.section)) + '</div>' : '') +
       fld('Notes (markdown)', ta('st.notes', s.notes, 'rows="6" placeholder="What happens now? Who moves where?"')) +
-      '<div class="rp-btns"><button type="button" data-act="step-left">◀ Move</button><button type="button" data-act="step-right">Move ▶</button><button type="button" data-act="step-dup">Duplicate</button><button type="button" data-act="step-del" class="rp-danger">Delete step</button></div>';
+      '<div class="rp-btns"><button type="button" data-act="step-left">◀ Move</button><button type="button" data-act="step-right">Move ▶</button><button type="button" data-act="step-dup">Copy</button><button type="button" data-act="step-blank">+ Blank after</button><button type="button" data-act="step-del" class="rp-danger">Delete</button></div>' +
+      '<p class="rp-muted">Nothing selected, so these are the step’s settings. Click a token to edit it.</p>';
   }
   function panelSel() {
     const st = cur().state, ids = [...E.sel].filter((id) => objOf(id));
-    if (!ids.length) return '<p class="rp-muted">Nothing selected. Click a token or drag a box on the arena. Shift-click adds to the selection.</p><p class="rp-muted">Keys: Delete removes from this step · Ctrl+D duplicates · arrow keys nudge (Shift ×10) · Ctrl+Z / Ctrl+Shift+Z.</p>';
     const del = '<div class="rp-btns"><button type="button" data-act="del-step">Remove from this step</button><button type="button" data-act="del-all" class="rp-danger">Remove from all steps</button></div>';
-    if (ids.length > 1) return '<h4>' + ids.length + ' selected</h4><p class="rp-muted">Drag any of them to move them all.</p>' + del;
+    if (ids.length > 1) return '<h4>' + ids.length + ' selected</h4><p class="rp-muted">Drag any of them to move them all. Delete removes them from this step · Ctrl+D copies · arrow keys nudge (Shift ×10).</p>' + del;
     const id = ids[0], o = objOf(id), s = st[id], X = index(E.plan), A = 'data-id="' + esc(id) + '"';
+    const shown = E.plan.steps.map((x, i) => (x.state[id] ? i + 1 : 0)).filter(Boolean);
+    const where = '<p class="rp-muted">' + (shown.length ? 'Shown in step' + (shown.length > 1 ? 's ' : ' ') + shown.join(', ') : 'Not placed in any step') + (s ? '' : ' · not in this one: drag its chip onto the arena') + '</p>';
     let h = '';
     if (o.kind === 'player') {
       const e = X.slot.get(id);
-      h = '<h4>Player · ' + esc(e.g.name) + '</h4>' + fld('Name', inp('slot.name', e.s.name, A + ' placeholder="optional"')) +
-        '<div class="rp-row">' + fld('Role', sel('slot.role', roleOpts(), e.s.role, A)) + fld('Class', sel('slot.class', classOpts(), e.s.class || '', A)) + '</div>' +
-        '<div class="rp-btns"><button type="button" data-act="as-group" data-g="' + esc(e.g.id) + '">Show ' + esc(e.g.name) + ' as one token here</button></div>';
-    } else if (o.kind === 'group') {
-      const g = X.group.get(id);
-      h = '<h4>Group token</h4>' + fld('Name', inp('g.name', g.name, A)) + '<div class="rp-row">' + fld('Short label', inp('g.short', g.short, A + ' maxlength="6"')) + fld('Colour', inp('g.color', g.color, A + ' type="color"')) + '</div>' +
-        '<div class="rp-btns"><button type="button" data-act="as-players" data-g="' + esc(id) + '">Show as players here</button></div>';
-    } else if (o.kind === 'boss' || o.kind === 'add') {
+      h = '<div class="rp-selh">' + ballHTML(e.s, e.g, 34) + '<div><h4>' + esc(slotLabel(e.s)) + '</h4><span class="rp-muted">' + esc(e.g.name) + ' · ' + esc((ROLE[e.s.role] || ROLE.dps).label) + '</span></div></div>' +
+        '<div class="rp-row">' + fld('Role', sel('slot.role', roleOpts(), e.s.role, A)) + fld('Class', sel('slot.class', classOpts(), e.s.class || '', A)) + '</div>' + where +
+        '<div class="rp-btns"><button type="button" data-act="as-group" data-g="' + esc(e.g.id) + '">Show ' + esc(e.g.name) + ' as one token here</button><button type="button" data-act="slot-del" data-id="' + esc(id) + '" class="rp-danger">Remove slot</button></div>';
+      return h + (s ? '<div class="rp-btns"><button type="button" data-act="del-step">Remove from this step</button><button type="button" data-act="del-all">Remove from all steps</button></div>' : '');
+    }
+    if (o.kind === 'group') {
+      const g = X.group.get(id), asTok = !!st[id];
+      return '<h4>' + esc(g.name) + ' <span class="rp-muted">· ' + g.slots.length + ' slots</span></h4>' + fld('Name', inp('g.name', g.name, A)) +
+        '<div class="rp-row">' + fld('Short label', inp('g.short', g.short, A + ' maxlength="6"')) + fld('Colour', inp('g.color', g.color, A + ' type="color"')) + '</div>' +
+        '<div class="rp-btns"><select data-act-sel="preset" data-g="' + esc(id) + '"><option value="">Quick fill…</option>' + CL.presets.map((p) => '<option value="' + esc(p.id) + '">' + esc(p.label) + '</option>').join('') + '</select><button type="button" data-act="slot-add" data-g="' + esc(id) + '">+ Slot</button></div>' +
+        '<h5>On the arena</h5><div class="rp-btns"><button type="button" data-act="' + (asTok ? 'as-players' : 'as-group') + '" data-g="' + esc(id) + '">' + (asTok ? 'Show players in this step' : 'One token in this step') + '</button>' +
+        '<button type="button" data-act="all-group" data-g="' + esc(id) + '">One token in all steps</button><button type="button" data-act="all-players" data-g="' + esc(id) + '">Players in all steps</button>' +
+        '<button type="button" data-act="sel-group" data-g="' + esc(id) + '">Select its tokens</button></div>' +
+        '<div class="rp-btns"><button type="button" data-act="group-del" data-g="' + esc(id) + '" class="rp-danger">Remove group</button></div>';
+    }
+    if (o.kind === 'boss' || o.kind === 'add') {
       h = '<h4>' + (o.kind === 'boss' ? 'Boss' : 'Add') + '</h4>' + fld('Label', inp('o.label', o.label, A)) + (o.kind === 'boss' ? fld('Size', num('o.size', o.size || 38, A + ' min="12" max="120"')) : '');
     } else if (o.kind === 'zone') {
       h = '<h4>Zone</h4>' + fld('Label', inp('o.label', o.label, A + ' placeholder="e.g. Fear AoE"')) +
@@ -997,71 +1080,70 @@ function renderEditor(plan) {
     } else if (o.kind === 'text') {
       h = '<h4>Text</h4>' + fld('Text', ta('o.text', o.text || '', A + ' rows="3"')) + '<div class="rp-row">' + fld('Size', num('o.size', o.size || 28, A + ' min="10" max="120"')) + fld('Colour', inp('o.color', safeColor(o.color, '#ffffff'), A + ' type="color"')) + '</div>';
     } else if (o.kind === 'marker') {
-      h = '<h4>Marker</h4><div class="rp-row">' + fld('Icon', sel('o.icon', MARKERS.map((k) => [k, k]), o.icon, A)) + fld('Colour', inp('o.color', safeColor(o.color, '#facc15'), A + ' type="color"')) + '</div>';
+      h = '<h4>Marker</h4><div class="rp-row">' + fld('Icon', sel('o.icon', MARKERS.map((k) => [k, (MARKER_GLYPH[k] || '') + ' ' + k]), o.icon, A)) + fld('Colour', inp('o.color', safeColor(o.color, '#facc15'), A + ' type="color"')) + '</div>';
     }
-    return h + (s ? '' : '<p class="rp-muted">Not shown in this step.</p>') + del;
+    return h + where + del;
   }
-  function panelRoster() {
-    const pl = E.plan, eg = pl.encounter.groups, n = pl.roster.groups.length, st = cur().state;
-    const warn = n < (eg.min || 0) ? 'Below the minimum of ' + eg.min + ' groups for this fight.' : eg.max != null && n > eg.max ? 'Above the maximum of ' + eg.max + ' groups.' : '';
-    const reqs = pl.encounter.requires.map((r) => {
-      const have = pl.roster.groups.reduce((a, g) => a + g.slots.filter((s) => (r.class ? s.class === r.class : s.role === r.role)).length, 0), need = +r.count || 1;
-      const what = r.class ? (CLS[r.class] ? CLS[r.class].label : r.class) : ROLE[r.role] ? ROLE[r.role].label : r.role;
-      return '<li class="' + (have >= need ? 'ok' : 'bad') + '">' + (have >= need ? '✓' : '✗') + ' Needs ' + need + ' ' + esc(what) + (have >= need ? '' : ' (have ' + have + ')') + (r.why ? ' <span class="rp-muted">· ' + esc(r.why) + '</span>' : '') + '</li>';
-    }).join('');
-    return (warn ? '<p class="rp-warn">' + warn + '</p>' : '') + (reqs ? '<ul class="rp-reqs">' + reqs + '</ul>' : '<p class="rp-muted">No class requirements for this encounter.</p>') +
-      pl.roster.groups.map((g) => {
-        const asTok = !!st[g.id], A = 'data-id="' + esc(g.id) + '"';
-        return '<div class="rp-grp" style="--gc:' + g.color + '"><div class="rp-row">' + fld('Group', inp('g.name', g.name, A)) + fld('Label', inp('g.short', g.short, A + ' maxlength="6"'), 'rp-narrow') + fld('Colour', inp('g.color', g.color, A + ' type="color"'), 'rp-narrow') + '</div>' +
-          '<div class="rp-btns"><button type="button" data-act="sel-group" data-g="' + esc(g.id) + '">Select group</button>' +
-          '<button type="button" data-act="' + (asTok ? 'as-players' : 'as-group') + '" data-g="' + esc(g.id) + '">' + (asTok ? 'Players here' : 'One token here') + '</button>' +
-          '<button type="button" data-act="' + (asTok ? 'all-players' : 'all-group') + '" data-g="' + esc(g.id) + '">' + (asTok ? 'Players in all steps' : 'Token in all steps') + '</button></div>' +
-          '<table class="rp-slots">' + g.slots.map((s) => { const B = 'data-id="' + esc(s.id) + '"'; return '<tr><td>' + sel('slot.role', roleOpts(), s.role, B) + '</td><td>' + sel('slot.class', classOpts(), s.class || '', B) + '</td><td>' + inp('slot.name', s.name, B + ' placeholder="name"') + '</td><td><button type="button" data-act="slot-del" data-id="' + esc(s.id) + '" title="Remove slot">×</button></td></tr>'; }).join('') + '</table>' +
-          '<div class="rp-btns"><button type="button" data-act="slot-add" data-g="' + esc(g.id) + '">+ Slot</button><select data-act-sel="preset" data-g="' + esc(g.id) + '"><option value="">Quick fill…</option>' + CL.presets.map((p) => '<option value="' + esc(p.id) + '">' + esc(p.label) + '</option>').join('') + '</select>' +
-          '<button type="button" data-act="group-del" data-g="' + esc(g.id) + '" class="rp-danger">Remove group</button></div></div>';
-      }).join('') + '<div class="rp-btns"><button type="button" data-act="group-add">+ Add group</button></div>';
-  }
-  function panelEnc() {
-    const e = E.plan.encounter, A = E.plan.arena;
-    const bg = A.kind === 'image' ? 'map:' + A.src.split('/').pop() : 'shape:' + A.shape;
-    const bgOpts = MAPZ.map((z) => ['map:' + z.image, 'Map: ' + z.name]).concat([['shape:circle', 'Shape: circle'], ['shape:rect', 'Shape: rectangle'], ['shape:polygon', 'Shape: custom outline']]);
-    const reqOpts = CL.roles.map((r) => ['role:' + r.id, 'Role: ' + r.label]).concat(CL.classes.map((k) => ['class:' + k.id, k.label]));
-    return '<h4>Encounter</h4><p class="rp-muted">This plan keeps its own copy of the encounter, so edits here only change this plan.</p>' +
-      fld('Name', inp('enc.name', e.name)) + fld('Zone', inp('enc.zone', e.zone)) + (e.zone ? '<p class="rp-links">' + encLinks(e) + '</p>' : '') +
-      '<div class="rp-row">' + fld('Type', sel('enc.type', [['group', 'Group'], ['raid', 'Raid'], ['world', 'World boss']], e.type)) + fld('Min groups', num('enc.min', e.groups.min, 'min="0"')) + fld('Rec.', num('enc.rec', e.groups.recommended, 'min="0"')) + fld('Max', inp('enc.max', e.groups.max == null ? '' : e.groups.max, 'type="number" min="0" placeholder="∞"')) + '</div>' +
-      '<h4>Abilities</h4>' + e.abilities.map((a, i) => '<div class="rp-abrow"><div class="rp-row">' + fld('Name', inp('ab.name', a.name, 'data-i="' + i + '"')) + fld('Cooldown', inp('ab.cd', a.cooldown, 'data-i="' + i + '" placeholder="~45s"'), 'rp-narrow') + '<button type="button" data-act="ab-del" data-i="' + i + '" title="Remove">×</button></div>' + fld('What it does / what to do', inp('ab.desc', a.desc, 'data-i="' + i + '"')) + '</div>').join('') +
-      '<div class="rp-btns"><button type="button" data-act="ab-add">+ Ability</button></div>' +
-      '<h4>Requirements</h4>' + e.requires.map((r, i) => '<div class="rp-row">' + fld('Needs', sel('rq.what', reqOpts, r.class ? 'class:' + r.class : 'role:' + r.role, 'data-i="' + i + '"')) + fld('Count', num('rq.count', r.count || 1, 'data-i="' + i + '" min="1"'), 'rp-narrow') + fld('Why', inp('rq.why', r.why, 'data-i="' + i + '"')) + '<button type="button" data-act="rq-del" data-i="' + i + '" title="Remove">×</button></div>').join('') +
-      '<div class="rp-btns"><button type="button" data-act="rq-add">+ Requirement</button></div>' +
-      fld('Notes', ta('enc.notes', e.notes || '', 'rows="3"')) +
-      '<h4>Arena</h4>' + fld('Background', sel('ar.bg', bgOpts, bg)) +
+  function panelBg() {
+    const A = E.plan.arena, bg = A.kind === 'image' ? 'map:' + imgFile(A.src) : 'shape:' + A.shape;
+    const encImgs = (E.plan.encounter.arenas || []).map((a) => imgFile(a.image || '')).filter((f) => IMGS[f]);
+    const files = [...new Set(encImgs.concat(Object.keys(IMGS).sort((a, b) => IMGS[a].name.localeCompare(IMGS[b].name))))];
+    const bgOpts = files.map((f) => ['map:' + f, IMGS[f].name]).concat([['shape:circle', 'Shape: circle'], ['shape:rect', 'Shape: rectangle'], ['shape:polygon', 'Shape: custom outline']]);
+    return '<h4>Background</h4>' + fld('Arena', sel('ar.bg', bgOpts, bg)) +
       (A.kind === 'image' ? '<div class="rp-row">' + ['x', 'y', 'w', 'h'].map((k, i) => fld('Crop ' + k, num('ar.crop', A.crop[i], 'data-i="' + i + '" min="0"'), 'rp-narrow')).join('') + '</div>' +
-        '<div class="rp-btns"><button type="button" data-act="crop">Drag to crop</button><button type="button" data-act="crop-full">Whole map</button></div><p class="rp-muted">Positions are kept in arena units, so tokens don’t follow a new crop. Crop first, then place.</p>' : '') +
+        '<div class="rp-btns"><button type="button" data-act="crop">Crop the map to the room</button><button type="button" data-act="crop-full">Whole image</button></div><p class="rp-muted">Positions are kept in arena units, so tokens don’t follow a new crop. Crop first, then place.</p>' : '') +
       (A.kind === 'shape' && A.shape === 'polygon' ? '<div class="rp-btns"><button type="button" data-act="poly">Draw outline</button></div>' : '') +
-      '<p class="rp-muted">Atlas artwork can’t be used as a background until its maintainer agrees. Use the link above to compare.</p>';
+      '<label class="rp-chk"><input type="checkbox" id="rp-snap"' + (E.snap ? ' checked' : '') + '> Snap to grid</label>' +
+      (E.plan.encounter.zone ? '<p class="rp-links">' + encLinks(E.plan.encounter) + '</p>' : '') +
+      '<p class="rp-muted">Atlas artwork can’t be used as a background until its maintainer agrees.</p>';
   }
   function panelOv() {
     const hs = headings(E.plan.overview);
     return '<h4>Strategy overview</h4><p class="rp-muted">Markdown: # headings, **bold**, *italic*, - lists, [links](https://…). A step can show any heading’s section as its caption.</p>' +
-      ta('ov', E.plan.overview, 'rows="16" class="rp-ovta" placeholder="## Setup\n- Group 1 tanks at the north door\n\n## Fear\nEveryone runs to the wall…"') +
-      (hs.length ? '<p class="rp-muted">Sections: ' + hs.map(esc).join(' · ') + '</p>' : '') + '<h4>Preview</h4><div class="md rp-prev" id="rp-ovprev">' + md(E.plan.overview) + '</div>';
+      ta('ov', E.plan.overview, 'rows="14" class="rp-ovta" placeholder="## Setup\n- Group 1 tanks at the north door\n\n## Fear\nEveryone runs to the wall…"') +
+      (hs.length ? '<p class="rp-muted">Sections: ' + hs.map(esc).join(' · ') + '</p>' : '') + '<h5>Preview</h5><div class="md rp-prev" id="rp-ovprev">' + md(E.plan.overview) + '</div>';
   }
   function drawPanel() {
-    const f = { step: panelStep, sel: panelSel, roster: panelRoster, enc: panelEnc, ov: panelOv }[E.tab];
+    const f = E.rtab === 'bg' ? panelBg : E.rtab === 'ov' ? panelOv : [...E.sel].some((id) => objOf(id)) ? panelSel : panelStep;
     $('rp-panel').innerHTML = f();
   }
+  function describe(o, X) {
+    if (o.kind === 'player') { const e = X.slot.get(o.id); return e ? [slotLabel(e.s), e.g.short, (ROLE[e.s.role] || ROLE.dps).color] : ['?', '', '#888']; }
+    if (o.kind === 'group') { const g = X.group.get(o.id); return [g ? g.name : '?', 'group', g ? g.color : '#888']; }
+    if (o.kind === 'boss') return [o.label || 'Boss', 'boss', '#b91c1c'];
+    if (o.kind === 'add') return [o.label || 'Add', 'add', '#7c3aed'];
+    if (o.kind === 'zone') return [o.label || 'Zone', o.shape, safeColor(o.color)];
+    if (o.kind === 'arrow') return ['Arrow', 'arrow', safeColor(o.color, '#facc15')];
+    if (o.kind === 'text') return [String(o.text || 'Text').split('\n')[0], 'text', safeColor(o.color, '#ffffff')];
+    return ['Marker ' + (MARKER_GLYPH[o.icon] || o.icon), 'marker', safeColor(o.color, '#facc15')];
+  }
+  function drawLayers() {
+    const st = cur().state, X = index(E.plan), objs = E.plan.objects.filter((o) => st[o.id]).sort((a, b) => KIND_Z[b.kind] - KIND_Z[a.kind]);
+    $('rp-layers').innerHTML = '<button type="button" class="rp-layh" data-act="layers">Layers (' + objs.length + ')<span>' + (E.layersOpen ? '▾' : '▸') + '</span></button>' +
+      (E.layersOpen ? '<div class="rp-layl">' + (objs.map((o) => { const [n, k, c] = describe(o, X); return '<button type="button" class="rp-layr' + (E.sel.has(o.id) ? ' on' : '') + '" data-pick="' + esc(o.id) + '"><i style="background:' + c + '"></i><span>' + esc(n) + '</span><em>' + esc(k) + '</em></button>'; }).join('') || '<p class="rp-muted">Nothing in this step yet.</p>') + '</div>' : '');
+  }
+  function drawAssign() {
+    const el = $('rp-assign'); el.hidden = !E.showAssign; if (el.hidden) return;
+    const pl = E.plan;
+    el.innerHTML = '<div class="rp-asgh"><b>Assignments</b><button type="button" data-act="assign" title="Close">×</button></div><p class="rp-muted">Every slot, and the steps it is on the arena.</p>' +
+      (pl.roster.groups.map((g) => '<h5 style="color:' + g.color + '">' + esc(g.name) + '</h5>' + g.slots.map((s) => {
+        const on = pl.steps.map((x, i) => (x.state[s.id] || x.state[g.id] ? i + 1 : 0)).filter(Boolean);
+        return '<button type="button" class="rp-asgr" data-pick="' + esc(s.id) + '">' + ballHTML(s, g, 24) + '<span>' + esc(slotLabel(s)) + '</span><em>' + (on.length === pl.steps.length ? 'all steps' : on.length ? 'step ' + on.join(', ') : 'not placed') + '</em></button>';
+      }).join('')).join('') || '<p class="rp-muted">No groups yet.</p>');
+  }
   function drawEnc() { $('rp-enc').innerHTML = esc(E.plan.encounter.name) + (E.plan.encounter.zone ? ' · ' + encLinks(E.plan.encounter) : ''); }
-  function refresh() { drawArena(); drawTray(); drawSteps(); drawTabs(); drawPanel(); drawTools(); drawEnc(); syncPlaybar(P, E.plan.steps.length); }
+  function refresh() { drawArena(); drawLeft(); drawSteps(); drawTabs(); drawPanel(); drawLayers(); drawAssign(); drawTools(); drawEnc(); syncPlaybar(P, E.plan.steps.length); }
 
   // -- panel bindings: data-b="<key>" (+ data-id / data-i) → setter. 'panel' = redraw the panel after --
   const encGroups = (k, v) => { E.plan.encounter.groups[k] = v === '' || v == null ? (k === 'max' ? null : 0) : Math.max(0, Math.round(+v || 0)); return 'roster'; };
   const slotE = (id) => index(E.plan).slot.get(id).s;
   const grp = (id) => E.plan.roster.groups.find((g) => g.id === id);
   const setS = (k) => (v, id) => { const s = cur().state[id]; if (s) s[k] = +v || 0; };
+  const ab = (el) => E.plan.encounter.abilities[+el.dataset.i];
   const B = {
     'plan.title': (v) => { E.plan.title = v.slice(0, 120); },
     'st.title': (v) => { cur().title = v.slice(0, 80); },
-    'st.ttype': (v) => { const ab = E.plan.encounter.abilities; cur().trigger = { type: v, value: v === 'ability' ? (ab[0] ? ab[0].id : null) : v === 'time' ? '0:00' : v === 'hp' ? '50' : null }; return 'panel'; },
+    'st.ttype': (v) => { const abs = E.plan.encounter.abilities; cur().trigger = { type: v, value: v === 'ability' ? (abs[0] ? abs[0].id : null) : v === 'time' ? '0:00' : v === 'hp' ? '50' : null }; return 'panel'; },
     'st.tval': (v) => { cur().trigger.value = v || null; },
     'st.dur': (v) => { cur().duration = clamp(+v || 0, 0, 30); },
     'st.notes': (v) => { cur().notes = v; },
@@ -1077,7 +1159,6 @@ function renderEditor(plan) {
     'o.icon': (v, id) => { objOf(id).icon = v; },
     'o.shape': (v, id) => { const o = objOf(id); o.shape = v; if (v === 'cone' && !o.arc) o.arc = 60; E.plan.steps.forEach((s) => { const z = s.state[id]; if (z) Object.keys(zoneDefaults(v)).forEach((k) => { if (z[k] == null) z[k] = zoneDefaults(v)[k]; }); }); return 'panel'; },
     's.r': setS('r'), 's.w': setS('w'), 's.h': setS('h'), 's.rot': setS('rot'),
-    'slot.name': (v, id) => { slotE(id).name = v ? v.slice(0, 40) : null; },
     'slot.role': (v, id) => { const s = slotE(id); s.role = v; if (s.class && !CLS[s.class].roles.includes(v)) s.class = null; return 'panel'; },
     'slot.class': (v, id) => { const s = slotE(id); s.class = v || null; if (v && !CLS[v].roles.includes(s.role)) s.role = CLS[v].roles[0]; return 'panel'; },
     'g.name': (v, id) => { grp(id).name = v.slice(0, 40); },
@@ -1088,9 +1169,10 @@ function renderEditor(plan) {
     'enc.type': (v) => { E.plan.encounter.type = v; },
     'enc.notes': (v) => { E.plan.encounter.notes = v; },
     'enc.min': (v) => encGroups('min', v), 'enc.rec': (v) => encGroups('recommended', v), 'enc.max': (v) => encGroups('max', v),
-    'ab.name': (v, id, el) => { E.plan.encounter.abilities[+el.dataset.i].name = v.slice(0, 60); },
-    'ab.desc': (v, id, el) => { E.plan.encounter.abilities[+el.dataset.i].desc = v.slice(0, 300); },
-    'ab.cd': (v, id, el) => { E.plan.encounter.abilities[+el.dataset.i].cooldown = v.slice(0, 20); },
+    'ab.name': (v, id, el) => { ab(el).name = v.slice(0, 60); },
+    'ab.desc': (v, id, el) => { ab(el).desc = v.slice(0, 300); },
+    'ab.cd': (v, id, el) => { ab(el).cooldown = v.slice(0, 20); },
+    'ab.shape': (v, id, el) => { ab(el).shape = v; },
     'rq.what': (v, id, el) => { const r = E.plan.encounter.requires[+el.dataset.i], [t, k] = v.split(':'); delete r.class; delete r.role; r[t] = k; },
     'rq.count': (v, id, el) => { E.plan.encounter.requires[+el.dataset.i].count = Math.max(1, Math.round(+v || 1)); },
     'rq.why': (v, id, el) => { E.plan.encounter.requires[+el.dataset.i].why = v.slice(0, 120); },
@@ -1107,52 +1189,63 @@ function renderEditor(plan) {
     const v = el.type === 'checkbox' ? el.checked : el.value;
     return f(v, el.dataset.id, el);
   }
+  const inLeft = (el) => $('rp-left').contains(el);
   root.addEventListener('focusin', (e) => { if (e.target.dataset && e.target.dataset.b) E.before = snap(); });
   root.addEventListener('input', (e) => {
     const el = e.target; if (!el.dataset.b || el.tagName === 'SELECT' || el.type === 'checkbox') return;
     if (E.before == null) E.before = snap();
-    applyBind(el); drawArena(); drawSteps(); drawTray(); saveSoon();
+    applyBind(el); drawArena(); drawSteps(); drawLayers(); if (!inLeft(el)) drawLeft(); saveSoon(); // never redraw the field being typed in
   });
   root.addEventListener('change', (e) => {
     const el = e.target;
     if (el.id === 'rp-snap') { E.snap = el.checked; return drawArena(); }
-    if (el.id === 'rp-showcap') { E.showCap = el.checked; return drawArena(); }
     if (el.dataset.actSel === 'preset') { if (el.value) mutate(() => fillPreset(E.plan, grp(el.dataset.g), el.value)); return; }
     if (!el.dataset.b) return;
     const before = E.before != null ? E.before : snap();
     const r = el.tagName === 'SELECT' || el.type === 'checkbox' ? applyBind(el) : undefined;
-    E.before = snap() === before ? E.before : null; commit(before); E.before = null;
-    drawArena(); drawSteps(); drawTray();
+    commit(before); E.before = null;
+    drawArena(); drawSteps(); drawLayers(); drawAssign();
+    if (!inLeft(el) || el.tagName === 'SELECT') drawLeft();
     if (r === 'panel' || r === 'roster') drawPanel();
     if (el.dataset.b === 'ar.bg' && E.plan.arena.shape === 'polygon') { E.poly = []; drawTools(); drawUI(); }
   });
-  root.addEventListener('focusout', (e) => { if (e.target.dataset && e.target.dataset.b && e.target.tagName !== 'SELECT') { commit(E.before); E.before = null; if (e.target.dataset.b === 'ov' && E.tab === 'ov') drawPanel(); } });
+  root.addEventListener('focusout', (e) => {
+    const el = e.target; if (!el.dataset || !el.dataset.b || el.tagName === 'SELECT') return;
+    commit(E.before); E.before = null;
+    if (el.dataset.b === 'ov' && E.rtab === 'ov') drawPanel();
+    if (inLeft(el)) setTimeout(() => { if (!inLeft(document.activeElement)) drawLeft(); }); // e.g. a renamed ability: refresh its chip once typing is done
+  });
+  root.addEventListener('toggle', (e) => { if (e.target.classList && e.target.classList.contains('rp-encedit')) E.encOpen = e.target.open; }, true);
 
   // -- buttons --
   root.addEventListener('click', (e) => {
-    const t = e.target.closest('[data-tool],[data-tab],[data-act],[data-step],[data-zshape],[data-mk],[data-tray]'); if (!t) return;
+    const t = e.target.closest('[data-tool],[data-ltab],[data-rtab],[data-act],[data-step],[data-tray],[data-pick]'); if (!t) return;
     if (t.dataset.tool) return setTool(t.dataset.tool);
-    if (t.dataset.zshape) { E.zoneShape = t.dataset.zshape; return drawTools(); }
-    if (t.dataset.mk) { E.marker = t.dataset.mk; return drawTools(); }
-    if (t.dataset.tab) { E.tab = t.dataset.tab; drawTabs(); return drawPanel(); }
+    if (t.dataset.ltab) { E.ltab = t.dataset.ltab; drawTabs(); return drawLeft(); }
+    if (t.dataset.rtab) { E.rtab = t.dataset.rtab; drawTabs(); return drawPanel(); }
     if (t.dataset.tray) return; // handled by pointer drag below
-    if (t.dataset.step != null && !t.dataset.act) { P.stop(); E.step = +t.dataset.step; P.p = E.step; E.tab = 'step'; return refresh(); }
+    if (t.dataset.pick) { E.sel = new Set([t.dataset.pick]); E.rtab = 'props'; E.pending = null; return refresh(); }
+    if (t.dataset.step != null && !t.dataset.act) { P.stop(); E.step = +t.dataset.step; P.p = E.step; E.sel.clear(); E.rtab = 'props'; return refresh(); }
     act(t.dataset.act, t);
   });
   function act(a, t) {
     const pl = E.plan, g = t && t.dataset.g && grp(t.dataset.g);
+    const newStep = () => { E.step++; P.p = E.step; E.sel.clear(); E.rtab = 'props'; };
     switch (a) {
       case 'undo': return undo();
       case 'redo': return redo();
       case 'export': saveNow(); return download(pl);
+      case 'notes': E.showCap = !E.showCap; drawTabs(); return drawArena();
+      case 'assign': E.showAssign = !E.showAssign; drawTabs(); return drawAssign();
+      case 'layers': E.layersOpen = !E.layersOpen; return drawLayers();
       case 'play': if (P.playing) { P.pause(); E.step = P.cur(); P.p = E.step; return refresh(); } P.p = E.step; return P.play();
       case 'prev': P.stop(); E.step = Math.max(0, E.step - 1); P.p = E.step; return refresh();
       case 'next': P.stop(); E.step = Math.min(pl.steps.length - 1, E.step + 1); P.p = E.step; return refresh();
       case 'fit': return S.fit();
       case 'zoom-in': case 'zoom-out': { const v = S.view; S.zoomAt({ x: v.x + v.w / 2, y: v.y + v.h / 2 }, a === 'zoom-in' ? 0.8 : 1.25); return drawUI(); }
       case 'cap-toggle': return mutate(() => { pl.caption.collapsed = !pl.caption.collapsed; });
-      case 'step-dup': return mutate(() => { const s = clone(cur()); s.id = nextId(pl, 's'); s.title = 'Step ' + (E.step + 2); s.trigger = { type: 'manual', value: null }; s.notes = ''; delete s.section; pl.steps.splice(E.step + 1, 0, s); E.step++; P.p = E.step; E.tab = 'step'; });
-      case 'step-blank': return mutate(() => { pl.steps.splice(E.step + 1, 0, { id: nextId(pl, 's'), title: 'Step ' + (E.step + 2), trigger: { type: 'manual', value: null }, notes: '', duration: 1.5, state: {} }); E.step++; P.p = E.step; E.tab = 'step'; });
+      case 'step-dup': return mutate(() => { const s = clone(cur()); s.id = nextId(pl, 's'); s.title = 'Step ' + (E.step + 2); s.trigger = { type: 'manual', value: null }; s.notes = ''; delete s.section; pl.steps.splice(E.step + 1, 0, s); newStep(); });
+      case 'step-blank': return mutate(() => { pl.steps.splice(E.step + 1, 0, { id: nextId(pl, 's'), title: 'Step ' + (E.step + 2), trigger: { type: 'manual', value: null }, notes: '', duration: 1.5, state: {} }); newStep(); });
       case 'step-del': if (pl.steps.length < 2) return toast('A plan needs at least one step.'); return mutate(() => { pl.steps.splice(E.step, 1); E.step = Math.min(E.step, pl.steps.length - 1); P.p = E.step; });
       case 'step-left': case 'step-right': { const j = E.step + (a === 'step-left' ? -1 : 1); if (j < 0 || j >= pl.steps.length) return; return mutate(() => { const [s] = pl.steps.splice(E.step, 1); pl.steps.splice(j, 0, s); E.step = j; P.p = j; }); }
       case 'del-step': return mutate(() => delSel(false));
@@ -1163,11 +1256,11 @@ function renderEditor(plan) {
       case 'as-players': return mutate(() => { setGroupMode(E.step, g, false); E.sel = new Set(g.slots.map((s) => s.id).filter((id) => cur().state[id])); });
       case 'all-group': return mutate(() => pl.steps.forEach((s, i) => setGroupMode(i, g, true)));
       case 'all-players': return mutate(() => pl.steps.forEach((s, i) => setGroupMode(i, g, false)));
-      case 'slot-add': return mutate(() => addSlot(pl, g, 'dps'));
-      case 'slot-del': { const e = index(pl).slot.get(t.dataset.id); return mutate(() => removeSlot(pl, e.g, e.s.id)); }
-      case 'group-add': return mutate(() => addGroup(pl, 'standard'));
-      case 'group-del': if (!confirm('Remove ' + g.name + ' and its players from every step?')) return; return mutate(() => removeGroup(pl, g));
-      case 'ab-add': return mutate(() => pl.encounter.abilities.push({ id: nextAb(), name: 'New ability', desc: '', cooldown: '' }));
+      case 'slot-add': return mutate(() => { const s = addSlot(pl, g, 'dps'); E.sel = new Set([s.id]); E.rtab = 'props'; });
+      case 'slot-del': { const e = index(pl).slot.get(t.dataset.id); return mutate(() => { removeSlot(pl, e.g, e.s.id); E.sel.delete(e.s.id); }); }
+      case 'group-add': return mutate(() => { const ng = addGroup(pl, 'standard'); E.sel = new Set([ng.id]); E.rtab = 'props'; });
+      case 'group-del': if (!confirm('Remove ' + g.name + ' and its players from every step?')) return; return mutate(() => { removeGroup(pl, g); E.sel.clear(); });
+      case 'ab-add': return mutate(() => pl.encounter.abilities.push({ id: nextAb(), name: 'New ability', desc: '', cooldown: '', shape: 'circle' }));
       case 'ab-del': return mutate(() => pl.encounter.abilities.splice(+t.dataset.i, 1));
       case 'rq-add': return mutate(() => pl.encounter.requires.push({ role: 'tank', count: 1, why: '' }));
       case 'rq-del': return mutate(() => pl.encounter.requires.splice(+t.dataset.i, 1));
@@ -1179,7 +1272,7 @@ function renderEditor(plan) {
       case 'poly-done': return finishPoly();
     }
   }
-  const nextAb = () => { let i = 1; while (E.plan.encounter.abilities.some((a) => a.id === 'ab' + i)) i++; return 'ab' + i; };
+  const nextAb = () => { let i = 1; while (E.plan.encounter.abilities.some((x) => x.id === 'ab' + i)) i++; return 'ab' + i; };
   function endCrop() { E.crop = null; S.svg.classList.remove('rp-cropping'); S.setArena(true); S.apply(); drawTools(); }
   function finishPoly() {
     const pts = E.poly; E.poly = null; drawTools();
@@ -1187,9 +1280,10 @@ function renderEditor(plan) {
     mutate(() => { E.plan.arena = shapeArena('polygon', pts); S.setArena(true); });
   }
 
-  // -- tray: drag a chip onto the arena, or click it then click the arena --
+  // -- palette: drag a chip onto the arena, or click it then click the arena. Clicking a chip
+  //    also selects what it stands for, so its properties show on the right. --
   root.addEventListener('pointerdown', (e) => {
-    const chip = e.target.closest('[data-tray]'); if (!chip) return;
+    const chip = e.target.closest('[data-tray]'); if (!chip || e.button) return;
     e.preventDefault();
     const id = chip.dataset.tray, sx = e.clientX, sy = e.clientY;
     let ghost = null;
@@ -1199,19 +1293,25 @@ function renderEditor(plan) {
     };
     const end = (ev) => {
       document.removeEventListener('pointermove', mv); document.removeEventListener('pointerup', end);
-      if (!ghost) { E.pending = id; drawTools(); return; } // a click: arm placement
+      if (!ghost) { // a click: select it, and arm placement unless it is already on the arena
+        const onArena = !isNew(id) && cur().state[id];
+        E.pending = onArena || E.pending === id ? null : id;
+        if (!isNew(id)) { E.sel = new Set([id]); E.rtab = 'props'; }
+        return refresh();
+      }
       ghost.remove();
       const r = S.svg.getBoundingClientRect();
-      if (ev.clientX >= r.left && ev.clientX <= r.right && ev.clientY >= r.top && ev.clientY <= r.bottom) { const pt = ptS(ev); mutate(() => { place(id, pt); E.sel = new Set([id]); }); }
+      if (ev.clientX >= r.left && ev.clientX <= r.right && ev.clientY >= r.top && ev.clientY <= r.bottom) { const pt = ptS(ev); mutate(() => { const n = place(id, pt); E.sel = new Set(n ? [n] : []); E.pending = null; E.rtab = 'props'; }); }
     };
     document.addEventListener('pointermove', mv); document.addEventListener('pointerup', end);
   });
 
-  // -- step strip drag-reorder --
-  root.addEventListener('dragstart', (e) => { const c = e.target.closest && e.target.closest('.rp-stepc'); if (c) { E.dragStep = +c.dataset.step; e.dataTransfer.effectAllowed = 'move'; } });
-  root.addEventListener('dragover', (e) => { if (E.dragStep != null && e.target.closest('.rp-stepc')) e.preventDefault(); });
+  // -- step tabs: drag to reorder --
+  const stepEl = (t) => t.closest && t.closest('#rp-steps [data-step]');
+  root.addEventListener('dragstart', (e) => { const c = stepEl(e.target); if (c) { E.dragStep = +c.dataset.step; e.dataTransfer.effectAllowed = 'move'; } });
+  root.addEventListener('dragover', (e) => { if (E.dragStep != null && stepEl(e.target)) e.preventDefault(); });
   root.addEventListener('drop', (e) => {
-    const c = e.target.closest('.rp-stepc'); if (!c || E.dragStep == null) return; e.preventDefault();
+    const c = stepEl(e.target); if (!c || E.dragStep == null) return; e.preventDefault();
     const i = E.dragStep, j = +c.dataset.step; E.dragStep = null; if (i === j) return;
     mutate(() => { const [s] = E.plan.steps.splice(i, 1); E.plan.steps.splice(j, 0, s); E.step = j; P.p = j; });
   });

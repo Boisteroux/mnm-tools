@@ -59,19 +59,26 @@ async function playAndMeasure(page) {
   const plan = () => page.evaluate((id) => JSON.parse(localStorage.getItem('mnmraid.plan.' + id)), id);
   const waitSaved = () => page.waitForFunction(() => document.getElementById('rp-saved').textContent === 'Saved in this browser');
 
+  const p0 = await plan();
+  ok(p0.arena.kind === 'image' && p0.arena.src === 'maps/bone_construct_room.webp', 'Bone Construct opens on its room image');
+  // palette: drag the first chip onto the arena, then place everyone else
+  const chip = page.locator('.rp-chip3[data-tray]').first(), cb = await chip.boundingBox(), [tx, ty] = await at(500, 500);
+  await page.mouse.move(cb.x + cb.width / 2, cb.y + cb.height / 2); await page.mouse.down();
+  await page.mouse.move(tx - 40, ty, { steps: 5 }); await page.mouse.move(tx, ty, { steps: 5 }); await page.mouse.up();
+  await waitSaved();
+  ok(Object.keys((await plan()).steps[0].state).some((k) => /^p\d/.test(k)), 'a chip dragged from the palette lands on the arena');
   await page.click('[data-act="place-all"]');
-  await page.click('[data-tab="step"]');
+  await page.keyboard.press('Escape'); // nothing selected → the right panel shows the step's settings
   await page.fill('[data-b="st.notes"]', 'Everyone **stacks** at the south door.');
   await page.locator('[data-b="st.notes"]').blur();
   // 4 more steps, each with its own zone/arrow/note and movement
   const shapes = ['circle', 'cone', 'line', 'rect'];
   for (let i = 0; i < 4; i++) {
-    await page.click('.rp-stepadd [data-act="step-dup"]');
+    await page.click('.rp-stepplus');
     await page.fill('[data-b="st.title"]', 'Phase ' + (i + 2));
     await page.fill('[data-b="st.notes"]', 'Step ' + (i + 2) + ' notes: move **left** and dodge.');
     await page.locator('[data-b="st.notes"]').blur();
-    await page.click('[data-tool="zone"]');
-    await page.click('[data-zshape="' + shapes[i] + '"]');
+    await page.click('[data-tool="' + shapes[i] + '"]');
     await clickAt(300 + i * 100, 300);
     await page.click('[data-tool="arrow"]');
     await dragAt(200, 600 + i * 30, 450, 450 + i * 30);
@@ -82,8 +89,8 @@ async function playAndMeasure(page) {
     await dragAt(s.x, s.y, s.x - 80, s.y - 120 - i * 40);
   }
   await page.click('[data-tool="text"]'); await clickAt(500, 120);
-  await page.click('[data-tool="marker"]'); await clickAt(700, 700);
-  await page.click('[data-tab="ov"]');
+  await page.click('[data-ltab="marks"]'); await page.click('[data-tray="mk:skull"]'); await clickAt(700, 700);
+  await page.click('[data-rtab="ov"]');
   await page.fill('[data-b="ov"]', '## Setup\n- G1 tanks\n\n## Dodge\nRun to the wall.');
   await page.locator('[data-b="ov"]').blur();
   await waitSaved();
@@ -97,10 +104,17 @@ async function playAndMeasure(page) {
   ok(p.overview.includes('## Dodge'), 'overview saved');
   const pid = p.roster.groups[0].slots[0].id;
   ok(p.steps[1].state[pid].y !== p.steps[4].state[pid].y, 'token positions differ between steps');
+  // pick a class for a slot from its palette chip: role follows the class (Wizard → ranged DPS)
+  await page.click('[data-ltab="roster"]'); await page.click('.rp-chip3[data-tray="' + pid + '"]');
+  await page.selectOption('[data-b="slot.class"]', 'wizard'); await waitSaved();
+  const s0 = (await plan()).roster.groups[0].slots[0];
+  ok(s0.class === 'wizard' && s0.role === 'ranged', 'Wizard slot becomes ranged DPS');
+  ok(await page.locator('.rp-o[data-id="' + pid + '"] .rp-code').textContent() === 'WIZ', 'its token reads WIZ');
+  p = await plan();
 
   // undo/redo
   const before = JSON.stringify(p.steps);
-  await page.click('[data-tool="add"]'); await clickAt(800, 200); await waitSaved();
+  await page.click('[data-ltab="enc"]'); await page.click('[data-tray="new:add"]'); await clickAt(800, 200); await waitSaved();
   ok((await plan()).objects.some((o) => o.kind === 'add'), 'add placed');
   await page.keyboard.press('Control+z'); await waitSaved();
   ok(JSON.stringify((await plan()).steps) === before, 'undo restores');
@@ -112,7 +126,11 @@ async function playAndMeasure(page) {
   await page.reload(); await page.waitForSelector('#rp-edit');
   p = await plan();
   ok(p.steps.length === 5 && p.objects.filter((o) => o.kind === 'zone').length === 4, 'plan survives a reload');
-  ok(await page.locator('.rp-stepc').count() === 5, 'step strip shows 5 steps');
+  ok(await page.locator('.rp-stab').count() === 5, 'step tabs show 5 steps');
+  ok(await page.locator('.rp-code').count() > 0 || p.roster.groups.every((g) => g.slots.every((s) => !s.class)), 'tokens with a class show its 3-letter code');
+  await page.click('[data-act="assign"]');
+  ok(await page.locator('.rp-asgr').count() === 12, 'assignments list all 12 slots');
+  await page.click('[data-act="assign"]');
 
   console.log('Export → import');
   const [dl] = await Promise.all([page.waitForEvent('download'), page.click('.rp-top [data-act="export"]')]);

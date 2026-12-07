@@ -1,5 +1,5 @@
 {
- "_note": "Hand-authored (see CLAUDE.md): roles, classes and quick-fill presets for mnm-raid. Icons are original glyphs drawn for this tool, not game art.",
+ "_note": "Hand-authored (see CLAUDE.md): roles, classes and quick-fill presets for mnm-raid. Tokens show the 3-letter class code (same codes as the item pages) on a role-coloured disc with a role badge; role glyphs are drawn in mnm-raid.js.",
  "roles": [
   {
    "id": "tank",
@@ -15,14 +15,20 @@
   },
   {
    "id": "support",
-   "label": "Support/CC",
-   "shape": "star",
+   "label": "Crowd control",
+   "shape": "eye",
    "color": "#a855f7"
   },
   {
    "id": "dps",
-   "label": "DPS",
+   "label": "Melee DPS",
    "shape": "sword",
+   "color": "#ef4444"
+  },
+  {
+   "id": "ranged",
+   "label": "Ranged DPS",
+   "shape": "bow",
    "color": "#ef4444"
   }
  ],
@@ -30,164 +36,147 @@
   {
    "id": "archer",
    "label": "Archer",
+   "abbr": "ARC",
    "roles": [
-    "dps"
-   ],
-   "icon": "icons/archer.svg",
-   "color": "#a3e635"
+    "ranged"
+   ]
   },
   {
    "id": "bard",
    "label": "Bard",
+   "abbr": "BRD",
    "roles": [
     "support"
-   ],
-   "icon": "icons/bard.svg",
-   "color": "#db2777"
+   ]
   },
   {
    "id": "beastmaster",
    "label": "Beastmaster",
+   "abbr": "BST",
    "roles": [
     "dps"
-   ],
-   "icon": "icons/beastmaster.svg",
-   "color": "#92400e"
+   ]
   },
   {
    "id": "cleric",
    "label": "Cleric",
+   "abbr": "CLR",
    "roles": [
     "healer"
-   ],
-   "icon": "icons/cleric.svg",
-   "color": "#f8fafc"
+   ]
   },
   {
    "id": "druid",
    "label": "Druid",
+   "abbr": "DRU",
    "roles": [
     "healer"
-   ],
-   "icon": "icons/druid.svg",
-   "color": "#65a30d"
+   ]
   },
   {
    "id": "elementalist",
    "label": "Elementalist",
+   "abbr": "ELE",
    "roles": [
-    "dps"
-   ],
-   "icon": "icons/elementalist.svg",
-   "color": "#f97316"
+    "ranged"
+   ]
   },
   {
    "id": "enchanter",
    "label": "Enchanter",
+   "abbr": "ENC",
    "roles": [
     "support"
-   ],
-   "icon": "icons/enchanter.svg",
-   "color": "#c084fc"
+   ]
   },
   {
    "id": "fighter",
    "label": "Fighter",
+   "abbr": "FTR",
    "roles": [
     "tank"
-   ],
-   "icon": "icons/fighter.svg",
-   "color": "#b45309"
+   ]
   },
   {
    "id": "inquisitor",
    "label": "Inquisitor",
+   "abbr": "INQ",
    "roles": [
     "tank"
-   ],
-   "icon": "icons/inquisitor.svg",
-   "color": "#eab308"
+   ]
   },
   {
    "id": "monk",
    "label": "Monk",
+   "abbr": "MNK",
    "roles": [
     "dps"
-   ],
-   "icon": "icons/monk.svg",
-   "color": "#fbbf24"
+   ]
   },
   {
    "id": "necromancer",
    "label": "Necromancer",
+   "abbr": "NEC",
    "roles": [
-    "dps"
-   ],
-   "icon": "icons/necromancer.svg",
-   "color": "#4c1d95"
+    "ranged"
+   ]
   },
   {
    "id": "paladin",
    "label": "Paladin",
+   "abbr": "PAL",
    "roles": [
     "tank"
-   ],
-   "icon": "icons/paladin.svg",
-   "color": "#fde68a"
+   ]
   },
   {
    "id": "ranger",
    "label": "Ranger",
+   "abbr": "RNG",
    "roles": [
-    "dps"
-   ],
-   "icon": "icons/ranger.svg",
-   "color": "#15803d"
+    "dps",
+    "ranged"
+   ]
   },
   {
    "id": "rogue",
    "label": "Rogue",
+   "abbr": "ROG",
    "roles": [
     "dps"
-   ],
-   "icon": "icons/rogue.svg",
-   "color": "#64748b"
+   ]
   },
   {
    "id": "shadow-knight",
    "label": "Shadow Knight",
+   "abbr": "SHD",
    "roles": [
     "tank"
-   ],
-   "icon": "icons/shadow-knight.svg",
-   "color": "#7c3aed"
+   ]
   },
   {
    "id": "shaman",
    "label": "Shaman",
+   "abbr": "SHM",
    "roles": [
     "healer"
-   ],
-   "icon": "icons/shaman.svg",
-   "color": "#0d9488"
+   ]
   },
   {
    "id": "spellblade",
    "label": "Spellblade",
+   "abbr": "SPB",
    "roles": [
     "dps"
-   ],
-   "icon": "icons/spellblade.svg",
-   "color": "#38bdf8"
+   ]
   },
   {
    "id": "wizard",
    "label": "Wizard",
+   "abbr": "WIZ",
    "roles": [
-    "dps"
-   ],
-   "icon": "icons/wizard.svg",
-   "color": "#2563eb"
+    "ranged"
+   ]
   }
  ],
  "presets": [
@@ -199,8 +188,8 @@
     "healer",
     "support",
     "dps",
-    "dps",
-    "dps"
+    "ranged",
+    "ranged"
    ]
   },
   {
@@ -212,7 +201,7 @@
     "healer",
     "support",
     "dps",
-    "dps"
+    "ranged"
    ]
   },
   {
@@ -221,9 +210,9 @@
    "slots": [
     "dps",
     "dps",
-    "dps",
-    "dps",
-    "dps",
+    "ranged",
+    "ranged",
+    "ranged",
     "healer"
    ]
   }

@@ -62,7 +62,9 @@ subsystems live in this one repo:
   JSON in `mnmdb/`.
   **Exception:** `mnmdb/mnm-raid/encounters.json` and `classes.json` are hand-authored:
   encounters are entered by hand as fights are released. Plans keep a snapshot of their
-  encounter, so editing an entry never breaks saved plans.
+  encounter, so editing an entry never breaks saved plans. A room image for a fight goes
+  in `mnmdb/maps/` and is listed in the encounter's `arenas` with its pixel `width`/`height`
+  (zone maps get theirs from `maps.json`).
 - **This repo is public.** Don't commit secrets, personal data, or private context.
 
 ## Continuity (returning Claude sessions)

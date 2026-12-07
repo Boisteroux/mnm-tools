@@ -15,8 +15,16 @@
    "abilities": [],
    "arenas": [
     {
-     "id": "main",
-     "label": "Tomb of the Last Wyrmsbane (whole map; crop to the room once known)",
+     "id": "room",
+     "label": "Bone Construct room",
+     "image": "maps/bone_construct_room.webp",
+     "width": 886,
+     "height": 951,
+     "crop": null
+    },
+    {
+     "id": "zone",
+     "label": "Tomb of the Last Wyrmsbane (whole map)",
      "image": "maps/tomb_of_the_last_wyrmsbane.avif",
      "crop": null
     }
