@@ -639,7 +639,7 @@ function renderViewer(plan, editBlocked) {
   content().innerHTML = '<div class="rp-view" id="rp-viewer">' +
     '<div class="rp-vhead"><div><div class="crumb"><a href="#/">MnMdb</a> › <a href="#/raid">raid planner</a></div><h1>' + esc(plan.title) + '</h1>' +
     '<div class="sub">' + esc(enc.name) + (enc.zone ? ' · ' + encLinks(enc) : '') + ' · ' + plan.roster.groups.length + ' groups · ' + plan.steps.length + ' steps</div></div>' +
-    '<div class="rp-actions"><a class="rp-btn" href="#/raid/plans">My plans</a><a class="rp-btn" href="#/raid/new">+ New plan</a>' + (isPhone() ? '' : '<a class="rp-btn" href="#/raid/' + esc(plan.id) + '/edit">Edit</a>') + '<button type="button" class="rp-btn" data-act="export">Export</button></div></div>' +
+    '<div class="rp-actions"><span class="rp-beta">Beta</span><a href="#" class="feedback-link rp-fb">Feedback</a><a class="rp-btn" href="#/raid/plans">My plans</a><a class="rp-btn" href="#/raid/new">+ New plan</a>' + (isPhone() ? '' : '<a class="rp-btn" href="#/raid/' + esc(plan.id) + '/edit">Edit</a>') + '<button type="button" class="rp-btn" data-act="export">Export</button></div></div>' +
     (plan.id === EXAMPLE_ID ? '<p class="rp-note">This is the example plan. ' + (isPhone() ? 'Plans are made on a desktop browser.' : 'Edit it and your first change saves your own copy.') + '</p>' : '') +
     (editBlocked ? '<p class="rp-note">Editing needs a desktop browser. Here is the plan in view mode.</p>' : '') +
     '<div class="rp-vmain"><div class="rp-stagewrap" id="rp-stage">' + overlayMarkup() + '</div>' +
@@ -717,11 +717,11 @@ function renderEditor(plan) {
   const P0 = () => E.plan, cur = () => E.plan.steps[E.step];
   const tabBtns = (attr, list) => list.map(([k, t]) => '<button type="button" ' + attr + '="' + k + '">' + t + '</button>').join('');
   content().innerHTML = '<div class="rp-ed" id="rp-edit">' +
-    '<header class="rp-top"><a href="#/raid/plans" class="rp-btn" title="All your plans">My plans</a><a href="#/raid/new" class="rp-btn">+ New plan</a>' +
+    '<header class="rp-top"><span class="rp-beta" title="Testing in public: plans stay in this browser, and things may change">Beta</span><a href="#/raid/plans" class="rp-btn" title="All your plans">My plans</a><a href="#/raid/new" class="rp-btn">+ New plan</a>' +
       '<div class="rp-fightw"><button type="button" class="rp-fight" data-act="fights" title="Plan a different fight (starts a new plan)"><span id="rp-encthumb"></span><b id="rp-encname"></b><span>▾</span></button><div class="rp-fights" id="rp-fights" hidden></div></div>' +
-      '<span class="rp-enc" id="rp-enc"></span>' + (plan.id === EXAMPLE_ID ? '<span class="rp-exnote" id="rp-exnote" title="Your first change saves it as your own plan; the example stays as it is">Example · edits save a copy</span>' : '') + '<span class="rp-spacer"></span>' +
+      (plan.id === EXAMPLE_ID ? '<span class="rp-exnote" id="rp-exnote" title="Your first change saves it as your own plan; the example stays as it is">Example · edits save a copy</span>' : '') + '<span class="rp-spacer"></span>' +
       '<label class="rp-titlef"><input class="rp-title-in" data-b="plan.title" value="' + esc(plan.title) + '" aria-label="Plan title"></label>' +
-      '<span class="rp-muted" id="rp-saved"></span><a class="rp-btn" id="rp-viewlink" href="#/raid/' + esc(plan.id) + '">View</a><button type="button" class="rp-btn rp-primary" data-act="export">Export</button></header>' +
+      '<span class="rp-muted" id="rp-saved"></span><a href="#" class="feedback-link rp-fb" title="Opens the site’s feedback form">Feedback</a><a class="rp-btn" id="rp-viewlink" href="#/raid/' + esc(plan.id) + '">View</a><button type="button" class="rp-btn rp-primary" data-act="export">Export</button></header>' +
     '<aside class="rp-left"><div class="rp-ptabs">' + tabBtns('data-ltab', [['roster', 'Roster'], ['enc', 'Encounter'], ['marks', 'Markers']]) + '</div><div class="rp-lbody" id="rp-left"></div></aside>' +
     '<main class="rp-mid"><div class="rp-stepbar"><div class="rp-steptabs" id="rp-steps"></div><button type="button" class="rp-stepplus" data-act="step-dup" title="Add a step (copies this one)">+</button>' +
         '<span class="rp-spacer"></span><button type="button" class="rp-icon" data-act="undo" title="Undo (Ctrl+Z)">↶</button><button type="button" class="rp-icon" data-act="redo" title="Redo (Ctrl+Shift+Z)">↷</button></div>' +
@@ -1179,7 +1179,6 @@ function renderEditor(plan) {
   function drawEnc() {
     const e = E.plan.encounter;
     $('rp-encname').textContent = e.name; $('rp-encthumb').innerHTML = encThumb(ENC.find((x) => x.id === e.id) || e, 24);
-    $('rp-enc').innerHTML = e.zone ? encLinks(e) : '';
   }
   function drawFights() {
     const el = $('rp-fights'); el.hidden = !E.fightsOpen; if (el.hidden) return;

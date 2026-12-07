@@ -140,6 +140,10 @@ body.page-raid #content { max-width: none; padding-left: 12px; padding-right: 12
 .rp-asgr span:not(.rp-ball) { flex: 1; }
 .rp-asgr em { font-style: normal; color: #8893a0; font-size: 0.85em; }
 
+/* public beta (reachable by link only; see index.html) */
+.rp-beta { font-size: 0.7em; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; background: var(--accent); color: var(--accent-dk); border-radius: 10px; padding: 2px 8px; }
+.rp-fb { font-size: 0.85em; }
+
 /* header fight switcher */
 .rp-fightw { position: relative; }
 .rp-ed .rp-fight { display: flex; align-items: center; gap: 8px; padding: 3px 10px 3px 4px; }
@@ -270,4 +274,4 @@ body.page-raid #content { max-width: none; padding-left: 12px; padding-right: 12
   .rp-banner { font-size: 0.75em; padding: 3px 8px; bottom: 6px; max-width: 64%; }
   .rp-list th:nth-child(3), .rp-list td:nth-child(3), .rp-list th:nth-child(5), .rp-list td:nth-child(5) { display: none; }
 }
-@media (max-width: 1250px) and (min-width: 761px) { .rp-ed { grid-template-columns: 220px minmax(0, 1fr) 260px; } .rp-title-in { width: 180px; } .rp-ed .rp-toolbar button { width: 30px; } }
+@media (max-width: 1250px) and (min-width: 761px) { .rp-ed { grid-template-columns: 220px minmax(0, 1fr) 260px; } .rp-title-in { width: 150px; } #rp-saved { display: none; } .rp-exnote { max-width: 70px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; } .rp-ed .rp-toolbar button { width: 30px; } }
