@@ -1,5 +1,6 @@
 {
- "_note": "Hand-authored, one entry per fight as they are released (an explicit exception to the generated-data rule; see CLAUDE.md). Plans store a snapshot, so editing an entry never breaks saved plans. Caps: every group holds at most 6; any fight that is not a world boss allows at most 5 groups (30 people), lower if groups.max says so (enforced in mnm-raid.js).",
+ "_note": "Hand-authored, one entry per fight as they are released (an explicit exception to the generated-data rule; see CLAUDE.md). Plans store a snapshot, so editing an entry never breaks saved plans. Caps: every group holds at most 6; any fight that is not a world boss allows at most 5 groups (30 people), lower if groups.max says so (enforced in mnm-raid.js). \"default\" is the fight New plan preselects; its template (if any) is also the example a first visit opens.",
+ "default": "nyxx",
  "encounters": [
   {
    "id": "gaduuz",

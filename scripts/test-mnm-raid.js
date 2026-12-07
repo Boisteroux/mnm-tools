@@ -40,14 +40,15 @@ async function playAndMeasure(page) {
   console.log('Landing: the example');
   await page.goto(BASE + '/#/raid');
   await page.waitForSelector('#rp-edit');
-  ok(await page.locator('#rp-encname').textContent() === 'Gaduuz' && await page.locator('#rp-exnote').isVisible(), 'first visit opens the Gaduuz example in the editor');
-  ok(await page.locator('.rp-stab').count() === 4, 'example has 4 steps');
+  ok(await page.locator('#rp-encname').textContent() === 'Nyxx' && await page.locator('#rp-exnote').isVisible(), 'first visit opens the default fight (Nyxx) as the example, in the editor');
+  ok(await page.locator('.rp-stab').count() === 9, 'example has 9 steps');
+  ok(await page.evaluate(() => document.documentElement.dataset.theme) === 'dark', 'the raid planner defaults to dark');
   ok(await page.evaluate(() => !localStorage.getItem('mnmraid.index') || JSON.parse(localStorage.getItem('mnmraid.index')).length === 0), 'opening the example saves nothing');
-  await page.fill('[data-b="plan.title"]', 'My Gaduuz'); await page.locator('[data-b="plan.title"]').blur(); await waitSaved();
+  await page.fill('[data-b="plan.title"]', 'My Nyxx'); await page.locator('[data-b="plan.title"]').blur(); await waitSaved();
   const forked = await page.evaluate(() => location.hash);
   ok(/^#\/raid\/local-.*\/edit$/.test(forked) && await page.locator('#rp-exnote').count() === 0, 'first change saves the example as your own plan (' + forked + ')');
-  const ex = await page.evaluate(() => fetch('mnm-raid/examples/gaduuz.mnmraid.json').then((r) => r.json()));
-  ok(ex.title !== 'My Gaduuz', 'the shipped example is unchanged');
+  const ex = await page.evaluate(() => fetch('mnm-raid/examples/nyxx.mnmraid.json').then((r) => r.json()));
+  ok(ex.title !== 'My Nyxx', 'the shipped example is unchanged');
 
   console.log('New plan: fight cards, group stepper, caps');
   await page.click('.rp-top a[href="#/raid/new"]');
@@ -191,6 +192,7 @@ async function playAndMeasure(page) {
   await page.goto(BASE + '/#/raid/' + id + '/edit'); await page.waitForSelector('#rp-edit');
   await page.click('[data-act="fights"]'); await page.click('[data-newfight="bone-construct"]');
   await page.waitForFunction((id) => location.hash.endsWith('/edit') && !location.hash.includes(id), id); await page.waitForSelector('#rp-edit');
+  await page.waitForFunction(() => (document.querySelector('#rp-encname') || {}).textContent === 'Bone Construct', null, { timeout: 5000 }).catch(() => {});
   ok(await page.locator('#rp-encname').textContent() === 'Bone Construct' && await page.locator('[data-act="group-add"]').isDisabled(), 'fight switcher starts a Bone Construct plan; + Add group is disabled at its cap');
   ok(await page.locator('.rp-chipadd').count() === 0, 'a full group (6) offers no + slot');
   // A fight with a template (Nyxx) starts from it, not from a blank plan.
@@ -205,10 +207,20 @@ async function playAndMeasure(page) {
 
   console.log('Example plan (viewer)');
   await page.goto(BASE + '/#/raid/example'); await page.waitForSelector('#rp-viewer');
-  ok(await page.locator('.rp-stepc').count() === 4, 'example viewer shows 4 steps');
+  ok(await page.locator('.rp-stepc').count() === 9, 'example viewer shows 9 steps');
   await page.click('.rp-strip [data-step="2"]');
-  ok((await page.locator('#rp-cap-b').innerText()).includes('tank and spank'), 'step 3 caption comes from the linked overview section');
+  ok((await page.locator('#rp-cap-b').innerText()).includes('snare or root him'), 'step 3 caption comes from the linked overview section');
   await shot(page, 'example-viewer');
+
+  console.log('Theme');
+  await page.goto(BASE + '/#/'); await page.waitForTimeout(200);
+  ok(await page.evaluate(() => document.documentElement.dataset.theme) === 'light', 'the rest of the site stays light');
+  await page.goto(BASE + '/#/raid/example'); await page.waitForSelector('#rp-viewer');
+  ok(await page.evaluate(() => document.documentElement.dataset.theme) === 'dark', 'navigating into the planner switches to dark');
+  await page.click('#theme-toggle');
+  await page.evaluate(() => { location.hash = '#/'; }); await page.waitForTimeout(200);
+  await page.evaluate(() => { location.hash = '#/raid/example'; }); await page.waitForSelector('#rp-viewer');
+  ok(await page.evaluate(() => document.documentElement.dataset.theme) === 'light' && await page.evaluate(() => localStorage.getItem('theme')) === null, 'choosing light in the planner sticks there and leaves the site setting alone');
 
   ok(!errors.length, 'no page errors' + (errors.length ? ': ' + errors.join(' | ') : ''));
   await browser.close();

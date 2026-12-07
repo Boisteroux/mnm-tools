@@ -21,7 +21,8 @@
   <meta name="twitter:description" content="Drop rates, prices, recipes, harvest yields and maps for Monsters &amp; Memories. Free, no install." />
   <meta name="twitter:image" content="https://mnm-db.com/og-image.png" />
   <!-- Apply the saved theme before CSS loads to avoid a flash of the wrong mode. -->
-  <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light';}catch(e){document.documentElement.dataset.theme='light';}</script>
+  <!-- The raid planner (#/raid) has its own theme, dark unless you switch it; the rest of the site keeps yours (light by default). -->
+  <script>window.themeKey=function(){return /^#\/?raid(\/|$)/.test(location.hash)?'theme.raid':'theme';};window.themeFor=function(){var k=themeKey();try{return localStorage.getItem(k)||(k==='theme.raid'?'dark':'light');}catch(e){return k==='theme.raid'?'dark':'light';}};document.documentElement.dataset.theme=themeFor();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" />
@@ -73,9 +74,11 @@
     paint();
     b.addEventListener('click', function () {
       r.dataset.theme = r.dataset.theme === 'dark' ? 'light' : 'dark';
-      try { localStorage.setItem('theme', r.dataset.theme); } catch (e) {}
+      try { localStorage.setItem(themeKey(), r.dataset.theme); } catch (e) {}
       paint();
     });
+    // Moving in or out of the raid planner switches to that side's theme.
+    window.addEventListener('hashchange', function () { var t = themeFor(); if (r.dataset.theme !== t) { r.dataset.theme = t; paint(); } });
   })();
   </script>
   <script>(function () { var s = document.createElement('script'); s.src = 'app.js?v=' + Date.now(); document.body.appendChild(s); })();</script>
