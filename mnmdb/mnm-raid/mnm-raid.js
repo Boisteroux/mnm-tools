@@ -108,16 +108,27 @@ function nextId(plan, prefix) {
 }
 const imgFile = (src) => String(src).split('/').pop();
 function mapByImage(src) { return IMGS[imgFile(src)]; }
-function imageArena(src, crop) {
+// scale > 1 makes the map bigger in arena units while tokens keep their size, for rooms that are
+// large in the game but small in the image (a 30-person platform drawn 400 px wide).
+const MAP_SCALES = [1, 1.5, 2, 2.5, 3, 4];
+function imageArena(src, crop, scale) {
   const z = mapByImage(src); if (!z) return shapeArena('circle');
   const c = crop && crop.length === 4 && crop[2] > 0 && crop[3] > 0 ? crop.map((n) => Math.round(+n)) : [0, 0, z.width, z.height];
-  const k = U / Math.max(c[2], c[3]);
-  return { kind: 'image', src: 'maps/' + imgFile(src), imgW: z.width, imgH: z.height, crop: c, w: Math.round(c[2] * k), h: Math.round(c[3] * k) };
+  const sc = MAP_SCALES.includes(+scale) ? +scale : 1, k = (U * sc) / Math.max(c[2], c[3]);
+  return Object.assign({ kind: 'image', src: 'maps/' + imgFile(src), imgW: z.width, imgH: z.height, crop: c, w: Math.round(c[2] * k), h: Math.round(c[3] * k) }, sc === 1 ? {} : { scale: sc });
+}
+// Moves every position and zone size by f, so the plan stays put on the map when its scale changes.
+function rescalePlan(plan, f) {
+  const m = (n) => r1(+n * f);
+  plan.steps.forEach((st) => Object.values(st.state).forEach((v) => {
+    ['x', 'y', 'r', 'w', 'h'].forEach((k) => { if (v[k] != null) v[k] = m(v[k]); });
+    if (Array.isArray(v.points)) v.points = v.points.map((p) => [m(p[0]), m(p[1])]);
+  }));
 }
 function shapeArena(shape, points) { return { kind: 'shape', shape, points: points || null, w: U, h: U }; }
 function arenaFor(enc) {
   const a = (enc.arenas || [])[0];
-  if (a && a.image && mapByImage(a.image)) return imageArena(a.image, a.crop);
+  if (a && a.image && mapByImage(a.image)) return imageArena(a.image, a.crop, a.scale);
   const z = MAPZ.find((m) => m.name === enc.zone);
   return z ? imageArena('maps/' + z.image) : shapeArena('circle');
 }
@@ -172,7 +183,7 @@ function normalize(o) {
   e.groups = Object.assign({ min: 1, recommended: 1, max: null }, e.groups || {});
   e.abilities.forEach((a, i) => { a.id = String(a.id || 'ab' + (i + 1)); a.name = String(a.name || ''); });
   const A = o.arena || {};
-  if (A.kind === 'image' && /^maps\/[\w.-]+$/.test(A.src || '') && (!CL || mapByImage(A.src))) o.arena = CL ? imageArena(A.src, A.crop) : A;
+  if (A.kind === 'image' && /^maps\/[\w.-]+$/.test(A.src || '') && (!CL || mapByImage(A.src))) o.arena = CL ? imageArena(A.src, A.crop, A.scale) : A;
   else if (A.kind === 'shape' && ['circle', 'rect', 'polygon'].includes(A.shape)) o.arena = shapeArena(A.shape, Array.isArray(A.points) && A.points.length > 2 ? A.points.map((p) => [+p[0] || 0, +p[1] || 0]) : null);
   else o.arena = shapeArena('circle'); // unknown/external image sources are dropped, never fetched
   if (o.arena.shape === 'polygon' && !o.arena.points) o.arena.shape = 'circle';
@@ -1145,6 +1156,7 @@ function renderEditor(plan) {
     const bgOpts = files.map((f) => ['map:' + f, IMGS[f].name]).concat([['shape:circle', 'Shape: circle'], ['shape:rect', 'Shape: rectangle'], ['shape:polygon', 'Shape: custom outline']]);
     return '<h4>Background</h4>' + fld('Arena', sel('ar.bg', bgOpts, bg)) +
       (A.kind === 'image' ? '<div class="rp-row">' + ['x', 'y', 'w', 'h'].map((k, i) => fld('Crop ' + k, num('ar.crop', A.crop[i], 'data-i="' + i + '" min="0"'), 'rp-narrow')).join('') + '</div>' +
+        fld('Map scale', sel('ar.scale', MAP_SCALES.map((n) => [String(n), n + '×' + (n === 1 ? ' (normal)' : '')]), String(A.scale || 1))) + '<p class="rp-muted">A bigger map makes tokens smaller next to it; everything placed stays where it is on the map.</p>' +
         '<div class="rp-btns"><button type="button" data-act="crop">Crop the map to the room</button><button type="button" data-act="crop-full">Whole image</button></div><p class="rp-muted">Positions are kept in arena units, so tokens don’t follow a new crop. Crop first, then place.</p>' : '') +
       (A.kind === 'shape' && A.shape === 'polygon' ? '<div class="rp-btns"><button type="button" data-act="poly">Draw outline</button></div>' : '') +
       '<label class="rp-chk"><input type="checkbox" id="rp-snap"' + (E.snap ? ' checked' : '') + '> Snap to grid</label>' +
@@ -1243,7 +1255,8 @@ function renderEditor(plan) {
       E.plan.arena = t === 'map' ? imageArena('maps/' + k) : shapeArena(k === 'polygon' ? 'polygon' : k, k === 'polygon' ? [[500, 60], [940, 500], [500, 940], [60, 500]] : null);
       S.setArena(); return 'panel';
     },
-    'ar.crop': (v, id, el) => { const A = E.plan.arena, c = A.crop.slice(); c[+el.dataset.i] = Math.max(0, +v || 0); if (c[2] > 0 && c[3] > 0) { E.plan.arena = imageArena(A.src, c); S.setArena(); } },
+    'ar.crop': (v, id, el) => { const A = E.plan.arena, c = A.crop.slice(); c[+el.dataset.i] = Math.max(0, +v || 0); if (c[2] > 0 && c[3] > 0) { E.plan.arena = imageArena(A.src, c, A.scale); S.setArena(); } },
+    'ar.scale': (v) => { const A = E.plan.arena, f = +v / (A.scale || 1); if (!MAP_SCALES.includes(+v) || f === 1) return; rescalePlan(E.plan, f); E.plan.arena = imageArena(A.src, A.crop, +v); S.setArena(); return 'panel'; },
     'ov': (v) => { E.plan.overview = v; const p = $('rp-ovprev'); if (p) p.innerHTML = md(v); },
   };
   function applyBind(el) {
@@ -1332,9 +1345,9 @@ function renderEditor(plan) {
       case 'rq-add': return mutate(() => pl.encounter.requires.push({ role: 'tank', count: 1, why: '' }));
       case 'rq-del': return mutate(() => pl.encounter.requires.splice(+t.dataset.i, 1));
       case 'crop': E.crop = { rect: pl.arena.crop.slice() }; S.svg.classList.add('rp-cropping'); drawTools(); return drawCrop();
-      case 'crop-done': { const r = E.crop.rect; endCrop(); if (r && r[2] > 20 && r[3] > 20) return mutate(() => { pl.arena = imageArena(pl.arena.src, r); S.setArena(); }); return refresh(); }
+      case 'crop-done': { const r = E.crop.rect; endCrop(); if (r && r[2] > 20 && r[3] > 20) return mutate(() => { pl.arena = imageArena(pl.arena.src, r, pl.arena.scale); S.setArena(); }); return refresh(); }
       case 'crop-cancel': endCrop(); return refresh();
-      case 'crop-full': return mutate(() => { pl.arena = imageArena(pl.arena.src); S.setArena(); });
+      case 'crop-full': return mutate(() => { pl.arena = imageArena(pl.arena.src, null, pl.arena.scale); S.setArena(); });
       case 'poly': E.poly = []; drawTools(); return drawUI();
       case 'poly-done': return finishPoly();
     }
