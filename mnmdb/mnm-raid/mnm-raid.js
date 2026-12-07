@@ -537,8 +537,14 @@ function encThumb(e, px) {
   return '<i class="rp-ethumb" style="--tp:' + px + 'px;background-image:url(\'maps/' + esc(imgFile(a.image)) + '\');background-size:' + r1(z.width * k) + 'px ' + r1(z.height * k) + 'px;background-position:' + r1(-c[0] * k - (c[2] - Math.min(c[2], c[3])) * k / 2) + 'px ' + r1(-c[1] * k - (c[3] - Math.min(c[2], c[3])) * k / 2) + 'px"></i>';
 }
 const encCard = (e, on, attr) => '<button type="button" class="rp-encc' + (on ? ' on' : '') + '" ' + attr + '>' + encThumb(e, 52) + '<span><b>' + esc(e.name) + '</b><span>' + esc(e.zone) + '</span><span class="rp-capt">' + esc(capText(e)) + '</span></span></button>';
-function createPlan(enc, title, n, preset) {
-  const plan = newPlan(enc, title || enc.name + ' strat', clamp(n, 0, Math.min(40, groupCap(enc))), preset);
+// A fight with a template (encounters.json "template") starts from that plan, not a blank one:
+// its groups, steps and notes are the starting point, so the group count and preset don't apply.
+async function createPlan(enc, title, n, preset) {
+  let plan;
+  if (enc.template && /^examples\/[\w.-]+\.json$/.test(enc.template)) {
+    try { plan = normalize(await getJSON(BASE + enc.template)); } catch (e) { toast('Couldn’t load the template: ' + e.message); return; }
+    Object.assign(plan, { id: 'local-' + uid(), title: title || plan.title, encounter: clone(enc) });
+  } else plan = newPlan(enc, title || enc.name + ' strat', clamp(n, 0, Math.min(40, groupCap(enc))), preset);
   if (!store.put(plan)) { toast('Could not save: ' + (saveErr && saveErr.message)); return; }
   location.hash = isPhone() ? '#/raid/' + plan.id : '#/raid/' + plan.id + '/edit';
 }
@@ -583,9 +589,9 @@ function renderNew() {
       '<label class="rp-f"><span>Boss / encounter name</span><input id="rp-cname" placeholder="e.g. The Drowned King"></label>' +
       '<label class="rp-f"><span>Zone</span><input id="rp-czone" list="rp-zones" placeholder="Pick a zone (uses its map)"><datalist id="rp-zones">' + zones.map((z) => '<option value="' + esc(z) + '">').join('') + '</datalist></label>' +
       '<div class="rp-seg" id="rp-ctype">' + [['group', 'Group'], ['raid', 'Raid'], ['world', 'World boss']].map(([v, t], i) => '<button type="button" data-ct="' + v + '"' + (i ? '' : ' class="on"') + '>' + t + '</button>').join('') + '</div></div>' +
-    '<h3>2. Groups</h3><div class="rp-stepper"><button type="button" data-n="-1" aria-label="Fewer groups">−</button><b id="rp-ngroups"></b><button type="button" data-n="1" aria-label="More groups">+</button><span class="rp-muted" id="rp-ncap"></span></div>' +
+    '<p class="rp-tpl" id="rp-tpl" hidden></p><div id="rp-gsec"><h3>2. Groups</h3><div class="rp-stepper"><button type="button" data-n="-1" aria-label="Fewer groups">−</button><b id="rp-ngroups"></b><button type="button" data-n="1" aria-label="More groups">+</button><span class="rp-muted" id="rp-ncap"></span></div>' +
     '<h3>3. Fill each group with</h3><div class="rp-presets" id="rp-presets"></div>' +
-    '<h3>4. Title</h3><input id="rp-ntitle" class="rp-ntitle">' +
+    '</div><h3>4. Title</h3><input id="rp-ntitle" class="rp-ntitle">' +
     '<p class="rp-warn" id="rp-nwarn"></p><button type="button" class="rp-btn rp-primary" id="rp-create">Create plan</button></div>';
   let ctype = 'group';
   const enc = () => ENC.find((x) => x.id === pick) || { type: ctype, groups: { min: 1, recommended: 1, max: null } };
@@ -601,6 +607,8 @@ function renderNew() {
     content().querySelector('[data-n="-1"]').disabled = n <= 1; content().querySelector('[data-n="1"]').disabled = n >= cap;
     $('rp-presets').innerHTML = CL.presets.map((p) => '<button type="button" class="rp-preset' + (preset === p.id ? ' on' : '') + '" data-p="' + esc(p.id) + '"><span class="rp-mini">' + p.slots.map((r) => roleBall(ROLE[r] || ROLE.dps, 24)).join('') + '</span><b>' + esc(p.label) + '</b></button>').join('') +
       '<button type="button" class="rp-preset' + (preset === '' ? ' on' : '') + '" data-p=""><span class="rp-mini rp-muted">no slots</span><b>Empty</b></button>';
+    $('rp-gsec').hidden = !!e.template; $('rp-tpl').hidden = !e.template;
+    $('rp-tpl').innerHTML = e.template ? 'Starts from the <b>' + esc(e.name) + ' template</b>: its groups, kill order and steps are filled in. Change anything once it opens.' : '';
     const g = e.groups; $('rp-nwarn').textContent = g && n < (g.min || 0) ? 'Below the minimum of ' + g.min + ' groups for this fight.' : '';
   };
   const pickEnc = (id) => {

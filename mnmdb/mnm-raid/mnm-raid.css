@@ -45,6 +45,8 @@ body.page-raid #content { max-width: none; padding-left: 12px; padding-right: 12
 .rp-presets-sm .rp-mini { gap: 3px; }
 .rp-custom { display: grid; gap: 8px; max-width: 420px; }
 .rp-custom[hidden] { display: none; }
+.rp-tpl { margin: 14px 0 0; padding: 10px 12px; border: 1px solid var(--line); border-left: 3px solid #f0922b; border-radius: 6px; background: var(--panel); }
+.rp-tpl[hidden], #rp-gsec[hidden] { display: none; }
 
 /* editor: palette left · step tabs, toolbar and arena centre · properties + layers right */
 .rp-ed { display: grid; grid-template-columns: 264px minmax(0, 1fr) 296px; grid-template-rows: auto minmax(0, 1fr); grid-template-areas: "top top top" "left mid right"; height: calc(100vh - 96px); min-height: 600px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--panel); }

@@ -74,10 +74,51 @@
     "recommended": 5,
     "max": null
    },
-   "requires": [],
-   "abilities": [],
+   "requires": [
+    {
+     "role": "tank",
+     "count": 3,
+     "why": "One on the kill order, one on each drake"
+    },
+    {
+     "role": "ranged",
+     "count": 2,
+     "why": "Wizards or Rangers kite the reds with snare"
+    }
+   ],
+   "abilities": [
+    {
+     "id": "frontal",
+     "name": "Drake frontal AE",
+     "shape": "cone",
+     "cooldown": "",
+     "desc": "Dala and Mala hit everything in front of them. Tanks turn them away; everyone else stays behind or to the side."
+    },
+    {
+     "id": "shield",
+     "name": "Drake shield",
+     "shape": "circle",
+     "cooldown": "",
+     "desc": "Nyxx is shielded while the drakes live. Once both are dead, no new adds spawn."
+    },
+    {
+     "id": "manaheal",
+     "name": "Mana heal",
+     "shape": "circle",
+     "cooldown": "",
+     "desc": "Nyxx heals himself with his mana. Drain or burn it so he can’t."
+    },
+    {
+     "id": "lock",
+     "name": "Locked at 5%",
+     "shape": "circle",
+     "cooldown": "",
+     "desc": "Nyxx can’t drop below 5% while any ghost is still alive. Kill them all."
+    }
+   ],
    "arenas": [],
-   "notes": "Placeholder: zone, arena, abilities and requirements still to be added."
+   "template": "examples/nyxx.mnmraid.json",
+   "notes": "Kill order: Chaplain, Captain, Dala, Mala, Watchman, Nyxx. Arena not mapped yet; positions in the template are schematic."
   }
  ]
 }
