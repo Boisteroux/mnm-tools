@@ -1,16 +1,17 @@
 """Redraws the Nyxx platform image at 4x. The source art is ~460 px wide, so the stone floor is
 repainted as crisp bricks (colour and shading from the original) and the rest is upscaled.
 --wall picks how the low wall around the west side is treated:
+  redraw  (default, published) floor and wall repainted in the in-game stone: olive-grey mottled
+          flagstones, wall blocks, octagonal obelisks on the wall
   keep    upscaled original (the floor stops where the original's dark shadows start)
   sharpen original wall with local contrast, floor bricks run up to it, dark outer outline
-  redraw  wall repainted as coping stones with round posts, crisp outline
   ink     original wall, floor bricks run up to it, dark outer outline and light inner lip
 Usage: python3 scripts/redraw-nyxx-platform.py <source.png> <out.webp> [--wall keep|sharpen|redraw|ink]"""
 import sys, math, numpy as np, cv2
 from PIL import Image, ImageFilter
 S = 4
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
-WALL = sys.argv[sys.argv.index('--wall') + 1] if '--wall' in sys.argv else 'keep'
+WALL = sys.argv[sys.argv.index('--wall') + 1] if '--wall' in sys.argv else 'redraw'  # the published image
 if WALL in args: args.remove(WALL)
 src = Image.open(args[0]).convert('RGB')
 W, H = src.size
@@ -72,6 +73,32 @@ for ci, x0 in enumerate(range(-bw, W * S + bw, bw)):
     sy, sx = ys - y0, xs - x0
     t = tile[sy:sy + ye - ys, sx:sx + xe - xs]; al = alpha[sy:sy + ye - ys, sx:sx + xe - xs]
     tex[ys:ye, xs:xe] = tex[ys:ye, xs:xe] * (1 - al) + t * al
+if WALL == 'redraw':
+  # Flagstones as in game (in-game screenshot): olive-grey, mottled with lichen, in columns running
+  # north-south with stones of varying length, dark mortar.
+  STONE = np.array([100, 99, 85], np.float32)
+  tex[:] = np.array([52, 49, 40], np.float32)
+  def noise(sig, seed): return cv2.GaussianBlur(np.random.default_rng(seed).normal(0, 1, (H * S, W * S)).astype(np.float32), (0, 0), sig)
+  n1, n2 = noise(10, 1), noise(3, 2); n1 /= n1.std(); n2 /= n2.std()
+  mottle = 1 + 0.05 * n1 + 0.10 * np.clip(n2 - 1.2, 0, 2)  # broad tone + lighter lichen spots
+  cw = 9 * S
+  for ci, x0 in enumerate(range(-cw, W * S + cw, cw)):
+    y0 = -int(rng.integers(0, 16 * S))
+    while y0 < H * S:
+      L = int(rng.integers(10, 19)) * S
+      ys, xs = max(y0, 0), max(x0, 0); ye, xe = min(y0 + L - mort - 1, H * S), min(x0 + cw - mort - 1, W * S)
+      if ye > ys and xe > xs:
+        sh, sw = y0 + L - mort - 1 - y0, cw - mort - 1
+        gy, gx = np.mgrid[0:sh, 0:sw].astype(np.float32)
+        dd = np.maximum(np.abs(gx - sw / 2) - (sw / 2 - 6), 0) ** 2 + np.maximum(np.abs(gy - sh / 2) - (sh / 2 - 6), 0) ** 2
+        al = np.clip(6.5 - np.sqrt(dd), 0, 1)[..., None]
+        bev = (1 + 0.09 * np.clip(1 - gx / 6, 0, 1) + 0.09 * np.clip(1 - gy / 6, 0, 1) - 0.15 * np.clip(1 - (sw - 1 - gx) / 6, 0, 1) - 0.15 * np.clip(1 - (sh - 1 - gy) / 6, 0, 1))[..., None]
+        tile = (STONE * rng.uniform(0.86, 1.1) * np.array([1, 1, rng.uniform(0.95, 1.05)])) * bev
+        sy, sx = ys - y0, xs - x0
+        t, a_ = tile[sy:sy + ye - ys, sx:sx + xe - xs], al[sy:sy + ye - ys, sx:sx + xe - xs]
+        tex[ys:ye, xs:xe] = tex[ys:ye, xs:xe] * (1 - a_) + t * a_
+      y0 += L
+  tex *= mottle[..., None]
 tex *= shade[..., None]
 mk = cv2.GaussianBlur(floorU, (0, 0), 1.2)[..., None]
 out = base * (1 - mk) + tex * mk
@@ -106,22 +133,28 @@ if WALL != 'keep':
   else:  # redraw
     dist = cv2.distanceTransform(wallU, cv2.DIST_L2, 5)
     prof = np.sin(np.clip(dist / (WW / 2), 0, 1) * math.pi / 2)  # rounded top: dark at the edges, lit along the middle
-    wall = np.zeros_like(out); wall[:] = np.array([96, 102, 108], np.float32)
-    wall *= (0.45 + 0.7 * prof)[..., None]
-    wall *= 1 + 0.05 * cv2.GaussianBlur(rng.normal(0, 1, (H * S, W * S)).astype(np.float32), (0, 0), 2)[..., None]
+    wall = np.zeros_like(out); wall[:] = np.array([104, 101, 85], np.float32)
+    wall *= (0.5 + 0.65 * prof)[..., None] * mottle[..., None]
+    # blocks: a dark joint every ~70 px around the arc
+    gy, gx = np.mgrid[0:H * S, 0:W * S].astype(np.float32)
+    arc = np.arctan2(gy - 185 * S, 300 * S - gx) * 130 * S
+    wall[(np.abs(((arc / 70) % 1) - 0.5) > 0.465)] *= 0.45
     out = out * (1 - Wm) + wall * Wm
     out = out * (1 - outer * 0.9) + DARK * outer * 0.9
     lip = edge(inner, 1) * noeast
-    out = out * (1 - lip * 0.7) + np.array([24, 25, 27]) * lip * 0.7
-    # coping joints halfway between posts
-    for (x1, y1), (x2, y2) in zip(P, P[1:]):
-      mx, my = (x1 + x2) / 2, (y1 + y2) / 2; tx, ty = x2 - x1, y2 - y1; L = math.hypot(tx, ty); nx, ny = -ty / L, tx / L
-      cv2.line(out, (int(mx - nx * WW * 0.6), int(my - ny * WW * 0.6)), (int(mx + nx * WW * 0.6), int(my + ny * WW * 0.6)), (22, 23, 25), 3, cv2.LINE_AA)
-  if WALL == 'redraw':
+    out = out * (1 - lip * 0.7) + np.array([30, 28, 22]) * lip * 0.7
+    # Obelisks (the spiked pillars on the wall, seen from above): octagonal, four-sided point,
+    # lit from the north-west, with a shadow cast south-east.
     for (X, Y) in P:
-      X, Y = int(X), int(Y)
-      cv2.circle(out, (X + 3, Y + 4), 20, (12, 12, 14), -1, cv2.LINE_AA)
-      cv2.circle(out, (X, Y), 19, (70, 74, 80), -1, cv2.LINE_AA); cv2.circle(out, (X, Y), 19, (14, 14, 16), 3, cv2.LINE_AA)
-      cv2.circle(out, (X - 6, Y - 6), 6, (150, 154, 160), -1, cv2.LINE_AA)
+      X, Y = int(X), int(Y); R0 = 24
+      octo = lambda r, dx=0, dy=0: np.array([[X + dx + r * math.cos(math.pi / 8 + k * math.pi / 4), Y + dy + r * math.sin(math.pi / 8 + k * math.pi / 4)] for k in range(8)], np.int32)
+      sh = out.copy(); cv2.fillPoly(sh, [octo(R0 + 2, 8, 10)], (20, 19, 16), cv2.LINE_AA); out = out * 0.4 + sh * 0.6
+      cv2.fillPoly(out, [octo(R0 + 3)], (36, 34, 28), cv2.LINE_AA)
+      for k in range(8):
+        a1, a2 = math.pi / 8 + k * math.pi / 4, math.pi / 8 + (k + 1) * math.pi / 4
+        mid = (a1 + a2) / 2; lit = 0.72 + 0.38 * math.cos(mid - math.radians(225))
+        tri = np.array([[X, Y], [X + R0 * math.cos(a1), Y + R0 * math.sin(a1)], [X + R0 * math.cos(a2), Y + R0 * math.sin(a2)]], np.int32)
+        cv2.fillPoly(out, [tri], tuple(float(c) for c in np.array([112, 108, 92]) * lit), cv2.LINE_AA)
+      cv2.polylines(out, [octo(R0)], True, (22, 21, 18), 2, cv2.LINE_AA)
 Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).save(args[1], quality=88, method=6)
 print('saved', args[1], WALL)
