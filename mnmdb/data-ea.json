@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T02:00:16.095Z",
+  "generatedAt": "2026-12-11T08:00:07.058Z",
   "source": "mnm-tools",
-  "ledgerFiles": 58,
-  "events": 10493,
+  "ledgerFiles": 57,
+  "events": 10123,
   "era": "early-access",
   "servers": [
     "estaire",
@@ -11,35 +11,26 @@
   "contributors": [
     {
       "character": "Boisterous",
-      "events": 10493
+      "events": 10123
     }
   ],
   "contributorCount": 1,
   "mobs": {
-    "a Muggrah scrapper": {
-      "kills": 2,
-      "drops": {},
-      "zones": {
-        "Sungreet Strand": 2
-      },
-      "coin": 111,
-      "corpses": 0
-    },
     "a green drake": {
-      "kills": 28,
+      "kills": 13,
       "drops": {
-        "Drake Claw": 6,
-        "Hardened Drake Scale": 3,
-        "Drake Fang": 5,
+        "Drake Claw": 2,
+        "Hardened Drake Scale": 2,
         "Drake Scale": 2,
         "Imperfect Jade": 1,
+        "Drake Fang": 2,
         "Pristine Drake Fang": 1
       },
       "zones": {
-        "Scarwood": 50
+        "Scarwood": 25
       },
-      "coin": 7109,
-      "corpses": 10
+      "coin": 2986,
+      "corpses": 5
     },
     "a Plagueborn drake": {
       "kills": 33,
@@ -1404,10 +1395,10 @@
     "a treant": {
       "kills": 0,
       "drops": {
-        "Wood": 19,
-        "Quality Heartwood Burl": 10,
+        "Wood": 20,
+        "Quality Heartwood Burl": 11,
         "Rusty Iron Spear": 1,
-        "Quality Bark Strip": 5,
+        "Quality Bark Strip": 6,
         "Rusty Iron Long Spear": 1,
         "Rusty Iron Trident": 1,
         "Fresh Squirrel Meat": 1,
@@ -1419,10 +1410,10 @@
       },
       "zones": {
         "Glinting Hollow": 48,
-        "Scarwood": 16
+        "Scarwood": 19
       },
       "coin": 0,
-      "corpses": 27
+      "corpses": 28
     },
     "a flourishing treant": {
       "kills": 0,
@@ -1820,27 +1811,33 @@
       "kills": 0,
       "drops": {
         "Torch": 1,
-        "Quality Deadwood Burl": 1,
-        "Quality Deadwood Strip": 1
+        "Quality Deadwood Burl": 7,
+        "Quality Deadwood Strip": 9,
+        "Rusty Steel Longsword": 1,
+        "Exquisite Deadwood Burl": 1,
+        "Exquisite Deadwood Strip": 1,
+        "Rusty Steel Tower Shield": 1,
+        "Brilliant Magic Fragment": 1,
+        "Rusty Iron Maul": 1
       },
       "zones": {
-        "Scarwood": 4
+        "Scarwood": 27
       },
       "coin": 0,
-      "corpses": 2
+      "corpses": 14
     },
     "a flickering fragment": {
       "kills": 0,
       "drops": {
-        "Ethereal Ectoplasm": 1,
-        "Gleaming Spectral Wisp": 1,
-        "Burnt-Out Lightstone": 1
+        "Ethereal Ectoplasm": 2,
+        "Gleaming Spectral Wisp": 2,
+        "Burnt-Out Lightstone": 2
       },
       "zones": {
-        "Scarwood": 3
+        "Scarwood": 7
       },
       "coin": 0,
-      "corpses": 1
+      "corpses": 2
     },
     "a water basilisk broodmother": {
       "kills": 0,
@@ -2270,8 +2267,8 @@
         {
           "mob": "a treant",
           "drops": 1,
-          "corpses": 27,
-          "rate": 0.037037037037037035
+          "corpses": 28,
+          "rate": 0.03571428571428571
         }
       ],
       "prices": [],
@@ -2556,9 +2553,8 @@
       "name": "Brilliant Crystallized Magic",
       "droppedBy": [],
       "prices": [],
-      "harvested": 4,
+      "harvested": 2,
       "zones": [
-        "Sungreet Strand",
         "Shallow Shoals"
       ]
     },
@@ -2567,6 +2563,12 @@
       "gameId": "d921691133bc36d7cbc4b3ef",
       "name": "Brilliant Magic Fragment",
       "droppedBy": [
+        {
+          "mob": "an arboreal spirit",
+          "drops": 1,
+          "corpses": 14,
+          "rate": 0.07142857142857142
+        },
         {
           "mob": "a slime covered scarab",
           "drops": 1,
@@ -2577,6 +2579,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Scarwood",
         "Sungreet Strand"
       ]
     },
@@ -2655,8 +2658,8 @@
       "droppedBy": [
         {
           "mob": "a flickering fragment",
-          "drops": 1,
-          "corpses": 1,
+          "drops": 2,
+          "corpses": 2,
           "rate": 1
         }
       ],
@@ -3132,7 +3135,7 @@
       "name": "Clouded Crystallized Magic",
       "droppedBy": [],
       "prices": [],
-      "harvested": 3,
+      "harvested": 2,
       "zones": [
         "Sungreet Strand"
       ]
@@ -3148,14 +3151,12 @@
           "count": 2
         }
       ],
-      "harvested": 519,
+      "harvested": 447,
       "zones": [
         "Shallow Shoals",
         "Scarwood",
-        "Sungreet Strand",
         "Vale of Zintar",
-        "Fallen Pass",
-        "Keeper's Bight"
+        "Fallen Pass"
       ]
     },
     {
@@ -3546,8 +3547,8 @@
         {
           "mob": "a treant",
           "drops": 1,
-          "corpses": 27,
-          "rate": 0.037037037037037035
+          "corpses": 28,
+          "rate": 0.03571428571428571
         },
         {
           "mob": "a Plagueborn watchman",
@@ -3745,21 +3746,25 @@
       "name": "Drake Claw",
       "droppedBy": [
         {
-          "mob": "a green drake",
-          "drops": 6,
-          "corpses": 10,
-          "rate": 0.6
-        },
-        {
           "mob": "a black drake",
           "drops": 4,
           "corpses": 7,
           "rate": 0.5714285714285714
+        },
+        {
+          "mob": "a green drake",
+          "drops": 2,
+          "corpses": 5,
+          "rate": 0.4
         }
       ],
       "prices": [
         {
           "copper": 50,
+          "count": 1
+        },
+        {
+          "copper": 55,
           "count": 1
         }
       ],
@@ -3775,9 +3780,9 @@
       "droppedBy": [
         {
           "mob": "a green drake",
-          "drops": 5,
-          "corpses": 10,
-          "rate": 0.5
+          "drops": 2,
+          "corpses": 5,
+          "rate": 0.4
         },
         {
           "mob": "a black drake",
@@ -3805,8 +3810,8 @@
         {
           "mob": "a green drake",
           "drops": 2,
-          "corpses": 10,
-          "rate": 0.2
+          "corpses": 5,
+          "rate": 0.4
         }
       ],
       "prices": [
@@ -3826,7 +3831,7 @@
       "name": "Duneleaf",
       "droppedBy": [],
       "prices": [],
-      "harvested": 116,
+      "harvested": 104,
       "zones": [
         "Sungreet Strand",
         "Vale of Zintar"
@@ -3991,11 +3996,10 @@
         }
       ],
       "prices": [],
-      "harvested": 6,
+      "harvested": 5,
       "zones": [
         "Shallow Shoals",
-        "Glass Flats",
-        "Sungreet Strand"
+        "Glass Flats"
       ]
     },
     {
@@ -4035,12 +4039,58 @@
       "droppedBy": [
         {
           "mob": "a flickering fragment",
-          "drops": 1,
-          "corpses": 1,
+          "drops": 2,
+          "corpses": 2,
           "rate": 1
         }
       ],
       "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Scarwood"
+      ]
+    },
+    {
+      "id": "exquisite_deadwood_burl",
+      "gameId": "24a1b9b99741197050b79f14",
+      "name": "Exquisite Deadwood Burl",
+      "droppedBy": [
+        {
+          "mob": "an arboreal spirit",
+          "drops": 1,
+          "corpses": 14,
+          "rate": 0.07142857142857142
+        }
+      ],
+      "prices": [
+        {
+          "copper": 627,
+          "count": 1
+        }
+      ],
+      "harvested": 0,
+      "zones": [
+        "Scarwood"
+      ]
+    },
+    {
+      "id": "exquisite_deadwood_strip",
+      "gameId": "4688ed9fb1c0e901c71d49a8",
+      "name": "Exquisite Deadwood Strip",
+      "droppedBy": [
+        {
+          "mob": "an arboreal spirit",
+          "drops": 1,
+          "corpses": 14,
+          "rate": 0.07142857142857142
+        }
+      ],
+      "prices": [
+        {
+          "copper": 337,
+          "count": 1
+        }
+      ],
       "harvested": 0,
       "zones": [
         "Scarwood"
@@ -4130,9 +4180,10 @@
       "name": "Fine Wood",
       "droppedBy": [],
       "prices": [],
-      "harvested": 85,
+      "harvested": 96,
       "zones": [
-        "Sungreet Strand"
+        "Sungreet Strand",
+        "Keeper's Bight"
       ]
     },
     {
@@ -4333,8 +4384,8 @@
         {
           "mob": "a treant",
           "drops": 1,
-          "corpses": 27,
-          "rate": 0.037037037037037035
+          "corpses": 28,
+          "rate": 0.03571428571428571
         }
       ],
       "prices": [],
@@ -4566,12 +4617,17 @@
       "droppedBy": [
         {
           "mob": "a flickering fragment",
-          "drops": 1,
-          "corpses": 1,
+          "drops": 2,
+          "corpses": 2,
           "rate": 1
         }
       ],
-      "prices": [],
+      "prices": [
+        {
+          "copper": 245,
+          "count": 1
+        }
+      ],
       "harvested": 0,
       "zones": [
         "Scarwood"
@@ -4621,8 +4677,8 @@
         {
           "mob": "a treant",
           "drops": 1,
-          "corpses": 27,
-          "rate": 0.037037037037037035
+          "corpses": 28,
+          "rate": 0.03571428571428571
         },
         {
           "mob": "a snarling wolf",
@@ -4747,9 +4803,9 @@
         },
         {
           "mob": "a green drake",
-          "drops": 3,
-          "corpses": 10,
-          "rate": 0.3
+          "drops": 2,
+          "corpses": 5,
+          "rate": 0.4
         }
       ],
       "prices": [
@@ -4988,8 +5044,8 @@
         {
           "mob": "a green drake",
           "drops": 1,
-          "corpses": 10,
-          "rate": 0.1
+          "corpses": 5,
+          "rate": 0.2
         },
         {
           "mob": "a Plagueborn worshipper",
@@ -5477,10 +5533,10 @@
       "name": "Ironroot",
       "droppedBy": [],
       "prices": [],
-      "harvested": 33,
+      "harvested": 14,
       "zones": [
-        "Sungreet Strand",
-        "Fallen Pass"
+        "Fallen Pass",
+        "Sungreet Strand"
       ]
     },
     {
@@ -6018,7 +6074,7 @@
       "name": "Limestone",
       "droppedBy": [],
       "prices": [],
-      "harvested": 354,
+      "harvested": 139,
       "zones": [
         "Sungreet Strand",
         "Scarwood",
@@ -6132,7 +6188,7 @@
       "name": "Lionleaf",
       "droppedBy": [],
       "prices": [],
-      "harvested": 3,
+      "harvested": 1,
       "zones": [
         "Sungreet Strand"
       ]
@@ -6172,9 +6228,8 @@
       "name": "Magic Frond",
       "droppedBy": [],
       "prices": [],
-      "harvested": 2,
+      "harvested": 1,
       "zones": [
-        "Keeper's Bight",
         "Sungreet Strand"
       ]
     },
@@ -6258,11 +6313,11 @@
       "name": "Moonveil",
       "droppedBy": [],
       "prices": [],
-      "harvested": 17,
+      "harvested": 13,
       "zones": [
         "Scarwood",
-        "Keeper's Bight",
-        "Evershade Weald"
+        "Evershade Weald",
+        "Keeper's Bight"
       ]
     },
     {
@@ -6349,7 +6404,7 @@
       "name": "Nomad's Grace",
       "droppedBy": [],
       "prices": [],
-      "harvested": 23,
+      "harvested": 6,
       "zones": [
         "Sungreet Strand",
         "Vale of Zintar"
@@ -6823,10 +6878,9 @@
       "name": "Platinum Ore",
       "droppedBy": [],
       "prices": [],
-      "harvested": 114,
+      "harvested": 90,
       "zones": [
         "Shallow Shoals",
-        "Sungreet Strand",
         "Scarwood",
         "Fallen Pass",
         "Vale of Zintar"
@@ -7029,8 +7083,8 @@
         {
           "mob": "a green drake",
           "drops": 1,
-          "corpses": 10,
-          "rate": 0.1
+          "corpses": 5,
+          "rate": 0.2
         }
       ],
       "prices": [
@@ -7051,14 +7105,18 @@
       "droppedBy": [
         {
           "mob": "a treant",
-          "drops": 5,
-          "corpses": 27,
-          "rate": 0.18518518518518517
+          "drops": 6,
+          "corpses": 28,
+          "rate": 0.21428571428571427
         }
       ],
       "prices": [
         {
           "copper": 264,
+          "count": 1
+        },
+        {
+          "copper": 286,
           "count": 1
         }
       ],
@@ -7075,12 +7133,17 @@
       "droppedBy": [
         {
           "mob": "an arboreal spirit",
-          "drops": 1,
-          "corpses": 2,
+          "drops": 7,
+          "corpses": 14,
           "rate": 0.5
         }
       ],
-      "prices": [],
+      "prices": [
+        {
+          "copper": 601,
+          "count": 1
+        }
+      ],
       "harvested": 0,
       "zones": [
         "Scarwood"
@@ -7093,12 +7156,17 @@
       "droppedBy": [
         {
           "mob": "an arboreal spirit",
-          "drops": 1,
-          "corpses": 2,
-          "rate": 0.5
+          "drops": 9,
+          "corpses": 14,
+          "rate": 0.6428571428571429
         }
       ],
-      "prices": [],
+      "prices": [
+        {
+          "copper": 323,
+          "count": 1
+        }
+      ],
       "harvested": 0,
       "zones": [
         "Scarwood"
@@ -7117,14 +7185,18 @@
         },
         {
           "mob": "a treant",
-          "drops": 10,
-          "corpses": 27,
-          "rate": 0.37037037037037035
+          "drops": 11,
+          "corpses": 28,
+          "rate": 0.39285714285714285
         }
       ],
       "prices": [
         {
           "copper": 490,
+          "count": 1
+        },
+        {
+          "copper": 532,
           "count": 1
         }
       ],
@@ -7588,8 +7660,13 @@
       "gameId": null,
       "name": "Resin",
       "droppedBy": [],
-      "prices": [],
-      "harvested": 214,
+      "prices": [
+        {
+          "copper": 1,
+          "count": 2
+        }
+      ],
+      "harvested": 228,
       "zones": [
         "Sungreet Strand",
         "Keeper's Bight",
@@ -7607,13 +7684,11 @@
           "count": 2
         }
       ],
-      "harvested": 118,
+      "harvested": 97,
       "zones": [
         "Shallow Shoals",
-        "Sungreet Strand",
         "Scarwood",
         "Vale of Zintar",
-        "Keeper's Bight",
         "Fallen Pass"
       ]
     },
@@ -8304,13 +8379,13 @@
           "rate": 0.09090909090909091
         },
         {
-          "mob": "a treant",
+          "mob": "a seasoned marauder",
           "drops": 1,
-          "corpses": 27,
-          "rate": 0.037037037037037035
+          "corpses": 28,
+          "rate": 0.03571428571428571
         },
         {
-          "mob": "a seasoned marauder",
+          "mob": "a treant",
           "drops": 1,
           "corpses": 28,
           "rate": 0.03571428571428571
@@ -8490,6 +8565,12 @@
           "rate": 0.08333333333333333
         },
         {
+          "mob": "an arboreal spirit",
+          "drops": 1,
+          "corpses": 14,
+          "rate": 0.07142857142857142
+        },
+        {
           "mob": "a pale guard",
           "drops": 1,
           "corpses": 28,
@@ -8502,10 +8583,16 @@
           "rate": 0.034482758620689655
         }
       ],
-      "prices": [],
+      "prices": [
+        {
+          "copper": 970,
+          "count": 1
+        }
+      ],
       "harvested": 0,
       "zones": [
         "Grain Cellar",
+        "Scarwood",
         "Fallen Pass",
         "Night Harbor"
       ]
@@ -9172,8 +9259,8 @@
         {
           "mob": "a treant",
           "drops": 1,
-          "corpses": 27,
-          "rate": 0.037037037037037035
+          "corpses": 28,
+          "rate": 0.03571428571428571
         }
       ],
       "prices": [
@@ -9240,8 +9327,8 @@
         {
           "mob": "a treant",
           "drops": 1,
-          "corpses": 27,
-          "rate": 0.037037037037037035
+          "corpses": 28,
+          "rate": 0.03571428571428571
         },
         {
           "mob": "a Plagueborn citizen",
@@ -9682,15 +9769,27 @@
       "name": "Rusty Steel Longsword",
       "droppedBy": [
         {
+          "mob": "an arboreal spirit",
+          "drops": 1,
+          "corpses": 14,
+          "rate": 0.07142857142857142
+        },
+        {
           "mob": "a slime covered skeleton",
           "drops": 1,
           "corpses": 83,
           "rate": 0.012048192771084338
         }
       ],
-      "prices": [],
+      "prices": [
+        {
+          "copper": 276,
+          "count": 1
+        }
+      ],
       "harvested": 0,
       "zones": [
+        "Scarwood",
         "Sungreet Strand"
       ]
     },
@@ -10042,15 +10141,27 @@
       "name": "Rusty Steel Tower Shield",
       "droppedBy": [
         {
+          "mob": "an arboreal spirit",
+          "drops": 1,
+          "corpses": 14,
+          "rate": 0.07142857142857142
+        },
+        {
           "mob": "a cult initiate",
           "drops": 1,
           "corpses": 75,
           "rate": 0.013333333333333334
         }
       ],
-      "prices": [],
+      "prices": [
+        {
+          "copper": 166,
+          "count": 1
+        }
+      ],
       "harvested": 0,
       "zones": [
+        "Scarwood",
         "Glass Flats"
       ]
     },
@@ -10298,13 +10409,17 @@
         {
           "mob": "a treant",
           "drops": 1,
-          "corpses": 27,
-          "rate": 0.037037037037037035
+          "corpses": 28,
+          "rate": 0.03571428571428571
         }
       ],
       "prices": [
         {
           "copper": 251,
+          "count": 1
+        },
+        {
+          "copper": 273,
           "count": 1
         }
       ],
@@ -10497,8 +10612,8 @@
         {
           "mob": "a treant",
           "drops": 1,
-          "corpses": 27,
-          "rate": 0.037037037037037035
+          "corpses": 28,
+          "rate": 0.03571428571428571
         },
         {
           "mob": "a Grimtide moondrowner",
@@ -11777,12 +11892,6 @@
       "name": "Torch",
       "droppedBy": [
         {
-          "mob": "an arboreal spirit",
-          "drops": 1,
-          "corpses": 2,
-          "rate": 0.5
-        },
-        {
           "mob": "a Benu Dhai sister",
           "drops": 1,
           "corpses": 10,
@@ -11793,6 +11902,12 @@
           "drops": 1,
           "corpses": 12,
           "rate": 0.08333333333333333
+        },
+        {
+          "mob": "an arboreal spirit",
+          "drops": 1,
+          "corpses": 14,
+          "rate": 0.07142857142857142
         },
         {
           "mob": "a flourishing treant",
@@ -12058,7 +12173,7 @@
       "name": "Whispering Sage",
       "droppedBy": [],
       "prices": [],
-      "harvested": 39,
+      "harvested": 27,
       "zones": [
         "Sungreet Strand",
         "Keeper's Bight"
@@ -12141,9 +12256,9 @@
         },
         {
           "mob": "a treant",
-          "drops": 19,
-          "corpses": 27,
-          "rate": 0.7037037037037037
+          "drops": 20,
+          "corpses": 28,
+          "rate": 0.7142857142857143
         },
         {
           "mob": "a flourishing treant",
@@ -12153,13 +12268,13 @@
         }
       ],
       "prices": [],
-      "harvested": 81,
+      "harvested": 80,
       "zones": [
-        "Glinting Hollow",
         "Keeper's Bight",
-        "Sungreet Strand",
+        "Glinting Hollow",
         "Night Harbor",
-        "Scarwood"
+        "Scarwood",
+        "Sungreet Strand"
       ]
     },
     {
@@ -12475,37 +12590,29 @@
     }
   ],
   "harvest": {
-    "Wood": 81,
-    "Resin": 214,
-    "Whispering Sage": 39,
-    "Limestone": 354,
-    "Coal": 519,
-    "Rigid Stone": 118,
-    "Emerald": 6,
-    "Brilliant Crystallized Magic": 4,
-    "Platinum Ore": 114,
-    "Duneleaf": 116,
-    "Nomad's Grace": 23,
-    "Ironroot": 33,
-    "Clouded Crystallized Magic": 3,
-    "Lionleaf": 3,
-    "Moonveil": 17,
-    "Magic Frond": 2,
+    "Coal": 447,
     "Jade": 5,
     "Iron Ore": 123,
     "Weighty Stone": 39,
     "Stranglevine": 29,
+    "Ironroot": 14,
     "Gold Ore": 52,
     "Imperfect Peridot": 3,
     "Imperfect Cat's Eye Agate": 3,
     "Imperfect Sapphire": 1,
     "Shining Crystallized Magic": 2,
+    "Moonveil": 13,
+    "Limestone": 139,
     "Imperfect Jade": 3,
+    "Nomad's Grace": 6,
     "Cat's Eye Agate": 6,
+    "Rigid Stone": 97,
+    "Platinum Ore": 90,
     "Sapphire": 5,
     "Peridot": 6,
     "Tin Ore": 29,
     "Flawed Sapphire": 1,
+    "Emerald": 5,
     "Ruby": 4,
     "Imperfect Ruby": 2,
     "Diamond": 6,
@@ -12516,153 +12623,128 @@
     "Flawed Emerald": 1,
     "Brittle Stone": 2,
     "Chipped Peridot": 1,
+    "Whispering Sage": 27,
     "Chipped Sapphire": 1,
+    "Wood": 80,
+    "Resin": 228,
     "Whisperpine Wood": 3,
+    "Duneleaf": 104,
     "Imperfect Emerald": 1,
     "Imperfect Diamond": 1,
     "Silver Ore": 6,
     "Ghost Poppy": 37,
-    "Fine Wood": 85,
+    "Lionleaf": 1,
+    "Fine Wood": 96,
     "Arcane Frond": 5,
+    "Magic Frond": 1,
     "Ironbark Wood": 16,
     "Stygian Moss": 95,
-    "Shadeshroom": 68
+    "Clouded Crystallized Magic": 2,
+    "Shadeshroom": 68,
+    "Brilliant Crystallized Magic": 2
   },
   "harvestNodes": [
     {
       "name": "Coal",
-      "pulls": 633,
+      "pulls": 537,
       "yields": [
         {
           "res": "Coal",
-          "count": 519,
-          "rate": 0.8199052132701422
+          "count": 447,
+          "rate": 0.8324022346368715
         },
         {
           "res": "Rigid Stone",
-          "count": 118,
-          "rate": 0.18641390205371247
+          "count": 97,
+          "rate": 0.18063314711359404
         },
         {
           "res": "Platinum Ore",
-          "count": 114,
-          "rate": 0.18009478672985782
-        },
-        {
-          "res": "Emerald",
-          "count": 6,
-          "rate": 0.009478672985781991
+          "count": 90,
+          "rate": 0.16759776536312848
         },
         {
           "res": "Cat's Eye Agate",
           "count": 6,
-          "rate": 0.009478672985781991
+          "rate": 0.0111731843575419
         },
         {
           "res": "Peridot",
           "count": 6,
-          "rate": 0.009478672985781991
+          "rate": 0.0111731843575419
         },
         {
           "res": "Diamond",
           "count": 6,
-          "rate": 0.009478672985781991
+          "rate": 0.0111731843575419
         },
         {
           "res": "Jade",
           "count": 5,
-          "rate": 0.007898894154818325
+          "rate": 0.00931098696461825
         },
         {
           "res": "Sapphire",
           "count": 5,
-          "rate": 0.007898894154818325
+          "rate": 0.00931098696461825
         },
         {
-          "res": "Brilliant Crystallized Magic",
-          "count": 4,
-          "rate": 0.00631911532385466
+          "res": "Emerald",
+          "count": 5,
+          "rate": 0.00931098696461825
         },
         {
           "res": "Ruby",
           "count": 4,
-          "rate": 0.00631911532385466
+          "rate": 0.0074487895716946
+        },
+        {
+          "res": "Brilliant Crystallized Magic",
+          "count": 2,
+          "rate": 0.0037243947858473
         }
       ],
       "zones": [
         "Shallow Shoals",
         "Scarwood",
-        "Sungreet Strand",
         "Vale of Zintar",
-        "Fallen Pass",
-        "Keeper's Bight"
+        "Fallen Pass"
       ]
     },
     {
       "name": "Resin & Fine Wood",
-      "pulls": 181,
+      "pulls": 191,
       "yields": [
         {
           "res": "Resin",
-          "count": 156,
-          "rate": 0.861878453038674
+          "count": 165,
+          "rate": 0.8638743455497382
         },
         {
           "res": "Fine Wood",
-          "count": 84,
-          "rate": 0.46408839779005523
+          "count": 95,
+          "rate": 0.4973821989528796
         },
         {
           "res": "Wood",
-          "count": 81,
-          "rate": 0.44751381215469616
+          "count": 80,
+          "rate": 0.418848167539267
         },
         {
           "res": "Ironbark Wood",
           "count": 13,
-          "rate": 0.0718232044198895
+          "rate": 0.06806282722513089
         },
         {
           "res": "Whisperpine Wood",
           "count": 3,
-          "rate": 0.016574585635359115
+          "rate": 0.015706806282722512
         }
       ],
       "zones": [
         "Sungreet Strand",
         "Keeper's Bight",
         "Night Harbor"
-      ]
-    },
-    {
-      "name": "Limestone",
-      "pulls": 180,
-      "yields": [
-        {
-          "res": "Limestone",
-          "count": 180,
-          "rate": 1
-        },
-        {
-          "res": "Clouded Crystallized Magic",
-          "count": 3,
-          "rate": 0.016666666666666666
-        },
-        {
-          "res": "Tin Ore",
-          "count": 2,
-          "rate": 0.011111111111111112
-        },
-        {
-          "res": "Silver Ore",
-          "count": 1,
-          "rate": 0.005555555555555556
-        }
-      ],
-      "zones": [
-        "Sungreet Strand",
-        "Scarwood",
-        "Fallen Pass"
       ]
     },
     {
@@ -12723,18 +12805,49 @@
       ]
     },
     {
+      "name": "Limestone",
+      "pulls": 74,
+      "yields": [
+        {
+          "res": "Limestone",
+          "count": 74,
+          "rate": 1
+        },
+        {
+          "res": "Tin Ore",
+          "count": 2,
+          "rate": 0.02702702702702703
+        },
+        {
+          "res": "Clouded Crystallized Magic",
+          "count": 2,
+          "rate": 0.02702702702702703
+        },
+        {
+          "res": "Silver Ore",
+          "count": 1,
+          "rate": 0.013513513513513514
+        }
+      ],
+      "zones": [
+        "Sungreet Strand",
+        "Scarwood",
+        "Fallen Pass"
+      ]
+    },
+    {
       "name": "Duneleaf",
-      "pulls": 71,
+      "pulls": 64,
       "yields": [
         {
           "res": "Duneleaf",
-          "count": 71,
+          "count": 64,
           "rate": 1
         },
         {
           "res": "Arcane Frond",
           "count": 2,
-          "rate": 0.028169014084507043
+          "rate": 0.03125
         }
       ],
       "zones": [
@@ -12857,41 +12970,6 @@
       ]
     },
     {
-      "name": "Whispering Sage",
-      "pulls": 26,
-      "yields": [
-        {
-          "res": "Whispering Sage",
-          "count": 26,
-          "rate": 1
-        },
-        {
-          "res": "Magic Frond",
-          "count": 2,
-          "rate": 0.07692307692307693
-        }
-      ],
-      "zones": [
-        "Sungreet Strand",
-        "Keeper's Bight"
-      ]
-    },
-    {
-      "name": "Ironroot",
-      "pulls": 23,
-      "yields": [
-        {
-          "res": "Ironroot",
-          "count": 23,
-          "rate": 1
-        }
-      ],
-      "zones": [
-        "Sungreet Strand",
-        "Fallen Pass"
-      ]
-    },
-    {
       "name": "Ghost Poppy",
       "pulls": 20,
       "yields": [
@@ -12903,6 +12981,26 @@
       ],
       "zones": [
         "Sungreet Strand"
+      ]
+    },
+    {
+      "name": "Whispering Sage",
+      "pulls": 19,
+      "yields": [
+        {
+          "res": "Whispering Sage",
+          "count": 19,
+          "rate": 1
+        },
+        {
+          "res": "Magic Frond",
+          "count": 1,
+          "rate": 0.05263157894736842
+        }
+      ],
+      "zones": [
+        "Sungreet Strand",
+        "Keeper's Bight"
       ]
     },
     {
@@ -12922,21 +13020,6 @@
       ],
       "zones": [
         "Fallen Pass"
-      ]
-    },
-    {
-      "name": "Nomad's Grace",
-      "pulls": 14,
-      "yields": [
-        {
-          "res": "Nomad's Grace",
-          "count": 14,
-          "rate": 1
-        }
-      ],
-      "zones": [
-        "Sungreet Strand",
-        "Vale of Zintar"
       ]
     },
     {
@@ -12976,6 +13059,36 @@
       ]
     },
     {
+      "name": "Ironroot",
+      "pulls": 10,
+      "yields": [
+        {
+          "res": "Ironroot",
+          "count": 10,
+          "rate": 1
+        }
+      ],
+      "zones": [
+        "Fallen Pass",
+        "Sungreet Strand"
+      ]
+    },
+    {
+      "name": "Nomad's Grace",
+      "pulls": 5,
+      "yields": [
+        {
+          "res": "Nomad's Grace",
+          "count": 5,
+          "rate": 1
+        }
+      ],
+      "zones": [
+        "Sungreet Strand",
+        "Vale of Zintar"
+      ]
+    },
+    {
       "name": "Silver Ore & Jagged Stone",
       "pulls": 5,
       "yields": [
@@ -12995,20 +13108,6 @@
       ]
     },
     {
-      "name": "Herbs - Keeper's Bight",
-      "pulls": 4,
-      "yields": [
-        {
-          "res": "Moonveil",
-          "count": 4,
-          "rate": 1
-        }
-      ],
-      "zones": [
-        "Keeper's Bight"
-      ]
-    },
-    {
       "name": "Herbs - Scarwood",
       "pulls": 4,
       "yields": [
@@ -13020,20 +13119,6 @@
       ],
       "zones": [
         "Scarwood"
-      ]
-    },
-    {
-      "name": "Lionleaf",
-      "pulls": 3,
-      "yields": [
-        {
-          "res": "Lionleaf",
-          "count": 3,
-          "rate": 1
-        }
-      ],
-      "zones": [
-        "Sungreet Strand"
       ]
     },
     {
