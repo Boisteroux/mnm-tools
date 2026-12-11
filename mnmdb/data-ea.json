@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T20:00:16.323Z",
+  "generatedAt": "2026-12-11T02:00:16.095Z",
   "source": "mnm-tools",
-  "ledgerFiles": 59,
-  "events": 10506,
+  "ledgerFiles": 58,
+  "events": 10493,
   "era": "early-access",
   "servers": [
     "estaire",
@@ -11,22 +11,19 @@
   "contributors": [
     {
       "character": "Boisterous",
-      "events": 10506
+      "events": 10493
     }
   ],
   "contributorCount": 1,
   "mobs": {
     "a Muggrah scrapper": {
-      "kills": 5,
-      "drops": {
-        "Bronze Scraps": 1,
-        "Simple Medallion": 1
-      },
+      "kills": 2,
+      "drops": {},
       "zones": {
-        "Sungreet Strand": 7
+        "Sungreet Strand": 2
       },
-      "coin": 284,
-      "corpses": 1
+      "coin": 111,
+      "corpses": 0
     },
     "a green drake": {
       "kills": 28,
@@ -1822,10 +1819,25 @@
     "an arboreal spirit": {
       "kills": 0,
       "drops": {
-        "Torch": 1
+        "Torch": 1,
+        "Quality Deadwood Burl": 1,
+        "Quality Deadwood Strip": 1
       },
       "zones": {
-        "Scarwood": 1
+        "Scarwood": 4
+      },
+      "coin": 0,
+      "corpses": 2
+    },
+    "a flickering fragment": {
+      "kills": 0,
+      "drops": {
+        "Ethereal Ectoplasm": 1,
+        "Gleaming Spectral Wisp": 1,
+        "Burnt-Out Lightstone": 1
+      },
+      "zones": {
+        "Scarwood": 3
       },
       "coin": 0,
       "corpses": 1
@@ -2637,12 +2649,12 @@
       "zones": []
     },
     {
-      "id": "bronze_scraps",
-      "gameId": "4bd63c9adfb5348a4e0832e7",
-      "name": "Bronze Scraps",
+      "id": "burnt_out_lightstone",
+      "gameId": "28c715c835b75996465b09b6",
+      "name": "Burnt-Out Lightstone",
       "droppedBy": [
         {
-          "mob": "a Muggrah scrapper",
+          "mob": "a flickering fragment",
           "drops": 1,
           "corpses": 1,
           "rate": 1
@@ -2651,7 +2663,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand"
+        "Scarwood"
       ]
     },
     {
@@ -4017,6 +4029,24 @@
       ]
     },
     {
+      "id": "ethereal_ectoplasm",
+      "gameId": "63805c79ce39e21acd9a9dbe",
+      "name": "Ethereal Ectoplasm",
+      "droppedBy": [
+        {
+          "mob": "a flickering fragment",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Scarwood"
+      ]
+    },
+    {
       "id": "filigreed_medallion",
       "gameId": "ca00985eef202eb19ac404fb",
       "name": "Filigreed Medallion",
@@ -4527,6 +4557,24 @@
       "harvested": 0,
       "zones": [
         "Caves of Irem"
+      ]
+    },
+    {
+      "id": "gleaming_spectral_wisp",
+      "gameId": "7eaf2bbd81e65dc263047d82",
+      "name": "Gleaming Spectral Wisp",
+      "droppedBy": [
+        {
+          "mob": "a flickering fragment",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Scarwood"
       ]
     },
     {
@@ -7017,6 +7065,42 @@
       "harvested": 0,
       "zones": [
         "Glinting Hollow",
+        "Scarwood"
+      ]
+    },
+    {
+      "id": "quality_deadwood_burl",
+      "gameId": "2f8111818df71a36e76a64f7",
+      "name": "Quality Deadwood Burl",
+      "droppedBy": [
+        {
+          "mob": "an arboreal spirit",
+          "drops": 1,
+          "corpses": 2,
+          "rate": 0.5
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Scarwood"
+      ]
+    },
+    {
+      "id": "quality_deadwood_strip",
+      "gameId": "5b4db8557922669b805c0bd5",
+      "name": "Quality Deadwood Strip",
+      "droppedBy": [
+        {
+          "mob": "an arboreal spirit",
+          "drops": 1,
+          "corpses": 2,
+          "rate": 0.5
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
         "Scarwood"
       ]
     },
@@ -10164,12 +10248,6 @@
       "name": "Simple Medallion",
       "droppedBy": [
         {
-          "mob": "a Muggrah scrapper",
-          "drops": 1,
-          "corpses": 1,
-          "rate": 1
-        },
-        {
           "mob": "a hierophant",
           "drops": 1,
           "corpses": 1,
@@ -10179,7 +10257,6 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Sungreet Strand",
         "Night Harbor"
       ]
     },
@@ -11702,8 +11779,8 @@
         {
           "mob": "an arboreal spirit",
           "drops": 1,
-          "corpses": 1,
-          "rate": 1
+          "corpses": 2,
+          "rate": 0.5
         },
         {
           "mob": "a Benu Dhai sister",
