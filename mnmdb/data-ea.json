@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T14:00:06.776Z",
+  "generatedAt": "2026-12-11T20:00:06.047Z",
   "source": "mnm-tools",
   "ledgerFiles": 58,
-  "events": 10124,
+  "events": 10131,
   "era": "early-access",
   "servers": [
     "estaire",
@@ -11,7 +11,7 @@
   "contributors": [
     {
       "character": "Boisterous",
-      "events": 10124
+      "events": 10131
     }
   ],
   "contributorCount": 1,
@@ -1811,20 +1811,22 @@
       "kills": 0,
       "drops": {
         "Torch": 1,
-        "Quality Deadwood Burl": 7,
-        "Quality Deadwood Strip": 9,
+        "Quality Deadwood Burl": 8,
+        "Quality Deadwood Strip": 12,
         "Rusty Steel Longsword": 1,
         "Exquisite Deadwood Burl": 1,
-        "Exquisite Deadwood Strip": 1,
+        "Exquisite Deadwood Strip": 2,
         "Rusty Steel Tower Shield": 1,
         "Brilliant Magic Fragment": 1,
-        "Rusty Iron Maul": 1
+        "Rusty Iron Maul": 1,
+        "Rusty Iron Longsword": 1,
+        "Rusty Steel Dagger": 1
       },
       "zones": {
-        "Scarwood": 27
+        "Scarwood": 34
       },
       "coin": 0,
-      "corpses": 14
+      "corpses": 17
     },
     "a flickering fragment": {
       "kills": 0,
@@ -2566,8 +2568,8 @@
         {
           "mob": "an arboreal spirit",
           "drops": 1,
-          "corpses": 14,
-          "rate": 0.07142857142857142
+          "corpses": 17,
+          "rate": 0.058823529411764705
         },
         {
           "mob": "a slime covered scarab",
@@ -4058,8 +4060,8 @@
         {
           "mob": "an arboreal spirit",
           "drops": 1,
-          "corpses": 14,
-          "rate": 0.07142857142857142
+          "corpses": 17,
+          "rate": 0.058823529411764705
         }
       ],
       "prices": [
@@ -4080,9 +4082,9 @@
       "droppedBy": [
         {
           "mob": "an arboreal spirit",
-          "drops": 1,
-          "corpses": 14,
-          "rate": 0.07142857142857142
+          "drops": 2,
+          "corpses": 17,
+          "rate": 0.11764705882352941
         }
       ],
       "prices": [
@@ -7133,9 +7135,9 @@
       "droppedBy": [
         {
           "mob": "an arboreal spirit",
-          "drops": 7,
-          "corpses": 14,
-          "rate": 0.5
+          "drops": 8,
+          "corpses": 17,
+          "rate": 0.47058823529411764
         }
       ],
       "prices": [
@@ -7156,9 +7158,9 @@
       "droppedBy": [
         {
           "mob": "an arboreal spirit",
-          "drops": 9,
-          "corpses": 14,
-          "rate": 0.6428571428571429
+          "drops": 12,
+          "corpses": 17,
+          "rate": 0.7058823529411765
         }
       ],
       "prices": [
@@ -8438,6 +8440,12 @@
           "rate": 0.2
         },
         {
+          "mob": "an arboreal spirit",
+          "drops": 1,
+          "corpses": 17,
+          "rate": 0.058823529411764705
+        },
+        {
           "mob": "a pale guard",
           "drops": 1,
           "corpses": 28,
@@ -8467,6 +8475,7 @@
       "zones": [
         "Glass Flats",
         "Fallen Pass",
+        "Scarwood",
         "Keeper's Bight",
         "Night Harbor"
       ]
@@ -8567,8 +8576,8 @@
         {
           "mob": "an arboreal spirit",
           "drops": 1,
-          "corpses": 14,
-          "rate": 0.07142857142857142
+          "corpses": 17,
+          "rate": 0.058823529411764705
         },
         {
           "mob": "a pale guard",
@@ -9655,6 +9664,24 @@
       ]
     },
     {
+      "id": "rusty_steel_dagger",
+      "gameId": "c7488c12aa47fe2a54902a8b",
+      "name": "Rusty Steel Dagger",
+      "droppedBy": [
+        {
+          "mob": "an arboreal spirit",
+          "drops": 1,
+          "corpses": 17,
+          "rate": 0.058823529411764705
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Scarwood"
+      ]
+    },
+    {
       "id": "rusty_steel_great_scythe",
       "gameId": "ae8cfcb77f4f11cf483d8d96",
       "name": "Rusty Steel Great Scythe",
@@ -9771,8 +9798,8 @@
         {
           "mob": "an arboreal spirit",
           "drops": 1,
-          "corpses": 14,
-          "rate": 0.07142857142857142
+          "corpses": 17,
+          "rate": 0.058823529411764705
         },
         {
           "mob": "a slime covered skeleton",
@@ -10143,8 +10170,8 @@
         {
           "mob": "an arboreal spirit",
           "drops": 1,
-          "corpses": 14,
-          "rate": 0.07142857142857142
+          "corpses": 17,
+          "rate": 0.058823529411764705
         },
         {
           "mob": "a cult initiate",
@@ -11906,8 +11933,8 @@
         {
           "mob": "an arboreal spirit",
           "drops": 1,
-          "corpses": 14,
-          "rate": 0.07142857142857142
+          "corpses": 17,
+          "rate": 0.058823529411764705
         },
         {
           "mob": "a flourishing treant",
