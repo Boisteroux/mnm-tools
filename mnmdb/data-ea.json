@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T02:00:15.996Z",
+  "generatedAt": "2026-12-19T08:00:16.242Z",
   "source": "mnm-tools",
-  "ledgerFiles": 47,
-  "events": 8311,
+  "ledgerFiles": 49,
+  "events": 8464,
   "era": "early-access",
   "servers": [
     "estaire",
@@ -11,30 +11,31 @@
   "contributors": [
     {
       "character": "Boisterous",
-      "events": 8311
+      "events": 8464
     }
   ],
   "contributorCount": 1,
   "mobs": {
     "a glutted ghoul": {
-      "kills": 9,
+      "kills": 11,
       "drops": {
         "Rusty Iron Spear": 2,
-        "Cotton Scraps": 2,
+        "Cotton Scraps": 3,
         "Leather Scraps": 2,
-        "Lacquered Medallion": 3,
-        "Rusty Iron Mace": 1
+        "Lacquered Medallion": 4,
+        "Rusty Iron Mace": 1,
+        "Iron Scraps": 1
       },
       "zones": {
-        "Caves of Irem": 20
+        "Caves of Irem": 26
       },
-      "coin": 1282,
-      "corpses": 6
+      "coin": 1464,
+      "corpses": 9
     },
     "a starved ghoul": {
       "kills": 20,
       "drops": {
-        "Cotton Scraps": 6,
+        "Cotton Scraps": 7,
         "Lacquered Medallion": 4,
         "Iron Scraps": 2,
         "Leather Scraps": 2,
@@ -43,26 +44,26 @@
         "Rusty Iron Plate Cloak": 1
       },
       "zones": {
-        "Caves of Irem": 39
+        "Caves of Irem": 40
       },
       "coin": 2698,
-      "corpses": 9
+      "corpses": 10
     },
     "a famished ghoul": {
       "kills": 8,
       "drops": {
-        "Rusty Iron Plate Helm": 1,
+        "Rusty Iron Plate Helm": 2,
         "Lacquered Medallion": 4,
         "Worn Ironbark Great Staff": 1,
-        "Cotton Scraps": 2,
+        "Cotton Scraps": 3,
         "Rusty Iron Chain Gloves": 1,
         "Rusty Iron Chain Shoulderguards": 1
       },
       "zones": {
-        "Caves of Irem": 18
+        "Caves of Irem": 20
       },
       "coin": 1071,
-      "corpses": 6
+      "corpses": 8
     },
     "a pale cavern caiman": {
       "kills": 0,
@@ -1522,6 +1523,101 @@
       "coin": 0,
       "corpses": 2
     },
+    "a wandering deep giant": {
+      "kills": 2,
+      "drops": {
+        "Lacquered Medallion": 1
+      },
+      "zones": {
+        "Caves of Irem": 4
+      },
+      "coin": 142,
+      "corpses": 1
+    },
+    "an enthralled giant": {
+      "kills": 1,
+      "drops": {
+        "Padded Leather Scraps": 1,
+        "Raw Giant Meat": 1,
+        "Linen Scraps": 1
+      },
+      "zones": {
+        "Caves of Irem": 6
+      },
+      "coin": 154,
+      "corpses": 3
+    },
+    "a ravenous ghoul": {
+      "kills": 0,
+      "drops": {
+        "Tattered Hide Gloves": 1,
+        "Polished Medallion": 2,
+        "Bronze Scraps": 1,
+        "Corroded Bronze Plate Greaves": 1,
+        "Cotton Scraps": 1
+      },
+      "zones": {
+        "Caves of Irem": 9
+      },
+      "coin": 0,
+      "corpses": 5
+    },
+    "a gorged ghoul": {
+      "kills": 0,
+      "drops": {
+        "Polished Medallion": 1
+      },
+      "zones": {
+        "Caves of Irem": 2
+      },
+      "coin": 0,
+      "corpses": 1
+    },
+    "a sun-bleached skeleton": {
+      "kills": 0,
+      "drops": {
+        "Bone Chips": 1,
+        "Hide Scraps": 1,
+        "Polished Medallion": 1
+      },
+      "zones": {
+        "Caves of Irem": 10
+      },
+      "coin": 0,
+      "corpses": 1
+    },
+    "a burnt acolyte": {
+      "kills": 3,
+      "drops": {
+        "Cotton Scraps": 2,
+        "Bone Chips": 4,
+        "Leather Scraps": 2,
+        "Embossed Medallion": 3,
+        "Iron Scraps": 2,
+        "Rusty Iron Plate Cloak": 1
+      },
+      "zones": {
+        "Caves of Irem": 20
+      },
+      "coin": 625,
+      "corpses": 7
+    },
+    "a robed mourner": {
+      "kills": 2,
+      "drops": {
+        "Cotton Scraps": 2,
+        "Embossed Medallion": 4,
+        "Spirit World Ch. 11": 1,
+        "Leather Scraps": 1,
+        "Bell Pepper": 1,
+        "Raw Human Meat": 1
+      },
+      "zones": {
+        "Caves of Irem": 13
+      },
+      "coin": 368,
+      "corpses": 7
+    },
     "Kallen Oison": {
       "kills": 2,
       "drops": {
@@ -1696,26 +1792,28 @@
         "Iron Scraps": 1,
         "Leather Scraps": 2,
         "Tattered Leather Shoulderpads": 1,
-        "Cotton Scraps": 1
+        "Cotton Scraps": 2,
+        "Embossed Medallion": 1,
+        "Rusty Iron Plate Girdle": 1
       },
       "zones": {
-        "Caves of Irem": 11
+        "Caves of Irem": 14
       },
       "coin": 762,
-      "corpses": 5
+      "corpses": 6
     },
     "a whirling blade": {
       "kills": 0,
       "drops": {
-        "Lustrous Gale Grit": 2,
+        "Lustrous Gale Grit": 3,
         "Gleaming Storm Heartstone": 5,
         "Gleaming Zephyr Sliver": 6
       },
       "zones": {
-        "Caves of Irem": 15
+        "Caves of Irem": 16
       },
       "coin": 0,
-      "corpses": 11
+      "corpses": 12
     },
     "a pale cook": {
       "kills": 1,
@@ -1727,6 +1825,161 @@
       },
       "coin": 114,
       "corpses": 1
+    },
+    "a ghoul": {
+      "kills": 0,
+      "drops": {
+        "Ghoul Skin": 1
+      },
+      "zones": {
+        "Shaded Dunes": 1
+      },
+      "coin": 0,
+      "corpses": 1
+    },
+    "Old Gholruun": {
+      "kills": 0,
+      "drops": {
+        "Half Cloak of Gholruun": 1,
+        "Fontpearl": 1,
+        "Raw Crocodile Meat": 1
+      },
+      "zones": {
+        "Caves of Irem": 3
+      },
+      "coin": 0,
+      "corpses": 1
+    },
+    "an enthralled mercenary": {
+      "kills": 1,
+      "drops": {},
+      "zones": {
+        "Caves of Irem": 1
+      },
+      "coin": 121,
+      "corpses": 0
+    },
+    "an enthralled explorer": {
+      "kills": 1,
+      "drops": {
+        "Tattered Leather Boots": 1
+      },
+      "zones": {
+        "Caves of Irem": 2
+      },
+      "coin": 226,
+      "corpses": 1
+    },
+    "an enthralled wizard": {
+      "kills": 1,
+      "drops": {
+        "Tattered Cotton Pantaloons": 1
+      },
+      "zones": {
+        "Caves of Irem": 2
+      },
+      "coin": 272,
+      "corpses": 1
+    },
+    "an enthralled ranger": {
+      "kills": 0,
+      "drops": {
+        "Cotton Scraps": 1
+      },
+      "zones": {
+        "Caves of Irem": 1
+      },
+      "coin": 0,
+      "corpses": 1
+    },
+    "a grave caller": {
+      "kills": 0,
+      "drops": {
+        "Polished Medallion": 1,
+        "Wool Scraps": 1
+      },
+      "zones": {
+        "Caves of Irem": 2
+      },
+      "coin": 0,
+      "corpses": 1
+    },
+    "a warded shade": {
+      "kills": 0,
+      "drops": {
+        "Cotton Scraps": 1
+      },
+      "zones": {
+        "Caves of Irem": 1
+      },
+      "coin": 0,
+      "corpses": 1
+    },
+    "a soul echo": {
+      "kills": 1,
+      "drops": {
+        "Rusty Iron Plate Breastplate": 1,
+        "Worn Ironbark Buckler": 1
+      },
+      "zones": {
+        "Caves of Irem": 3
+      },
+      "coin": 186,
+      "corpses": 1
+    },
+    "a zealous warden": {
+      "kills": 2,
+      "drops": {
+        "Cotton Scraps": 2,
+        "Embossed Medallion": 3,
+        "Tomato": 1,
+        "Iron Scraps": 1,
+        "Bell Pepper": 1,
+        "Rusty Iron Plate Cloak": 1
+      },
+      "zones": {
+        "Caves of Irem": 11
+      },
+      "coin": 279,
+      "corpses": 4
+    },
+    "a festering ghoul": {
+      "kills": 1,
+      "drops": {
+        "Leather Scraps": 1,
+        "Cotton Scraps": 1,
+        "Embossed Medallion": 1,
+        "Rusty Iron War Lance": 1
+      },
+      "zones": {
+        "Caves of Irem": 5
+      },
+      "coin": 195,
+      "corpses": 3
+    },
+    "an anointed colossus": {
+      "kills": 1,
+      "drops": {
+        "Raw Human Meat": 1
+      },
+      "zones": {
+        "Caves of Irem": 2
+      },
+      "coin": 271,
+      "corpses": 1
+    },
+    "a tempest shade": {
+      "kills": 0,
+      "drops": {
+        "Polished Figurine": 1,
+        "Wool Scraps": 2,
+        "Polished Trinket": 1
+      },
+      "zones": {
+        "Caves of Irem": 4
+      },
+      "coin": 0,
+      "corpses": 2
     },
     "a fallen sentinel": {
       "kills": 2,
@@ -1914,10 +2167,22 @@
       "name": "Bell Pepper",
       "droppedBy": [
         {
+          "mob": "a zealous warden",
+          "drops": 1,
+          "corpses": 4,
+          "rate": 0.25
+        },
+        {
           "mob": "a road captain",
           "drops": 2,
           "corpses": 9,
           "rate": 0.2222222222222222
+        },
+        {
+          "mob": "a robed mourner",
+          "drops": 1,
+          "corpses": 7,
+          "rate": 0.14285714285714285
         },
         {
           "mob": "a grizzled smuggler",
@@ -1986,6 +2251,7 @@
         "Glass Flats",
         "Shallow Shoals",
         "Grimtide Sanctum",
+        "Caves of Irem",
         "Fallen Pass",
         "Night Harbor"
       ]
@@ -2032,6 +2298,12 @@
       "name": "Bone Chips",
       "droppedBy": [
         {
+          "mob": "a sun-bleached skeleton",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
+        {
           "mob": "a slime covered skeleton",
           "drops": 57,
           "corpses": 83,
@@ -2042,6 +2314,12 @@
           "drops": 3,
           "corpses": 5,
           "rate": 0.6
+        },
+        {
+          "mob": "a burnt acolyte",
+          "drops": 4,
+          "corpses": 7,
+          "rate": 0.5714285714285714
         },
         {
           "mob": "a sworn spellblade",
@@ -2174,6 +2452,24 @@
       ],
       "harvested": 0,
       "zones": []
+    },
+    {
+      "id": "bronze_scraps",
+      "gameId": "4bd63c9adfb5348a4e0832e7",
+      "name": "Bronze Scraps",
+      "droppedBy": [
+        {
+          "mob": "a ravenous ghoul",
+          "drops": 1,
+          "corpses": 5,
+          "rate": 0.2
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Caves of Irem"
+      ]
     },
     {
       "id": "burnt_out_lightstone",
@@ -2601,10 +2897,40 @@
       ]
     },
     {
+      "id": "corroded_bronze_plate_greaves",
+      "gameId": "851553c1bc2e3e6c9731e7af",
+      "name": "Corroded Bronze Plate Greaves",
+      "droppedBy": [
+        {
+          "mob": "a ravenous ghoul",
+          "drops": 1,
+          "corpses": 5,
+          "rate": 0.2
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Caves of Irem"
+      ]
+    },
+    {
       "id": "cotton_scraps",
       "gameId": "b3cc71327b2f815a0168720c",
       "name": "Cotton Scraps",
       "droppedBy": [
+        {
+          "mob": "an enthralled ranger",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
+        {
+          "mob": "a warded shade",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
         {
           "mob": "a sworn spellblade",
           "drops": 7,
@@ -2619,9 +2945,9 @@
         },
         {
           "mob": "a starved ghoul",
-          "drops": 6,
-          "corpses": 9,
-          "rate": 0.6666666666666666
+          "drops": 7,
+          "corpses": 10,
+          "rate": 0.7
         },
         {
           "mob": "a seasoned spellslinger",
@@ -2654,6 +2980,12 @@
           "rate": 0.5
         },
         {
+          "mob": "a zealous warden",
+          "drops": 2,
+          "corpses": 4,
+          "rate": 0.5
+        },
+        {
           "mob": "a werejackal sister",
           "drops": 2,
           "corpses": 5,
@@ -2678,15 +3010,15 @@
           "rate": 0.38095238095238093
         },
         {
-          "mob": "a glutted ghoul",
-          "drops": 2,
-          "corpses": 6,
-          "rate": 0.3333333333333333
+          "mob": "a famished ghoul",
+          "drops": 3,
+          "corpses": 8,
+          "rate": 0.375
         },
         {
-          "mob": "a famished ghoul",
-          "drops": 2,
-          "corpses": 6,
+          "mob": "a glutted ghoul",
+          "drops": 3,
+          "corpses": 9,
           "rate": 0.3333333333333333
         },
         {
@@ -2708,6 +3040,18 @@
           "rate": 0.3333333333333333
         },
         {
+          "mob": "a putrid ghoul",
+          "drops": 2,
+          "corpses": 6,
+          "rate": 0.3333333333333333
+        },
+        {
+          "mob": "a festering ghoul",
+          "drops": 1,
+          "corpses": 3,
+          "rate": 0.3333333333333333
+        },
+        {
           "mob": "a pale guard",
           "drops": 9,
           "corpses": 28,
@@ -2724,6 +3068,18 @@
           "drops": 3,
           "corpses": 10,
           "rate": 0.3
+        },
+        {
+          "mob": "a robed mourner",
+          "drops": 2,
+          "corpses": 7,
+          "rate": 0.2857142857142857
+        },
+        {
+          "mob": "a burnt acolyte",
+          "drops": 2,
+          "corpses": 7,
+          "rate": 0.2857142857142857
         },
         {
           "mob": "a Plagueborn worshipper",
@@ -2780,7 +3136,7 @@
           "rate": 0.2
         },
         {
-          "mob": "a putrid ghoul",
+          "mob": "a ravenous ghoul",
           "drops": 1,
           "corpses": 5,
           "rate": 0.2
@@ -2821,8 +3177,8 @@
       "zones": [
         "Fallen Pass",
         "Glass Flats",
-        "Night Harbor",
         "Caves of Irem",
+        "Night Harbor",
         "Shallow Shoals",
         "Scarwood"
       ]
@@ -3140,6 +3496,12 @@
           "rate": 0.75
         },
         {
+          "mob": "a zealous warden",
+          "drops": 3,
+          "corpses": 4,
+          "rate": 0.75
+        },
+        {
           "mob": "a pale worker",
           "drops": 6,
           "corpses": 9,
@@ -3162,6 +3524,12 @@
           "drops": 53,
           "corpses": 92,
           "rate": 0.5760869565217391
+        },
+        {
+          "mob": "a robed mourner",
+          "drops": 4,
+          "corpses": 7,
+          "rate": 0.5714285714285714
         },
         {
           "mob": "a pale assistant",
@@ -3194,6 +3562,12 @@
           "rate": 0.4642857142857143
         },
         {
+          "mob": "a burnt acolyte",
+          "drops": 3,
+          "corpses": 7,
+          "rate": 0.42857142857142855
+        },
+        {
           "mob": "a Plagueborn constable",
           "drops": 4,
           "corpses": 10,
@@ -3224,10 +3598,22 @@
           "rate": 0.3333333333333333
         },
         {
+          "mob": "a festering ghoul",
+          "drops": 1,
+          "corpses": 3,
+          "rate": 0.3333333333333333
+        },
+        {
           "mob": "a werejackal cub",
           "drops": 3,
           "corpses": 11,
           "rate": 0.2727272727272727
+        },
+        {
+          "mob": "a putrid ghoul",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
         }
       ],
       "prices": [
@@ -3241,7 +3627,8 @@
         "Fallen Pass",
         "Night Harbor",
         "Shallow Shoals",
-        "Glass Flats"
+        "Glass Flats",
+        "Caves of Irem"
       ]
     },
     {
@@ -3593,6 +3980,24 @@
       ]
     },
     {
+      "id": "fontpearl",
+      "gameId": "c98045458de7a69dac7941c7",
+      "name": "Fontpearl",
+      "droppedBy": [
+        {
+          "mob": "Old Gholruun",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Caves of Irem"
+      ]
+    },
+    {
       "id": "fractured_shark_vertebra",
       "gameId": "a24ef88b691409a240741350",
       "name": "Fractured Shark Vertebra",
@@ -3800,6 +4205,12 @@
       "name": "Ghoul Skin",
       "droppedBy": [
         {
+          "mob": "a ghoul",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
+        {
           "mob": "a Plagueborn watchman",
           "drops": 18,
           "corpses": 48,
@@ -3839,7 +4250,8 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Fallen Pass"
+        "Fallen Pass",
+        "Shaded Dunes"
       ]
     },
     {
@@ -3887,8 +4299,8 @@
         {
           "mob": "a whirling blade",
           "drops": 5,
-          "corpses": 11,
-          "rate": 0.45454545454545453
+          "corpses": 12,
+          "rate": 0.4166666666666667
         }
       ],
       "prices": [],
@@ -3905,8 +4317,8 @@
         {
           "mob": "a whirling blade",
           "drops": 6,
-          "corpses": 11,
-          "rate": 0.5454545454545454
+          "corpses": 12,
+          "rate": 0.5
         }
       ],
       "prices": [],
@@ -4001,6 +4413,24 @@
       ]
     },
     {
+      "id": "half_cloak_of_gholruun",
+      "gameId": "613e60872e2d0477103c18ab",
+      "name": "Half Cloak of Gholruun",
+      "droppedBy": [
+        {
+          "mob": "Old Gholruun",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Caves of Irem"
+      ]
+    },
+    {
       "id": "hardened_drake_scale",
       "gameId": "b29ba58a74a23a0ff02f50de",
       "name": "Hardened Drake Scale",
@@ -4024,6 +4454,12 @@
       "name": "Hide Scraps",
       "droppedBy": [
         {
+          "mob": "a sun-bleached skeleton",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
+        {
           "mob": "a Muggrah robber",
           "drops": 1,
           "corpses": 1,
@@ -4033,6 +4469,7 @@
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Caves of Irem",
         "Sungreet Strand"
       ]
     },
@@ -4421,16 +4858,28 @@
           "rate": 0.5
         },
         {
-          "mob": "a starved ghoul",
+          "mob": "a burnt acolyte",
           "drops": 2,
-          "corpses": 9,
-          "rate": 0.2222222222222222
+          "corpses": 7,
+          "rate": 0.2857142857142857
+        },
+        {
+          "mob": "a zealous warden",
+          "drops": 1,
+          "corpses": 4,
+          "rate": 0.25
         },
         {
           "mob": "a road captain",
           "drops": 2,
           "corpses": 9,
           "rate": 0.2222222222222222
+        },
+        {
+          "mob": "a starved ghoul",
+          "drops": 2,
+          "corpses": 10,
+          "rate": 0.2
         },
         {
           "mob": "a Plagueborn constable",
@@ -4457,12 +4906,6 @@
           "rate": 0.2
         },
         {
-          "mob": "a putrid ghoul",
-          "drops": 1,
-          "corpses": 5,
-          "rate": 0.2
-        },
-        {
           "mob": "a road deacon",
           "drops": 2,
           "corpses": 11,
@@ -4470,6 +4913,12 @@
         },
         {
           "mob": "Father Rau",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
+        },
+        {
+          "mob": "a putrid ghoul",
           "drops": 1,
           "corpses": 6,
           "rate": 0.16666666666666666
@@ -4497,6 +4946,12 @@
           "drops": 11,
           "corpses": 91,
           "rate": 0.12087912087912088
+        },
+        {
+          "mob": "a glutted ghoul",
+          "drops": 1,
+          "corpses": 9,
+          "rate": 0.1111111111111111
         },
         {
           "mob": "a Plagueborn patrolman",
@@ -4546,9 +5001,9 @@
       "zones": [
         "Glass Flats",
         "Fallen Pass",
+        "Caves of Irem",
         "Shallow Shoals",
         "Night Harbor",
-        "Caves of Irem",
         "Scarwood"
       ]
     },
@@ -4644,10 +5099,10 @@
       "name": "Lacquered Medallion",
       "droppedBy": [
         {
-          "mob": "a famished ghoul",
-          "drops": 4,
-          "corpses": 6,
-          "rate": 0.6666666666666666
+          "mob": "a wandering deep giant",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
         },
         {
           "mob": "a Plagueborn patrolman",
@@ -4656,13 +5111,13 @@
           "rate": 0.5862068965517241
         },
         {
-          "mob": "a glutted ghoul",
-          "drops": 3,
-          "corpses": 6,
+          "mob": "a famished ghoul",
+          "drops": 4,
+          "corpses": 8,
           "rate": 0.5
         },
         {
-          "mob": "a starved ghoul",
+          "mob": "a glutted ghoul",
           "drops": 4,
           "corpses": 9,
           "rate": 0.4444444444444444
@@ -4672,6 +5127,12 @@
           "drops": 8,
           "corpses": 18,
           "rate": 0.4444444444444444
+        },
+        {
+          "mob": "a starved ghoul",
+          "drops": 4,
+          "corpses": 10,
+          "rate": 0.4
         },
         {
           "mob": "a Plagueborn scholar",
@@ -4716,18 +5177,6 @@
           "rate": 0.4
         },
         {
-          "mob": "a putrid ghoul",
-          "drops": 2,
-          "corpses": 5,
-          "rate": 0.4
-        },
-        {
-          "mob": "a glutted ghoul",
-          "drops": 2,
-          "corpses": 6,
-          "rate": 0.3333333333333333
-        },
-        {
           "mob": "Father Rau",
           "drops": 2,
           "corpses": 6,
@@ -4740,13 +5189,31 @@
           "rate": 0.3333333333333333
         },
         {
+          "mob": "a putrid ghoul",
+          "drops": 2,
+          "corpses": 6,
+          "rate": 0.3333333333333333
+        },
+        {
+          "mob": "a festering ghoul",
+          "drops": 1,
+          "corpses": 3,
+          "rate": 0.3333333333333333
+        },
+        {
+          "mob": "a burnt acolyte",
+          "drops": 2,
+          "corpses": 7,
+          "rate": 0.2857142857142857
+        },
+        {
           "mob": "a Plagueborn citizen",
           "drops": 23,
           "corpses": 92,
           "rate": 0.25
         },
         {
-          "mob": "a starved ghoul",
+          "mob": "a glutted ghoul",
           "drops": 2,
           "corpses": 9,
           "rate": 0.2222222222222222
@@ -4780,6 +5247,12 @@
           "drops": 5,
           "corpses": 24,
           "rate": 0.20833333333333334
+        },
+        {
+          "mob": "a starved ghoul",
+          "drops": 2,
+          "corpses": 10,
+          "rate": 0.2
         },
         {
           "mob": "a Benu Dhai brother",
@@ -4827,6 +5300,12 @@
           "mob": "a grizzled raider",
           "drops": 3,
           "corpses": 21,
+          "rate": 0.14285714285714285
+        },
+        {
+          "mob": "a robed mourner",
+          "drops": 1,
+          "corpses": 7,
           "rate": 0.14285714285714285
         },
         {
@@ -4884,8 +5363,8 @@
         "Fallen Pass",
         "Glass Flats",
         "Shallow Shoals",
-        "Night Harbor",
         "Caves of Irem",
+        "Night Harbor",
         "Scarwood"
       ]
     },
@@ -4989,6 +5468,12 @@
           "rate": 0.375
         },
         {
+          "mob": "an enthralled giant",
+          "drops": 1,
+          "corpses": 3,
+          "rate": 0.3333333333333333
+        },
+        {
           "mob": "a slime covered skeleton",
           "drops": 25,
           "corpses": 83,
@@ -5051,7 +5536,8 @@
         "Grimtide Sanctum",
         "Scarwood",
         "Fallen Pass",
-        "Shallow Shoals"
+        "Shallow Shoals",
+        "Caves of Irem"
       ]
     },
     {
@@ -5072,9 +5558,9 @@
       "droppedBy": [
         {
           "mob": "a whirling blade",
-          "drops": 2,
-          "corpses": 11,
-          "rate": 0.18181818181818182
+          "drops": 3,
+          "corpses": 12,
+          "rate": 0.25
         }
       ],
       "prices": [
@@ -5558,6 +6044,12 @@
           "rate": 0.5
         },
         {
+          "mob": "an enthralled giant",
+          "drops": 1,
+          "corpses": 3,
+          "rate": 0.3333333333333333
+        },
+        {
           "mob": "a Grimtide deepseeress",
           "drops": 2,
           "corpses": 9,
@@ -5606,6 +6098,7 @@
         "Glass Flats",
         "Sungreet Strand",
         "Grimtide Sanctum",
+        "Caves of Irem",
         "Scarwood",
         "Shallow Shoals"
       ]
@@ -5682,10 +6175,53 @@
       ]
     },
     {
+      "id": "polished_figurine",
+      "gameId": "5306372f8494e64655d71873",
+      "name": "Polished Figurine",
+      "droppedBy": [
+        {
+          "mob": "a tempest shade",
+          "drops": 1,
+          "corpses": 2,
+          "rate": 0.5
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Caves of Irem"
+      ]
+    },
+    {
       "id": "polished_medallion",
-      "gameId": null,
+      "gameId": "c632512d3842d2e6343dd14b",
       "name": "Polished Medallion",
-      "droppedBy": [],
+      "droppedBy": [
+        {
+          "mob": "a gorged ghoul",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
+        {
+          "mob": "a sun-bleached skeleton",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
+        {
+          "mob": "a grave caller",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
+        {
+          "mob": "a ravenous ghoul",
+          "drops": 2,
+          "corpses": 5,
+          "rate": 0.4
+        }
+      ],
       "prices": [
         {
           "copper": 106,
@@ -5693,7 +6229,27 @@
         }
       ],
       "harvested": 0,
-      "zones": []
+      "zones": [
+        "Caves of Irem"
+      ]
+    },
+    {
+      "id": "polished_trinket",
+      "gameId": "e66eddae91714d07cd401893",
+      "name": "Polished Trinket",
+      "droppedBy": [
+        {
+          "mob": "a tempest shade",
+          "drops": 1,
+          "corpses": 2,
+          "rate": 0.5
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Caves of Irem"
+      ]
     },
     {
       "id": "potato",
@@ -5993,6 +6549,24 @@
       ]
     },
     {
+      "id": "raw_crocodile_meat",
+      "gameId": "4c117d3ed590ed8a5382792d",
+      "name": "Raw Crocodile Meat",
+      "droppedBy": [
+        {
+          "mob": "Old Gholruun",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Caves of Irem"
+      ]
+    },
+    {
       "id": "raw_giant_meat",
       "gameId": "3cfae3d4e40f6b80e2cd729e",
       "name": "Raw Giant Meat",
@@ -6004,6 +6578,12 @@
           "rate": 1
         },
         {
+          "mob": "an enthralled giant",
+          "drops": 1,
+          "corpses": 3,
+          "rate": 0.3333333333333333
+        },
+        {
           "mob": "a corrupted hill giant",
           "drops": 20,
           "corpses": 65,
@@ -6013,7 +6593,8 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Scarwood"
+        "Scarwood",
+        "Caves of Irem"
       ]
     },
     {
@@ -6063,6 +6644,12 @@
       "gameId": "0aba99615b57b2523938d9ae",
       "name": "Raw Human Meat",
       "droppedBy": [
+        {
+          "mob": "an anointed colossus",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
         {
           "mob": "a pale worker",
           "drops": 8,
@@ -6160,6 +6747,12 @@
           "rate": 0.16
         },
         {
+          "mob": "a robed mourner",
+          "drops": 1,
+          "corpses": 7,
+          "rate": 0.14285714285714285
+        },
+        {
           "mob": "a visiting cultist",
           "drops": 2,
           "corpses": 16,
@@ -6207,7 +6800,8 @@
         "Glass Flats",
         "Night Harbor",
         "Fallen Pass",
-        "Shallow Shoals"
+        "Shallow Shoals",
+        "Caves of Irem"
       ]
     },
     {
@@ -6562,8 +7156,8 @@
         {
           "mob": "a famished ghoul",
           "drops": 1,
-          "corpses": 6,
-          "rate": 0.16666666666666666
+          "corpses": 8,
+          "rate": 0.125
         }
       ],
       "prices": [
@@ -6643,8 +7237,8 @@
         {
           "mob": "a famished ghoul",
           "drops": 1,
-          "corpses": 6,
-          "rate": 0.16666666666666666
+          "corpses": 8,
+          "rate": 0.125
         }
       ],
       "prices": [
@@ -6837,8 +7431,8 @@
         {
           "mob": "a starved ghoul",
           "drops": 1,
-          "corpses": 9,
-          "rate": 0.1111111111111111
+          "corpses": 10,
+          "rate": 0.1
         },
         {
           "mob": "a road deacon",
@@ -6937,12 +7531,6 @@
       "name": "Rusty Iron Mace",
       "droppedBy": [
         {
-          "mob": "a glutted ghoul",
-          "drops": 1,
-          "corpses": 6,
-          "rate": 0.16666666666666666
-        },
-        {
           "mob": "a pale lieutenant",
           "drops": 1,
           "corpses": 6,
@@ -6953,6 +7541,12 @@
           "drops": 1,
           "corpses": 8,
           "rate": 0.125
+        },
+        {
+          "mob": "a glutted ghoul",
+          "drops": 1,
+          "corpses": 9,
+          "rate": 0.1111111111111111
         },
         {
           "mob": "a flourishing treant",
@@ -7026,8 +7620,8 @@
         {
           "mob": "a starved ghoul",
           "drops": 1,
-          "corpses": 9,
-          "rate": 0.1111111111111111
+          "corpses": 10,
+          "rate": 0.1
         },
         {
           "mob": "a Plagueborn worshipper",
@@ -7128,6 +7722,12 @@
       "name": "Rusty Iron Plate Breastplate",
       "droppedBy": [
         {
+          "mob": "a soul echo",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
+        {
           "mob": "a Plagueborn worshipper",
           "drops": 1,
           "corpses": 18,
@@ -7164,7 +7764,8 @@
         "Glass Flats",
         "Fallen Pass",
         "Night Harbor",
-        "Scarwood"
+        "Scarwood",
+        "Caves of Irem"
       ]
     },
     {
@@ -7185,6 +7786,12 @@
           "rate": 0.25
         },
         {
+          "mob": "a zealous warden",
+          "drops": 1,
+          "corpses": 4,
+          "rate": 0.25
+        },
+        {
           "mob": "a highwayman prospect",
           "drops": 2,
           "corpses": 10,
@@ -7197,16 +7804,22 @@
           "rate": 0.2
         },
         {
-          "mob": "a starved ghoul",
+          "mob": "a burnt acolyte",
           "drops": 1,
-          "corpses": 9,
-          "rate": 0.1111111111111111
+          "corpses": 7,
+          "rate": 0.14285714285714285
         },
         {
           "mob": "a pale worker",
           "drops": 1,
           "corpses": 9,
           "rate": 0.1111111111111111
+        },
+        {
+          "mob": "a starved ghoul",
+          "drops": 1,
+          "corpses": 10,
+          "rate": 0.1
         },
         {
           "mob": "a cultist guard",
@@ -7252,8 +7865,8 @@
       "harvested": 0,
       "zones": [
         "Glass Flats",
-        "Fallen Pass",
         "Caves of Irem",
+        "Fallen Pass",
         "Shallow Shoals",
         "Night Harbor",
         "Scarwood"
@@ -7309,6 +7922,12 @@
           "rate": 0.2
         },
         {
+          "mob": "a putrid ghoul",
+          "drops": 1,
+          "corpses": 6,
+          "rate": 0.16666666666666666
+        },
+        {
           "mob": "a cultist lookout",
           "drops": 2,
           "corpses": 91,
@@ -7331,8 +7950,8 @@
       "harvested": 0,
       "zones": [
         "Glass Flats",
-        "Fallen Pass",
         "Caves of Irem",
+        "Fallen Pass",
         "Scarwood"
       ]
     },
@@ -7360,16 +7979,16 @@
       "name": "Rusty Iron Plate Helm",
       "droppedBy": [
         {
+          "mob": "a famished ghoul",
+          "drops": 2,
+          "corpses": 8,
+          "rate": 0.25
+        },
+        {
           "mob": "a Plagueborn chaplain",
           "drops": 1,
           "corpses": 5,
           "rate": 0.2
-        },
-        {
-          "mob": "a famished ghoul",
-          "drops": 1,
-          "corpses": 6,
-          "rate": 0.16666666666666666
         },
         {
           "mob": "a corrupted hill giant",
@@ -7573,8 +8192,8 @@
         {
           "mob": "a glutted ghoul",
           "drops": 2,
-          "corpses": 6,
-          "rate": 0.3333333333333333
+          "corpses": 9,
+          "rate": 0.2222222222222222
         },
         {
           "mob": "a treant",
@@ -7670,6 +8289,12 @@
       "name": "Rusty Iron War Lance",
       "droppedBy": [
         {
+          "mob": "a festering ghoul",
+          "drops": 1,
+          "corpses": 3,
+          "rate": 0.3333333333333333
+        },
+        {
           "mob": "a road deacon",
           "drops": 2,
           "corpses": 11,
@@ -7699,7 +8324,8 @@
       "zones": [
         "Glass Flats",
         "Fallen Pass",
-        "Night Harbor"
+        "Night Harbor",
+        "Caves of Irem"
       ]
     },
     {
@@ -8884,6 +9510,12 @@
       "name": "Spirit World Ch. 11",
       "droppedBy": [
         {
+          "mob": "a robed mourner",
+          "drops": 1,
+          "corpses": 7,
+          "rate": 0.14285714285714285
+        },
+        {
           "mob": "a roaming shark",
           "drops": 1,
           "corpses": 61,
@@ -8893,7 +9525,8 @@
       "prices": [],
       "harvested": 0,
       "zones": [
-        "Shallow Shoals"
+        "Shallow Shoals",
+        "Caves of Irem"
       ]
     },
     {
@@ -9032,9 +9665,10 @@
       "name": "Stygian Moss",
       "droppedBy": [],
       "prices": [],
-      "harvested": 95,
+      "harvested": 96,
       "zones": [
-        "Sungreet Strand"
+        "Sungreet Strand",
+        "Caves of Irem"
       ]
     },
     {
@@ -9248,6 +9882,24 @@
       ]
     },
     {
+      "id": "tattered_cotton_pantaloons",
+      "gameId": "68da129dc372c86e548c7cef",
+      "name": "Tattered Cotton Pantaloons",
+      "droppedBy": [
+        {
+          "mob": "an enthralled wizard",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Caves of Irem"
+      ]
+    },
+    {
       "id": "tattered_cotton_robe",
       "gameId": "83aeabbebb91bdd034aaa0aa",
       "name": "Tattered Cotton Robe",
@@ -9334,6 +9986,24 @@
       ]
     },
     {
+      "id": "tattered_hide_gloves",
+      "gameId": "8ff738f8efc1cab100de3f15",
+      "name": "Tattered Hide Gloves",
+      "droppedBy": [
+        {
+          "mob": "a ravenous ghoul",
+          "drops": 1,
+          "corpses": 5,
+          "rate": 0.2
+        }
+      ],
+      "prices": [],
+      "harvested": 0,
+      "zones": [
+        "Caves of Irem"
+      ]
+    },
+    {
       "id": "tattered_leather_belt",
       "gameId": "21fe46d35b1d3a3baa37c1a2",
       "name": "Tattered Leather Belt",
@@ -9356,6 +10026,12 @@
       "gameId": "59e8075caaa41bbad3d150e5",
       "name": "Tattered Leather Boots",
       "droppedBy": [
+        {
+          "mob": "an enthralled explorer",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
         {
           "mob": "a veteran brigand",
           "drops": 1,
@@ -9386,7 +10062,8 @@
       "zones": [
         "Fallen Pass",
         "Glass Flats",
-        "Night Harbor"
+        "Night Harbor",
+        "Caves of Irem"
       ]
     },
     {
@@ -9567,8 +10244,8 @@
         {
           "mob": "a putrid ghoul",
           "drops": 1,
-          "corpses": 5,
-          "rate": 0.2
+          "corpses": 6,
+          "rate": 0.16666666666666666
         }
       ],
       "prices": [],
@@ -9900,6 +10577,12 @@
       "name": "Tomato",
       "droppedBy": [
         {
+          "mob": "a zealous warden",
+          "drops": 1,
+          "corpses": 4,
+          "rate": 0.25
+        },
+        {
           "mob": "a pale seeker",
           "drops": 1,
           "corpses": 8,
@@ -9947,7 +10630,8 @@
       "zones": [
         "Glass Flats",
         "Grimtide Sanctum",
-        "Night Harbor"
+        "Night Harbor",
+        "Caves of Irem"
       ]
     },
     {
@@ -10331,11 +11015,24 @@
           "drops": 1,
           "corpses": 1,
           "rate": 1
+        },
+        {
+          "mob": "a grave caller",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
+        {
+          "mob": "a tempest shade",
+          "drops": 2,
+          "corpses": 2,
+          "rate": 1
         }
       ],
       "prices": [],
       "harvested": 0,
       "zones": [
+        "Caves of Irem",
         "Night Harbor"
       ]
     },
@@ -10392,6 +11089,12 @@
       "name": "Worn Ironbark Buckler",
       "droppedBy": [
         {
+          "mob": "a soul echo",
+          "drops": 1,
+          "corpses": 1,
+          "rate": 1
+        },
+        {
           "mob": "a Plagueborn citizen",
           "drops": 2,
           "corpses": 92,
@@ -10414,7 +11117,8 @@
       "harvested": 0,
       "zones": [
         "Fallen Pass",
-        "Glass Flats"
+        "Glass Flats",
+        "Caves of Irem"
       ]
     },
     {
@@ -10431,8 +11135,8 @@
         {
           "mob": "a famished ghoul",
           "drops": 1,
-          "corpses": 6,
-          "rate": 0.16666666666666666
+          "corpses": 8,
+          "rate": 0.125
         },
         {
           "mob": "a Plagueborn veteran",
@@ -10646,7 +11350,7 @@
     "Magic Frond": 1,
     "Ironbark Wood": 16,
     "Ironroot": 2,
-    "Stygian Moss": 95,
+    "Stygian Moss": 96,
     "Clouded Crystallized Magic": 2,
     "Shining Crystallized Magic": 1,
     "Shadeshroom": 68,
@@ -10856,21 +11560,22 @@
     },
     {
       "name": "Stygian Moss",
-      "pulls": 62,
+      "pulls": 63,
       "yields": [
         {
           "res": "Stygian Moss",
-          "count": 62,
+          "count": 63,
           "rate": 1
         },
         {
           "res": "Arcane Frond",
           "count": 2,
-          "rate": 0.03225806451612903
+          "rate": 0.031746031746031744
         }
       ],
       "zones": [
-        "Sungreet Strand"
+        "Sungreet Strand",
+        "Caves of Irem"
       ]
     },
     {
