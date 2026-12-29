@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:00:42.180Z",
+  "generatedAt": "2026-12-29T14:00:52.769Z",
   "items": {
     "Ancient Painted Urn": {
       "hasPage": true,
@@ -155734,9 +155734,42 @@
       "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/e/e9/Itemicon0019AA.png/64px-Itemicon0019AA.png"
     },
     "Functional Footplates": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0034AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 4,
+      "size": "MEDIUM",
+      "class": "CLR FTR INQ PAL SHD",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": 37,
+      "stats": {
+        "STA": 6,
+        "WIS": 9
+      },
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "Ail'Vorith",
+        "Baron Mhyrlus"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/4/4b/Itemicon0034AA.png/64px-Itemicon0034AA.png"
     },
     "Boneweaver Temple Staff": {
       "hasPage": false,
@@ -156210,9 +156243,44 @@
       "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/f/f9/Game_hoodmask1_cloth_equipment_372210.png/64px-Game_hoodmask1_cloth_equipment_372210.png"
     },
     "Sageside Scribe's Cane": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_club4_weapon_493a1f",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 4,
+      "size": "MEDIUM",
+      "class": "ELE ENC NEC WIZ",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": null,
+      "stats": {
+        "INT": 2
+      },
+      "hp": null,
+      "mana": 5,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Tomb of the Last Wyrmsbane",
+        "Shaded Dunes"
+      ],
+      "from": [
+        "A risen zombie",
+        "A stumbling zombie",
+        "A famished zombie"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/7/77/Game_club4_weapon_493a1f.png/64px-Game_club4_weapon_493a1f.png"
     },
     "Sageside Scribe's Mantle": {
       "hasPage": true,
@@ -161884,9 +161952,50 @@
       "fromTrade": true
     },
     "Gilded Lens Collar": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Custom_InlaidCarnelianBronzeNecklace",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.1,
+      "size": "SMALL",
+      "class": "ALL",
+      "race": "ALL",
+      "flags": [
+        "MAGIC",
+        "UNIQUE"
+      ],
+      "handed": null,
+      "ac": 3,
+      "stats": {
+        "STA": 6,
+        "INT": 5
+      },
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {
+        "MR": 6
+      },
+      "instr": {},
+      "container": null,
+      "effect": {
+        "name": "See Invisibility",
+        "trigger": "Click",
+        "castTime": "3s",
+        "level": 1,
+        "detail": "On Click. Must Equip. Cast Time: 3s. Level: 1"
+      },
+      "from": [
+        "Baron Xio"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/c/c1/Custom_InlaidCarnelianBronzeNecklace.png/64px-Custom_InlaidCarnelianBronzeNecklace.png"
     },
     "Grovemender's Boots": {
       "hasPage": true,
@@ -178135,9 +178244,40 @@
       "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/b/b6/Game_pants_chain_equipment_513b1c.png/64px-Game_pants_chain_equipment_513b1c.png"
     },
     "Duskwing Templar's Pauldrons": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": null,
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 3,
+      "size": "SMALL",
+      "class": "CLR PAL",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 32,
+      "stats": {
+        "STA": 1,
+        "INT": 1,
+        "WIS": 2
+      },
+      "hp": null,
+      "mana": 25,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "Great Cavern Sea",
+        "An eaves bat"
+      ]
     },
     "Scrapwork Sellsword's Hauberk": {
       "hasPage": true,
@@ -183523,9 +183663,34 @@
       "fromTrade": true
     },
     "Silkspun Seeker's Buckler": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": null,
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 2,
+      "size": "MEDIUM",
+      "class": "BST CLR DRU PAL RNG SHM",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 18,
+      "stats": {
+        "WIS": 4
+      },
+      "hp": 5,
+      "mana": 15,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null
     },
     "Spear Of The Drowned": {
       "hasPage": false,
@@ -183533,19 +183698,127 @@
       "fromTrade": true
     },
     "Sludgeworn Marshal's Sabatons": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Custom_1792168243338295",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 3,
+      "size": "MEDIUM",
+      "class": "FTR INQ PAL SHD",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 32,
+      "stats": {
+        "STR": 1,
+        "STA": 2,
+        "AGI": 2,
+        "CHA": 5
+      },
+      "hp": 10,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Fallen Watch"
+      ],
+      "from": [
+        "A quivering mass"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/a/aa/Custom_1792168243338295.png/64px-Custom_1792168243338295.png"
     },
     "Legendary Magi's Wrap": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_cloak_cloth_equipment_46160b",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.25,
+      "size": "MEDIUM",
+      "class": "ELE ENC INQ NEC SHD SPB WIZ",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": 12,
+      "stats": {
+        "STA": 8,
+        "INT": 5
+      },
+      "hp": 5,
+      "mana": 25,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Fallen Watch"
+      ],
+      "from": [
+        "Atoui"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/0/07/Game_cloak_cloth_equipment_46160b.png/64px-Game_cloak_cloth_equipment_46160b.png"
     },
     "Sublime Slayer's Rune Pendant": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_necklace_metal_goldruby_equipment_785738",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.1,
+      "size": "SMALL",
+      "class": "ARC BRD BST FTR INQ MNK PAL RNG ROG SHD SPB",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": null,
+      "stats": {
+        "STR": 6,
+        "AGI": 1,
+        "DEX": 5
+      },
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {
+        "MR": 6
+      },
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Fallen Watch"
+      ],
+      "from": [
+        "Priestess Grundlesen"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/a/a0/Game_necklace_metal_goldruby_equipment_785738.png/64px-Game_necklace_metal_goldruby_equipment_785738.png"
     },
     "Gleaming Spirit Wick": {
       "hasPage": false,
@@ -183568,9 +183841,39 @@
       "fromTrade": true
     },
     "Dark Aspirant's Cap": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_hat_cloth_pointy_equipment_251e23",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.5,
+      "size": "SMALL",
+      "class": "ELE ENC NEC WIZ",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 4,
+      "stats": {
+        "INT": 1
+      },
+      "hp": null,
+      "mana": 10,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "A bubbling oozeling",
+        "Ail'Vorith"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/1/18/Game_hat_cloth_pointy_equipment_251e23.png/64px-Game_hat_cloth_pointy_equipment_251e23.png"
     },
     "Wolfpelt Archmagus's Gloves": {
       "hasPage": false,
@@ -183578,24 +183881,162 @@
       "fromTrade": true
     },
     "Pristine Ancestral Mail Gloves": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0050AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 2.75,
+      "size": "SMALL",
+      "class": "BRD CLR FTR INQ PAL RNG ROG SHD SHM",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": 27,
+      "stats": {
+        "STA": 6,
+        "WIS": 5
+      },
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Fallen Watch"
+      ],
+      "from": [
+        "The Cleaner"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/2/22/Itemicon0050AA.png/64px-Itemicon0050AA.png"
     },
     "Bedrock Mail Boots": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0035AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 2.75,
+      "size": "MEDIUM",
+      "class": "BRD CLR FTR INQ PAL RNG ROG SHD SHM",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": 22,
+      "stats": {
+        "STR": 3,
+        "STA": 1,
+        "DEX": 2
+      },
+      "hp": 20,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Grimtide Sanctum"
+      ],
+      "from": [
+        "A sanctum elemental"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/e/ea/Itemicon0035AA.png/64px-Itemicon0035AA.png"
     },
     "Rootbound Boots": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_boots_leather3_equipment_362510",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 1.75,
+      "size": "MEDIUM",
+      "class": "ARC BRD BST CLR DRU FTR INQ MNK PAL RNG ROG SHD SHM SPB",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": 20,
+      "stats": {
+        "STA": 4,
+        "WIS": 10
+      },
+      "hp": null,
+      "mana": 30,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Rothold"
+      ],
+      "from": [
+        "Barkmother Aelindra"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/8/80/Game_boots_leather3_equipment_362510.png/64px-Game_boots_leather3_equipment_362510.png"
     },
     "Wispglow Herbwarden's Gloves": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_gloves_leather_equipment_463b32",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.5,
+      "size": "SMALL",
+      "class": "BST DRU",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 15,
+      "stats": {
+        "WIS": 3
+      },
+      "hp": 20,
+      "mana": 5,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Glinting Hollow"
+      ],
+      "from": [
+        "A pale wisp"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/f/f2/Game_gloves_leather_equipment_463b32.png/64px-Game_gloves_leather_equipment_463b32.png"
     },
     "Schematic: Bronze Bracket": {
       "hasPage": false,
@@ -183603,14 +184044,74 @@
       "fromTrade": true
     },
     "Scroll: Arch Unliving Shield": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0257AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.1,
+      "size": "SMALL",
+      "class": "NEC",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": null,
+      "stats": {},
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Night Harbor"
+      ],
+      "from": [
+        "Underdocks"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/2/29/Itemicon0257AA.png"
     },
     "Mausoleum Oblate's Gloves": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_gloves_leather_equipment_16272c",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 1,
+      "size": "SMALL",
+      "class": "CLR DRU SHM",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 5,
+      "stats": {
+        "WIS": 2
+      },
+      "hp": null,
+      "mana": 5,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "A smuggler",
+        "Underdocks"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/9/90/Game_gloves_leather_equipment_16272c.png/64px-Game_gloves_leather_equipment_16272c.png"
     },
     "Woodland Sentinel's Boots": {
       "hasPage": false,
@@ -183623,14 +184124,75 @@
       "fromTrade": true
     },
     "Shadowvein Ambusher's Mask": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": null,
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.25,
+      "size": "SMALL",
+      "class": "ARC BRD BST MNK RNG ROG SPB",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 5,
+      "stats": {
+        "STR": 1,
+        "AGI": 1,
+        "DEX": 3
+      },
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {
+        "DR": 3
+      },
+      "instr": {},
+      "container": null,
+      "effect": null
     },
     "Oasis Grovewarden's Gloves": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_gloves_leather_equipment_463b32",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.5,
+      "size": "SMALL",
+      "class": "BST DRU",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 9,
+      "stats": {
+        "WIS": 1
+      },
+      "hp": 15,
+      "mana": 5,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Fallen Pass"
+      ],
+      "from": [
+        "A restless ghoul"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/f/f2/Game_gloves_leather_equipment_463b32.png/64px-Game_gloves_leather_equipment_463b32.png"
     },
     "Schematic: Enchanted Iron Plate Breastplate": {
       "hasPage": false,
@@ -183638,19 +184200,116 @@
       "fromTrade": true
     },
     "Vault Curator's Veil": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_mask_bone_equipment_597b56",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.25,
+      "size": "SMALL",
+      "class": "ELE ENC NEC WIZ",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 3,
+      "stats": {
+        "INT": 1
+      },
+      "hp": 10,
+      "mana": 5,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "Underdocks",
+        "A Deepcut marksman",
+        "A smuggler"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/5/53/Game_mask_bone_equipment_597b56.png/64px-Game_mask_bone_equipment_597b56.png"
     },
     "Rothold Backstabber's Belt": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_belt_leather_equipment_3d3930",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.25,
+      "size": "SMALL",
+      "class": "ARC BRD BST MNK RNG ROG SPB",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 7,
+      "stats": {
+        "STR": 1,
+        "AGI": 5,
+        "DEX": 2
+      },
+      "hp": 5,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Rothold"
+      ],
+      "from": [
+        "A Valtheris priest"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/8/8e/Game_belt_leather_equipment_3d3930.png/64px-Game_belt_leather_equipment_3d3930.png"
     },
     "Salt-Pitted Gauntlets": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0051AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 3.25,
+      "size": "SMALL",
+      "class": "CLR FTR INQ PAL SHD",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": 25,
+      "stats": {
+        "WIS": 4
+      },
+      "hp": 20,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "Sunken Resort",
+        "Lady Seraphine Moonweave"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/3/33/Itemicon0051AA.png/64px-Itemicon0051AA.png"
     },
     "Sculpted Vermin Heim": {
       "hasPage": false,
@@ -183658,19 +184317,110 @@
       "fromTrade": true
     },
     "Brilliant Ember Grit": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0201AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.1,
+      "size": "TINY",
+      "class": null,
+      "race": null,
+      "flags": [],
+      "handed": null,
+      "ac": null,
+      "stats": {},
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "Great Cavern Sea",
+        "a fire elemental"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/0/00/Itemicon0201AA.png/64px-Itemicon0201AA.png"
     },
     "Wolfsire Breastplate": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": null,
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 8,
+      "size": "MEDIUM",
+      "class": "CLR FTR INQ PAL SHD",
+      "race": "ALL",
+      "flags": [
+        "MAGIC"
+      ],
+      "handed": null,
+      "ac": 53,
+      "stats": {
+        "STA": 1,
+        "WIS": 7
+      },
+      "hp": 5,
+      "mana": 20,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Vale of Zintar"
+      ],
+      "from": [
+        "A giant wolf"
+      ]
     },
     "Sandviper Sneak's Belt": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_belt_leather_equipment_473e35",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.25,
+      "size": "SMALL",
+      "class": "ARC BRD BST MNK RNG ROG SPB",
+      "race": "ALL",
+      "flags": [],
+      "handed": null,
+      "ac": 4,
+      "stats": {
+        "STR": 1,
+        "AGI": 1,
+        "DEX": 1,
+        "INT": 1
+      },
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/5/53/Game_belt_leather_equipment_473e35.png/64px-Game_belt_leather_equipment_473e35.png"
     },
     "VWelvet-Lined Jerkin": {
       "hasPage": false,
@@ -183678,16 +184428,76 @@
       "fromTrade": true
     },
     "Brilliant Flame Heartstone": {
-      "hasPage": false,
+      "hasPage": true,
       "wikiOnly": true,
-      "fromTrade": true
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Itemicon0017AA",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0.1,
+      "size": "TINY",
+      "class": null,
+      "race": null,
+      "flags": [],
+      "handed": null,
+      "ac": null,
+      "stats": {},
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "from": [
+        "Great Cavern Sea",
+        "a fire elemental"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/9/91/Itemicon0017AA.png/64px-Itemicon0017AA.png"
     },
     "Ironbark Stool": {
+      "hasPage": true,
+      "wikiOnly": true,
+      "fromTrade": true,
+      "statsV": 3,
+      "iconId": "Game_questionmark_default_ui_161615",
+      "slot": null,
+      "dmg": null,
+      "delay": null,
+      "skill": null,
+      "weight": 0,
+      "size": "LARGE",
+      "class": null,
+      "race": null,
+      "flags": [],
+      "handed": null,
+      "ac": null,
+      "stats": {},
+      "hp": null,
+      "mana": null,
+      "hpRegen": null,
+      "manaRegen": null,
+      "haste": null,
+      "resists": {},
+      "instr": {},
+      "container": null,
+      "effect": null,
+      "wikiZones": [
+        "Night Harbor"
+      ],
+      "icon": "https://static.wikitide.net/monstersandmemorieswiki/thumb/b/b9/Game_questionmark_default_ui_161615.png/64px-Game_questionmark_default_ui_161615.png"
+    },
+    "Temple Initiate's Earring": {
       "hasPage": false,
       "wikiOnly": true,
       "fromTrade": true
     },
-    "Temple Initiate's Earring": {
+    "Wault Curator's Signet": {
       "hasPage": false,
       "wikiOnly": true,
       "fromTrade": true
